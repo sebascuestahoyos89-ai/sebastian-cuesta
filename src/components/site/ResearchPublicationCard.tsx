@@ -5,7 +5,14 @@ import { researchAreas } from "@/content/research";
 import { catalogueUi } from "@/content/catalogue-ui";
 import { useLang } from "@/lib/i18n";
 import { ScientificText } from "./ScientificText";
-export function ResearchPublicationCard({ pub }: { pub: PublicationRecord }) {
+export function ResearchPublicationCard({
+  pub,
+  mode = "card",
+}: {
+  pub: PublicationRecord;
+  mode?: "compact" | "expanded" | "card";
+}) {
+  const compact = mode === "compact";
   const { lang } = useLang();
   const t = catalogueUi[lang];
   const typeLabel =
@@ -29,7 +36,12 @@ export function ResearchPublicationCard({ pub }: { pub: PublicationRecord }) {
   return (
     <article
       id={"publication-" + pub.id}
-      className="flex h-full scroll-mt-24 flex-col rounded-2xl border border-border bg-card p-6 shadow-soft"
+      data-publication-mode={mode}
+      className={
+        mode === "card"
+          ? "flex h-full scroll-mt-24 flex-col rounded-2xl border border-border bg-card p-6 shadow-soft"
+          : "min-w-0 scroll-mt-24 py-6 first:pt-0 last:pb-0 [overflow-wrap:anywhere]"
+      }
     >
       <p className="text-xs font-semibold uppercase tracking-wide text-primary">
         {pub.journal}
@@ -40,7 +52,14 @@ export function ResearchPublicationCard({ pub }: { pub: PublicationRecord }) {
         {pub.publicationType === "outreach" ? " · " + t.outreachOriginal : ""}
       </p>
       <h3 className="mt-3 font-display text-lg font-bold leading-snug text-foreground">
-        <ScientificText text={pub.title} />
+        <a
+          href={pub.doi ? "https://doi.org/" + pub.doi : pub.sourceUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="hover:text-primary hover:underline"
+        >
+          <ScientificText text={pub.title} />
+        </a>
       </h3>
       <p className="mt-3 text-xs leading-relaxed text-muted-foreground">
         {pub.authors.split(";").map((author, i) => (
@@ -54,16 +73,23 @@ export function ResearchPublicationCard({ pub }: { pub: PublicationRecord }) {
           </span>
         ))}
       </p>
-      {pub.publisher && <p className="mt-2 text-xs text-muted-foreground">{pub.publisher}</p>}
-      {pub.page && (
+      {!compact && pub.publisher && (
+        <p className="mt-2 text-xs text-muted-foreground">{pub.publisher}</p>
+      )}
+      {!compact && pub.page && (
         <p className="mt-2 text-xs text-muted-foreground">
           {t.page}: {pub.page}
         </p>
       )}
-      <p className="mt-5 flex-1 text-sm leading-relaxed text-muted-foreground">
-        <ScientificText text={pub.summary[lang]} />
-      </p>
-      {pub.researchAreas.length > 0 && (
+      {!compact && (
+        <p
+          data-publication-summary
+          className="mt-5 flex-1 text-sm leading-relaxed text-muted-foreground"
+        >
+          <ScientificText text={pub.summary[lang]} />
+        </p>
+      )}
+      {mode === "card" && pub.researchAreas.length > 0 && (
         <ul
           aria-label={lang === "es" ? "Áreas de investigación" : "Research areas"}
           className="mt-5 flex flex-wrap gap-2"
@@ -71,7 +97,7 @@ export function ResearchPublicationCard({ pub }: { pub: PublicationRecord }) {
           {pub.researchAreas.map((id) => (
             <li key={id}>
               <a
-                href={"/research#" + id}
+                href={"/publications?area=" + id}
                 className="inline-block rounded-xl bg-secondary px-3 py-1.5 text-xs font-medium text-secondary-foreground hover:underline"
               >
                 {researchAreas[lang].find((a) => a.id === id)?.title}
@@ -80,7 +106,7 @@ export function ResearchPublicationCard({ pub }: { pub: PublicationRecord }) {
           ))}
         </ul>
       )}
-      {pub.publicationType === "outreach" && (
+      {!compact && pub.publicationType === "outreach" && (
         <ul aria-label={lang === "es" ? "Temas" : "Topics"} className="mt-5 flex flex-wrap gap-2">
           {pub.keywords.map((k) => (
             <li key={k} className="rounded-full bg-secondary px-3 py-1.5 text-xs">
@@ -89,29 +115,31 @@ export function ResearchPublicationCard({ pub }: { pub: PublicationRecord }) {
           ))}
         </ul>
       )}
-      <div className="mt-5 flex flex-wrap gap-x-5 gap-y-3 border-t border-border pt-4 text-sm font-semibold text-primary">
-        <a
-          href={pub.sourceUrl}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="inline-flex items-center gap-1.5 hover:underline"
-        >
-          {sourceLabel}
-          {pub.sourceType === "doi" ? " · DOI" : ""}
-          <ExternalLink aria-hidden="true" className="h-3.5 w-3.5" />
-        </a>
-        {pub.doi && pub.sourceUrl !== "https://doi.org/" + pub.doi && (
+      {!compact && (
+        <div className="mt-5 flex flex-wrap gap-x-5 gap-y-3 border-t border-border pt-4 text-sm font-semibold text-primary">
           <a
-            href={"https://doi.org/" + pub.doi}
+            href={pub.sourceUrl}
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-1.5 hover:underline"
           >
-            DOI
+            {sourceLabel}
+            {pub.sourceType === "doi" ? " · DOI" : ""}
             <ExternalLink aria-hidden="true" className="h-3.5 w-3.5" />
           </a>
-        )}
-      </div>
+          {pub.doi && pub.sourceUrl !== "https://doi.org/" + pub.doi && (
+            <a
+              href={"https://doi.org/" + pub.doi}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 hover:underline"
+            >
+              DOI
+              <ExternalLink aria-hidden="true" className="h-3.5 w-3.5" />
+            </a>
+          )}
+        </div>
+      )}
     </article>
   );
 }

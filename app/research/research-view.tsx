@@ -27,7 +27,7 @@ export function ResearchView() {
             {researchAreas[lang].map((a, i) => (
               <a
                 key={a.id}
-                href={`#${a.id}`}
+                href={`/publications?area=${a.id}`}
                 className="rounded-xl border border-border bg-card p-4 text-sm font-semibold text-primary hover:bg-secondary"
               >
                 0{i + 1} · {a.title}
@@ -50,7 +50,14 @@ export function ResearchView() {
                 <div className="grid h-12 w-12 shrink-0 place-items-center rounded-xl bg-gradient-accent text-primary-foreground">
                   <ExpertiseIcon name={a.icon} className="h-6 w-6" />
                 </div>
-                <h2 className="max-w-3xl font-display text-2xl font-bold sm:text-3xl">{a.title}</h2>
+                <h2 className="max-w-3xl font-display text-2xl font-bold sm:text-3xl">
+                  <Link
+                    href={`/publications?area=${a.id}`}
+                    className="hover:text-primary hover:underline"
+                  >
+                    {a.title}
+                  </Link>
+                </h2>
               </div>
               <p className="mt-5 max-w-3xl leading-relaxed text-muted-foreground">{a.text}</p>
               <div className="mt-8 grid gap-8 lg:grid-cols-[1.4fr_1fr]">
@@ -131,7 +138,7 @@ export function ResearchView() {
                   {related.slice(0, 3).map((p) => (
                     <li key={p.id}>
                       <Link
-                        href={`/publications#publication-${p.id}`}
+                        href={`/publications?area=${a.id}#publication-${p.id}`}
                         className="block rounded-xl border border-border p-4 text-sm leading-relaxed hover:border-primary"
                       >
                         <span className="text-xs text-primary">

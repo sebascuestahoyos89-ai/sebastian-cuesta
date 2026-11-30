@@ -113,8 +113,9 @@ export function HomeView() {
           <SectionHeading eyebrow={t.focusEyebrow} title={a.research} />
           <div className="mt-10 grid gap-6 md:grid-cols-2">
             {researchAreas[lang].map((c) => (
-              <div
+              <Link
                 key={c.title}
+                href={`/publications?area=${c.id}`}
                 className="flex h-full flex-col rounded-2xl border border-border bg-card p-6 shadow-soft transition-all duration-300 hover:-translate-y-1 hover:shadow-card"
               >
                 <div className="grid h-12 w-12 place-items-center rounded-xl bg-gradient-accent text-primary-foreground">
@@ -134,13 +135,10 @@ export function HomeView() {
                     </span>
                   ))}
                 </div>
-                <Link
-                  href={`/research#${c.id}`}
-                  className="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-primary transition-colors hover:gap-2.5"
-                >
+                <span className="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-primary transition-colors hover:gap-2.5">
                   {content.ui.common.readMore} <ArrowRight className="h-4 w-4" />
-                </Link>
-              </div>
+                </span>
+              </Link>
             ))}
           </div>
         </Container>
