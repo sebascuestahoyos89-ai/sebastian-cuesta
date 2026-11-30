@@ -1,0 +1,742 @@
+[
+  {
+    "id": 1,
+    "title": "Alternative enzymatic pathways to penicillin antibiotics",
+    "authors": "Saha, P.; Xu G.; Panda, D.; Smith, D.; Thong, W.L.; Ward, L.; Bering, L.; Cuesta-Hoyos, S.; Shepherd, S.A.; Micklefield, J.",
+    "journal": "Nature Communications",
+    "year": 2026,
+    "doi": "10.1038/s41467-026-72466-w",
+    "areas": ["biocatalysis", "mechanisms", "antimicrobial"],
+    "summary": {
+      "en": "Penicillin is usually made through a complex enzyme system that assembles a peptide precursor before forming the antibiotic's characteristic ring. This study demonstrates an alternative route using simpler, separate ligase and epimerase enzymes to construct precursors, followed by an engineered penicillin-forming enzyme. The work expands the toolkit for producing penicillin derivatives and illustrates how biosynthetic pathways can be redesigned using modular enzymes.",
+      "es": "La penicilina suele producirse mediante un sistema enzimático complejo que ensambla un precursor peptídico antes de formar su anillo característico. Este estudio demuestra una ruta alternativa con ligasas y epimerasas independientes, seguida de una enzima modificada que forma penicilina. El trabajo amplía las herramientas para obtener derivados de penicilina y muestra cómo rediseñar rutas biosintéticas mediante enzimas modulares."
+    },
+    "keywords": [
+      "Penicillin biosynthesis",
+      "enzyme engineering",
+      "ligases",
+      "epimerases",
+      "antibiotics"
+    ],
+    "abstractUrl": "https://doi.org/10.1038/s41467-026-72466-w",
+    "source": "Supplied catalogue; Crossref unavailable: 429",
+    "kind": "research"
+  },
+  {
+    "id": 2,
+    "title": "Hybrid Computational Framework Integrating Ensemble Learning, Molecular Docking, and Dynamics for Predicting Antimalarial Efficacy of Malaria Box Compounds",
+    "authors": "Martín Moreno; Sebastián A. Cuesta; José R. Mora; Edgar A. Márquez Brazon; José L. Paz; Guillermin Agüero-Chapin; Noel Pérez-Pérez; César R. García-Jacas",
+    "journal": "International Journal of Molecular Sciences",
+    "year": 2026,
+    "doi": "10.3390/ijms27041875",
+    "areas": ["computational", "antimicrobial"],
+    "summary": {
+      "en": "Discovering new antimalarial compounds requires combining chemical information with an understanding of how molecules interact with biological targets. This study integrates ensemble machine-learning predictions with molecular docking and dynamics to evaluate compounds from the Malaria Box collection. The resulting workflow helps prioritise promising structures for further study. Its findings are computational predictions and should not be interpreted as proof of antimalarial efficacy in patients.",
+      "es": "Este estudio combina predicciones de aprendizaje automático por conjuntos con acoplamiento y dinámica molecular para evaluar compuestos de la colección Malaria Box. El flujo de trabajo integra información química y posibles interacciones con dianas biológicas para priorizar estructuras que merecen investigación adicional. Sus resultados son predicciones computacionales y no demuestran eficacia antimalárica en pacientes."
+    },
+    "keywords": [
+      "Malaria Box",
+      "antimalarial discovery",
+      "ensemble learning",
+      "molecular dynamics",
+      "docking"
+    ],
+    "abstractUrl": "https://www.mdpi.com/1422-0067/27/4/1875",
+    "source": "Crossref publisher-deposited metadata",
+    "kind": "research"
+  },
+  {
+    "id": 3,
+    "title": "Phytochemical profiling, antioxidant properties, and anticancer activity of Pourouma cecropiifolia Mart. from the Ecuadorian Amazon",
+    "authors": "Méndez-Durazno, C.; Cisneros-Pérez, P.A.; Mogollón, N.G.S.; Mora, J.R.; Cuesta, S.A.; Bailón-Moscoso, N.; Romero-Benavides, J.C.; Monge- Sevilla, R.; Fernández, L.; Romero-Estévez, D.; Espinoza-Montero, P.J.",
+    "journal": "npj Science of Food",
+    "year": 2025,
+    "doi": "10.1038/s41538-025-00503-x",
+    "areas": ["computational"],
+    "summary": {
+      "en": "The Ecuadorian Amazon contains edible plants whose chemical diversity remains underexplored. Here, extracts from the peel, pulp and seeds of Pourouma cecropiifolia were chemically profiled and assessed for antioxidant and anticancer activity in cell-based tests. Computational studies examined interactions with two human cytochrome P450 enzymes. The team identified diverse natural products and observed moderate antiproliferative activity for pulp extracts in a breast cancer cell model.",
+      "es": "Se analizaron extractos de cáscara, pulpa y semillas de Pourouma cecropiifolia de la Amazonía ecuatoriana. El perfil químico se combinó con ensayos antioxidantes y pruebas celulares, además de estudios computacionales de interacción con enzimas del citocromo P450. Se identificaron productos naturales y actividad antiproliferativa moderada en un modelo celular de cáncer de mama; no se establece un beneficio clínico."
+    },
+    "keywords": [
+      "Amazonian natural products",
+      "phytochemistry",
+      "anticancer assays",
+      "UPLC-QTOF-MS",
+      "CYP enzymes"
+    ],
+    "abstractUrl": "https://doi.org/10.1038/s41538-025-00503-x",
+    "source": "Supplied catalogue; Crossref unavailable: 429",
+    "kind": "research"
+  },
+  {
+    "id": 4,
+    "title": "Discovering New Tyrosinase Inhibitors by Using In Silico Modelling, Molecular Docking, and Molecular Dynamics",
+    "authors": "Kevin A. OréMaldonado; Sebastián A. Cuesta; José R. Mora; Marcos A. Loroño; José L. Paz",
+    "journal": "Pharmaceuticals",
+    "year": 2025,
+    "doi": "10.3390/ph18030418",
+    "areas": ["computational"],
+    "summary": {
+      "en": "Tyrosinase plays a central role in pigment production and is of interest in therapeutic research. This work combined statistical modelling, virtual screening, molecular docking and molecular dynamics to search for new inhibitors among existing drugs and natural products. Screening more than 15,000 structures yielded five prioritised candidates. These compounds were proposed for further experimental investigation, rather than established as clinically effective treatments.",
+      "es": "El trabajo combina modelado estadístico, cribado virtual, acoplamiento y dinámica molecular para buscar posibles inhibidores de tirosinasa entre fármacos y productos naturales. La tirosinasa participa en la producción de pigmentos. Los candidatos priorizados se proponen para investigación experimental posterior; los resultados computacionales no los convierten en tratamientos clínicamente eficaces."
+    },
+    "keywords": [
+      "Tyrosinase",
+      "virtual screening",
+      "QSAR",
+      "molecular dynamics",
+      "melanoma research"
+    ],
+    "abstractUrl": "https://www.mdpi.com/1424-8247/18/3/418",
+    "source": "Crossref publisher-deposited metadata",
+    "kind": "research"
+  },
+  {
+    "id": 5,
+    "title": "Using computer modeling to find new LRRK2 inhibitors for parkinson’s disease",
+    "authors": "María C. García; Sebastián A. Cuesta; José R. Mora; Jose L. Paz; Yovani Marrero-Ponce; Frank Alexis; Edgar A. Márquez",
+    "journal": "Scientific Reports",
+    "year": 2025,
+    "doi": "10.1038/s41598-025-86926-8",
+    "areas": ["computational"],
+    "summary": {
+      "en": "LRRK2 is an important molecular target in Parkinson's disease research. The study developed and validated machine-learning models to predict inhibitor activity, then screened DrugBank for compounds with potential to be repurposed. Docking and molecular dynamics were used to examine how selected molecules might bind LRRK2. CRA_1801 emerged as a promising computational candidate, providing a starting point for laboratory validation.",
+      "es": "Se desarrollaron y validaron modelos de aprendizaje automático para predecir inhibición de LRRK2, una diana de interés en la enfermedad de Parkinson. Después se exploró DrugBank y se analizaron interacciones mediante acoplamiento y dinámica molecular. CRA_1801 destacó como candidato computacional para reposicionamiento, ofreciendo un punto de partida para validación de laboratorio."
+    },
+    "keywords": [
+      "Parkinson’s disease",
+      "LRRK2",
+      "machine learning",
+      "DrugBank",
+      "drug repurposing"
+    ],
+    "abstractUrl": "https://www.nature.com/articles/s41598-025-86926-8",
+    "source": "Crossref publisher-deposited metadata",
+    "kind": "research"
+  },
+  {
+    "id": 6,
+    "title": "Enzymatic Cascades for Stereoselective and Regioselective Amide Bond Assembly",
+    "authors": "Daniele Torri; Luis Bering; Luke R. L. Yates; Stuart M. Angiolini; Guangcai Xu; Sebastian Cuesta‐Hoyos; Sarah A. Shepherd; Jason Micklefield",
+    "journal": "Angewandte Chemie International Edition",
+    "year": 2025,
+    "doi": "10.1002/anie.202422185",
+    "areas": ["biocatalysis", "mechanisms"],
+    "summary": {
+      "en": "Amide bonds are widely used in medicines, but conventional synthesis can require wasteful reagents and protective groups. This work combines enzymes into one-pot reaction cascades that form amides from accessible nitrile precursors under mild, aqueous conditions. By integrating additional catalytic steps, the authors demonstrate stereoselective and regioselective transformations, including aromatic C-H amidation. The approach broadens the possibilities for cleaner and more selective chemical manufacturing.",
+      "es": "Este trabajo combina enzimas en cascadas de reacción para formar enlaces amida a partir de precursores nitrilo en condiciones acuosas suaves. La incorporación de pasos catalíticos adicionales permite controlar la estereoquímica y la posición de la transformación, incluida la amidación aromática C–H. El enfoque amplía las posibilidades de una síntesis química más selectiva y con menor uso de reactivos auxiliares."
+    },
+    "keywords": [
+      "Amide synthesis",
+      "enzyme cascades",
+      "biocatalysis",
+      "stereoselectivity",
+      "C-H functionalisation"
+    ],
+    "abstractUrl": "https://onlinelibrary.wiley.com/doi/10.1002/anie.202422185",
+    "source": "Crossref publisher-deposited metadata",
+    "kind": "research"
+  },
+  {
+    "id": 7,
+    "title": "Computational modelling of the antimicrobial peptides Cruzioseptin-4 extracted from the frog Cruziohyla calcarifer and Pictuseptin-1 extracted from the frog Boana picturata",
+    "authors": "María José Rengifo-Lema; Carolina Proaño-Bolaños; Sebastián Cuesta; Lorena Meneses",
+    "journal": "Scientific Reports",
+    "year": 2024,
+    "doi": "10.1038/s41598-024-55171-w",
+    "areas": ["computational", "antimicrobial"],
+    "summary": {
+      "en": "Antimicrobial peptides from frog skin offer inspiration for alternatives to conventional antibiotics. This computational study examined Cruzioseptin-4 and Pictuseptin-1, comparing their charge, hydrophobicity, predicted structures and interactions with microbial components. Both peptides were modelled as predominantly alpha-helical, positively charged molecules. Docking favoured a membrane-disruption mechanism over direct enzyme inhibition, offering testable hypotheses about how these peptides may damage pathogens.",
+      "es": "El estudio computacional examina Cruzioseptin-4 y Pictuseptin-1, péptidos de ranas, comparando carga, hidrofobicidad, estructura predicha e interacciones con componentes microbianos. Los modelos describen moléculas catiónicas predominantemente helicoidales. El acoplamiento respalda la alteración de membranas como hipótesis frente a la inhibición directa de enzimas; esta interpretación requiere evaluación experimental adicional."
+    },
+    "keywords": [
+      "Antimicrobial peptides",
+      "Cruzioseptin-4",
+      "Pictuseptin-1",
+      "modelling",
+      "membrane interactions"
+    ],
+    "abstractUrl": "https://www.nature.com/articles/s41598-024-55171-w",
+    "source": "Crossref publisher-deposited metadata",
+    "kind": "research"
+  },
+  {
+    "id": 8,
+    "title": "Cryptic enzymatic assembly of peptides armed with β-lactone warheads",
+    "authors": "Xu G.; Torri D.; Cuesta-Hoyos S.; Panda D.; Yates L.R.L.; Zallot R.; Bian K.; Jia D.; Iorgu A.I.; Levy C.; Shepherd S.A.; Micklefield J.",
+    "journal": "Nature Chemical Biology",
+    "year": 2024,
+    "doi": "10.1038/s41589-024-01657-7",
+    "areas": ["biocatalysis", "mechanisms"],
+    "summary": {
+      "en": "Certain natural products contain highly reactive beta-lactone groups that allow them to inhibit biological targets. This work reconstructs the enzyme pathways that generate beta-lactone-containing peptides and uncovers unexpected methylation and peptide-assembly steps. After reconstituting the pathways in vitro, the researchers used enzyme cascades to produce diverse analogues. The study links biosynthetic mechanism discovery with greener access to molecules of potential therapeutic relevance.",
+      "es": "Algunos productos naturales contienen grupos β-lactona reactivos que les permiten interactuar con dianas biológicas. Este trabajo reconstruye in vitro rutas enzimáticas que ensamblan péptidos con estos grupos e identifica pasos de metilación y formación de enlaces peptídicos. Las cascadas enzimáticas permiten obtener distintos análogos. El estudio conecta el descubrimiento de mecanismos biosintéticos con nuevas vías de acceso a moléculas de interés terapéutico."
+    },
+    "keywords": [
+      "β-lactones",
+      "natural product biosynthesis",
+      "enzymatic assembly",
+      "proteasome inhibitors"
+    ],
+    "abstractUrl": "https://doi.org/10.1038/s41589-024-01657-7",
+    "source": "Supplied catalogue; Crossref unavailable: 429",
+    "kind": "research"
+  },
+  {
+    "id": 9,
+    "title": "Computational approaches for lead compound discovery in dipeptidyl peptidase-4 inhibition using machine learning and molecular dynamics techniques",
+    "authors": "Sandra De La Torre; Sebastián A. Cuesta; Luis Calle; José R. Mora; Jose L. Paz; Patricio J. Espinoza-Montero; Máryury Flores-Sumoza; Edgar A. Márquez",
+    "journal": "Computational Biology and Chemistry",
+    "year": 2024,
+    "doi": "10.1016/j.compbiolchem.2024.108145",
+    "areas": ["computational"],
+    "summary": {
+      "en": "Dipeptidyl peptidase-4 (DPP-4) is a validated drug target for type 2 diabetes. This paper explores whether computational models can help identify additional compounds with predicted DPP-4 inhibitory activity. Machine-learning methods were combined with molecular docking and dynamics to screen and assess potential leads. The approach illustrates a cost-conscious strategy for drug discovery, while leaving experimental confirmation of proposed candidates as a necessary next step.",
+      "es": "La dipeptidil peptidasa-4 es una diana farmacológica para la diabetes tipo 2. Este artículo combina aprendizaje automático, acoplamiento y dinámica molecular para explorar compuestos con actividad inhibidora predicha. El análisis ayuda a seleccionar candidatos y estudiar sus posibles interacciones moleculares. La confirmación experimental sigue siendo necesaria antes de atribuirles utilidad terapéutica."
+    },
+    "keywords": [
+      "DPP-4",
+      "type 2 diabetes",
+      "machine learning",
+      "drug repurposing",
+      "molecular dynamics"
+    ],
+    "abstractUrl": "https://linkinghub.elsevier.com/retrieve/pii/S1476927124001336",
+    "source": "Crossref publisher-deposited metadata",
+    "kind": "research"
+  },
+  {
+    "id": 10,
+    "title": "Bioactivity of synthetic peptides from Ecuadorian frog skin secretions against Leishmania mexicana , Plasmodium falciparum , and Trypanosoma cruzi",
+    "authors": "Carolina Proaño-Bolaños; Giovanna Morán-Marcillo; Nina Espinosa de los Monteros-Silva; Sebastián Bermúdez-Puga; Mateo A. Salazar; Ailín Blasco-Zúñiga; Sebastián Cuesta; Carolina Molina; Franklin Espinosa; Lorena Meneses; Patricio Rojas-Silva; Sonia Zapata Mena; Fabián E. Sáenz; Miryan Rivera I.; Jaime A. Costales",
+    "journal": "Microbiology Spectrum",
+    "year": 2024,
+    "doi": "10.1128/spectrum.03339-23",
+    "areas": ["computational", "antimicrobial"],
+    "summary": {
+      "en": "Parasitic diseases such as malaria, leishmaniasis and Chagas disease urgently need better treatment options. The researchers synthesised five antimicrobial peptides originally identified in Ecuadorian frog secretions and tested them against disease-causing parasites. All five showed activity against at least one parasite. Cruzioseptin-4 was especially promising because it combined broad antiparasitic effects with low toxicity toward the mammalian cells tested, supporting further investigation.",
+      "es": "Se sintetizaron cinco péptidos antimicrobianos identificados en secreciones de ranas ecuatorianas y se evaluaron frente a parásitos relacionados con malaria, leishmaniasis y enfermedad de Chagas. Los resultados de laboratorio muestran actividad frente a al menos un parásito. Cruzioseptin-4 combinó actividad antiparasitaria con baja toxicidad en las células de mamífero evaluadas, lo que justifica estudios posteriores."
+    },
+    "keywords": [
+      "Frog peptides",
+      "antiprotozoal activity",
+      "malaria",
+      "Chagas disease",
+      "leishmaniasis"
+    ],
+    "abstractUrl": "https://journals.asm.org/doi/10.1128/spectrum.03339-23",
+    "source": "Crossref publisher-deposited metadata",
+    "kind": "research"
+  },
+  {
+    "id": 11,
+    "title": "Molecular Modeling of Vasodilatory Activity: Unveiling Novel Candidates Through Density Functional Theory, QSAR, and Molecular Dynamics",
+    "authors": "Anthony Bernal; Edgar A. Márquez; Máryury Flores-Sumoza; Sebastián A. Cuesta; José Ramón Mora; José L. Paz; Adel Mendoza-Mendoza; Juan Rodríguez-Macías; Franklin Salazar; Daniel Insuasty; Yovani Marrero-Ponce; Guillermin Agüero-Chapin; Virginia Flores-Morales; Domingo César Carrascal-Hernández",
+    "journal": "International Journal of Molecular Sciences",
+    "year": 2024,
+    "doi": "10.3390/ijms252312649",
+    "areas": ["computational", "mechanisms"],
+    "summary": {
+      "en": "Finding new vasodilators could expand options for cardiovascular drug research. This study relates molecular structure and electronic properties to vasodilatory activity using density-functional theory, quantitative structure-activity relationships and molecular dynamics. Models built from known cardiovascular compounds were applied to identify possible additional candidates and explore their molecular interactions. The findings are intended to guide future assessment of predicted vasodilatory activity, not substitute for physiological testing.",
+      "es": "Mediante DFT, QSAR y dinámica molecular, este estudio relaciona la estructura y las propiedades electrónicas con la actividad vasodilatadora. Los modelos construidos a partir de compuestos conocidos permiten explorar posibles candidatos e interpretar interacciones moleculares. Las predicciones orientan nuevas evaluaciones, pero no sustituyen las mediciones fisiológicas necesarias para demostrar vasodilatación útil."
+    },
+    "keywords": ["Vasodilators", "DFT", "QSAR", "drug repurposing", "molecular dynamics"],
+    "abstractUrl": "https://www.mdpi.com/1422-0067/25/23/12649",
+    "source": "Crossref publisher-deposited metadata",
+    "kind": "research"
+  },
+  {
+    "id": 12,
+    "title": "Study of potential inhibition of the estrogen receptor α by cannabinoids using an in silico approach: Agonist vs antagonist mechanism",
+    "authors": "Cristian Rocha-Roa; Eliceo Cortes; Sebastián A. Cuesta; José R. Mora; José L. Paz; Máryury Flores-Sumoza; Edgar A. Márquez",
+    "journal": "Computers in Biology and Medicine",
+    "year": 2023,
+    "doi": "10.1016/j.compbiomed.2022.106403",
+    "areas": ["computational", "mechanisms"],
+    "summary": {
+      "en": "The estrogen receptor alpha plays an important role in many breast cancers, and the same receptor can be activated or blocked depending on a ligand's behaviour. This study investigated 30 cannabinoids using molecular docking and molecular dynamics to examine possible agonist-like versus antagonist-like interactions. Simulations highlighted structural changes in receptor helices that may influence signalling. The work offers mechanistic hypotheses rather than experimental evidence of anticancer benefit.",
+      "es": "El receptor de estrógeno alfa puede activarse o bloquearse según el comportamiento del ligando. Este trabajo examina cannabinoides mediante acoplamiento y dinámica molecular para comparar posibles interacciones agonistas y antagonistas. Las simulaciones señalan cambios estructurales que podrían afectar la señalización. Se trata de hipótesis mecanísticas, no de evidencia experimental de beneficio anticancerígeno."
+    },
+    "keywords": [
+      "Estrogen receptor α",
+      "cannabinoids",
+      "molecular dynamics",
+      "agonism",
+      "antagonism"
+    ],
+    "abstractUrl": "https://linkinghub.elsevier.com/retrieve/pii/S0010482522011118",
+    "source": "Crossref publisher-deposited metadata",
+    "kind": "research"
+  },
+  {
+    "id": 13,
+    "title": "ElectroPredictor: An Application to Predict Mayr’s Electrophilicity E through Implementation of an Ensemble Model Based on Machine Learning Algorithms",
+    "authors": "Cuesta S.A.; Moreno M.; López R.A.; Mora J.R.; Paz J.L.; Márquez E.A.",
+    "journal": "Journal of Chemical Information and Modeling",
+    "year": 2023,
+    "doi": "10.1021/acs.jcim.2c01367",
+    "areas": ["computational", "mechanisms"],
+    "summary": {
+      "en": "Electrophilicity helps chemists understand how readily a molecule reacts with electron-rich partners. ElectroPredictor combines molecular descriptors with ensemble machine learning to estimate Mayr's experimental electrophilicity scale across structurally diverse compounds. The model achieved strong validation performance and was applied to a large virtual molecular collection. The accompanying non-commercial Python application makes these predictions more accessible for reaction planning and exploratory chemical research.",
+      "es": "La electrofilicidad describe la tendencia de una molécula a reaccionar con especies ricas en electrones. ElectroPredictor combina descriptores moleculares y aprendizaje automático por conjuntos para estimar la escala experimental de Mayr en compuestos diversos. El estudio evalúa la capacidad predictiva y aplica el modelo a una colección virtual. Una aplicación Python facilita su uso exploratorio; las predicciones no sustituyen mediciones experimentales de reactividad."
+    },
+    "keywords": [
+      "ElectroPredictor",
+      "electrophilicity",
+      "Mayr scale",
+      "ensemble learning",
+      "reaction prediction"
+    ],
+    "abstractUrl": "https://pubmed.ncbi.nlm.nih.gov/36594600/",
+    "source": "Supplied catalogue; Crossref unavailable: 429",
+    "kind": "research"
+  },
+  {
+    "id": 14,
+    "title": "QSAR Studies, Molecular Docking, Molecular Dynamics, Synthesis, and Biological Evaluation of Novel Quinolinone-Based Thiosemicarbazones against Mycobacterium tuberculosis",
+    "authors": "Jhesua Valencia; Vivian Rubio; Gloria Puerto; Luisa Vasquez; Anthony Bernal; José R. Mora; Sebastian A. Cuesta; José Luis Paz; Braulio Insuasty; Rodrigo Abonia; Jairo Quiroga; Alberto Insuasty; Andres Coneo; Oscar Vidal; Edgar Márquez; Daniel Insuasty",
+    "journal": "Antibiotics",
+    "year": 2023,
+    "doi": "10.3390/antibiotics12010061",
+    "areas": ["computational", "antimicrobial"],
+    "summary": {
+      "en": "Tuberculosis remains difficult to treat, particularly as drug resistance grows. This paper combines quantitative structure-activity modelling, molecular docking, molecular dynamics, synthesis and laboratory testing to investigate a new family of quinolinone-based thiosemicarbazones. Candidate compounds were designed with reference to tuberculosis-related protein targets, then evaluated experimentally. It demonstrates how computational selection can be integrated with chemical synthesis and biological testing to explore antibacterial leads.",
+      "es": "Este artículo integra QSAR, acoplamiento, dinámica molecular, síntesis y evaluación biológica de nuevas tiosemicarbazonas basadas en quinolinona frente a Mycobacterium tuberculosis. El diseño computacional se conecta con la preparación química y las pruebas de laboratorio. El trabajo ilustra cómo combinar selección teórica y experimentación para investigar candidatos antibacterianos, sin establecer su eficacia como tratamientos clínicos."
+    },
+    "keywords": [
+      "Tuberculosis",
+      "thiosemicarbazones",
+      "chemical synthesis",
+      "QSAR",
+      "in vitro assays"
+    ],
+    "abstractUrl": "https://www.mdpi.com/2079-6382/12/1/61",
+    "source": "Crossref publisher-deposited metadata",
+    "kind": "research"
+  },
+  {
+    "id": 15,
+    "title": "In Silico Searching for Alternative Lead Compounds to Treat Type 2 Diabetes through a QSAR and Molecular Dynamics Study",
+    "authors": "Nicolás Cabrera; Sebastián A. Cuesta; José R. Mora; Luis Calle; Edgar A. Márquez; Roland Kaunas; José Luis Paz",
+    "journal": "Pharmaceutics",
+    "year": 2022,
+    "doi": "10.3390/pharmaceutics14020232",
+    "areas": ["computational"],
+    "summary": {
+      "en": "Computational screening can help identify existing molecules worth investigating as treatments for type 2 diabetes. This study built quantitative structure-activity models and used molecular dynamics to examine predicted interactions between proposed compounds and relevant biological targets. By combining screening and structural analysis, the authors offer a workflow for prioritising potential therapeutic leads before expensive experimental testing. The conclusions remain predictions until validated in biological assays.",
+      "es": "Se construyeron modelos de relaciones estructura–actividad y se usó dinámica molecular para examinar posibles candidatos frente a la diabetes tipo 2. El cribado computacional permite priorizar compuestos existentes y analizar interacciones con dianas biológicas antes de realizar experimentos. Las conclusiones son predicciones que requieren validación mediante ensayos biológicos."
+    },
+    "keywords": ["Type 2 diabetes", "QSAR", "molecular dynamics", "lead discovery"],
+    "abstractUrl": "https://www.mdpi.com/1999-4923/14/2/232",
+    "source": "Crossref publisher-deposited metadata",
+    "kind": "research"
+  },
+  {
+    "id": 16,
+    "title": "Searching glycolate oxidase inhibitors based on QSAR, molecular docking, and molecular dynamic simulation approaches",
+    "authors": "Cabrera N.; Cuesta S.A.; Mora J.R.; Paz J.L.; Márquez E.A.; Espinoza-Montero P.J.; Marrero-Ponce Y.; Pérez N.; Contreras-Torres E.",
+    "journal": "Scientific Reports",
+    "year": 2022,
+    "doi": "10.1038/s41598-022-24196-4",
+    "areas": ["computational", "mechanisms"],
+    "summary": {
+      "en": "Glycolate oxidase contributes to oxalate production and is therefore a drug-discovery target for primary hyperoxaluria type 1. This study uses quantitative structure-activity modelling, molecular docking and dynamics to examine known inhibitor families and predict features associated with activity. The combined analysis helps identify molecular interactions and prioritise candidate inhibitors. These computational results support future inhibitor design but do not alone establish therapeutic effectiveness.",
+      "es": "La glicolato oxidasa participa en la producción de oxalato y es una diana de interés para la hiperoxaluria primaria tipo 1. Este estudio utiliza QSAR, acoplamiento y dinámica molecular para relacionar características de inhibidores con su actividad. El análisis orienta el diseño y la priorización de candidatos, pero no demuestra por sí mismo eficacia terapéutica."
+    },
+    "keywords": [
+      "Glycolate oxidase",
+      "primary hyperoxaluria",
+      "QSAR",
+      "molecular docking",
+      "inhibitor design"
+    ],
+    "abstractUrl": "https://doi.org/10.1038/s41598-022-24196-4",
+    "source": "Supplied catalogue; Crossref unavailable: 429",
+    "kind": "research"
+  },
+  {
+    "id": 17,
+    "title": "Molecular docking and molecular dynamics studies of sars-cov-2 inhibitors: Crocin, digitoxigenin, beta-eudesmol and favipiravir: Comparative study",
+    "authors": "Mora J.R.; Cuesta S.A.; Belhassan A.; Morán G.S.; Lakhlifi T.; Bouachrine M.; Carlos P.F.; Lorena G.C.; Mendoza-Huizar L.H.",
+    "journal": "Biointerface Research in Applied Chemistry",
+    "year": 2022,
+    "doi": "10.33263/BRIAC124.55915600",
+    "areas": ["computational", "antimicrobial"],
+    "summary": {
+      "en": "This work compares four candidate molecules—crocin, digitoxigenin, beta-eudesmol and favipiravir—for their predicted interactions with the SARS-CoV-2 main protease. Molecular docking was followed by simulations of how the compounds behave in the protein binding site. Crocin and digitoxigenin showed the most favourable predicted interactions in the model. The study is a computational comparison, not experimental confirmation that the molecules treat COVID-19.",
+      "es": "Se comparan crocina, digitoxigenina, beta-eudesmol y favipiravir mediante acoplamiento y dinámica molecular frente a la proteasa principal de SARS-CoV-2. Los modelos permiten explorar el comportamiento de cada compuesto en el sitio de unión y comparar interacciones predichas. Es una evaluación computacional y no una confirmación experimental de que estas moléculas traten la COVID-19."
+    },
+    "keywords": [
+      "SARS-CoV-2",
+      "main protease",
+      "docking",
+      "drug repurposing",
+      "molecular dynamics"
+    ],
+    "abstractUrl": "https://doi.org/10.33263/BRIAC124.55915600",
+    "source": "Supplied catalogue; Crossref unavailable: 429",
+    "kind": "research"
+  },
+  {
+    "id": 18,
+    "title": "Computational Modeling of the Interaction of Silver Clusters with Carbohydrates",
+    "authors": "Gallegos F.E.; Meneses L.M.; Cuesta S.A.; Santos J.C.; Arias J.; Carrillo P.; Pilaquinga F.",
+    "journal": "ACS Omega",
+    "year": 2022,
+    "doi": "10.1021/acsomega.1c04149",
+    "areas": ["computational", "mechanisms"],
+    "summary": {
+      "en": "Understanding how sugars interact with tiny silver clusters can help improve environmentally friendlier routes to silver nanoparticles. Density-functional calculations were used to examine clusters containing one, three and five silver atoms together with several carbohydrates. Analyses of bonding and electron localisation suggested that glyceraldehyde has especially favourable properties as a reducing agent. The results provide a molecular explanation to guide future nanoparticle synthesis experiments.",
+      "es": "Los cálculos DFT examinan cómo distintos carbohidratos interactúan con pequeños agregados de plata. El análisis de enlaces y localización electrónica ayuda a interpretar la capacidad de estas moléculas para participar en rutas de formación de nanopartículas. Los resultados ofrecen una explicación molecular que puede orientar futuros experimentos de síntesis, sin sustituirlos."
+    },
+    "keywords": [
+      "Silver clusters",
+      "carbohydrate interactions",
+      "DFT",
+      "reducing agents",
+      "nanoparticle synthesis"
+    ],
+    "abstractUrl": "https://doi.org/10.1021/acsomega.1c04149",
+    "source": "Supplied catalogue; Crossref unavailable: 429",
+    "kind": "research"
+  },
+  {
+    "id": 19,
+    "title": "Unveiling the structure-reactivity relationship involved in the reaction mechanism of the HCl-catalyzed alkyl t-butyl ethers thermal decomposition. A computational study",
+    "authors": "Cuesta S.A.; Mora J.R.; Meneses L.M.; Márquez E.A.; Flores-Morales V.; Rincón L.; Torres F.J.; Zambrano C.H.",
+    "journal": "International Journal of Quantum Chemistry",
+    "year": 2022,
+    "doi": "10.1002/qua.26915",
+    "areas": ["computational", "mechanisms"],
+    "summary": {
+      "en": "This theoretical study investigates why related tert-butyl ethers break down at different rates when heated in the presence of hydrogen chloride. High-level quantum-chemical calculations model the decomposition pathways and compare predicted barriers with known experimental trends. By relating substitution patterns to activation energies, the work clarifies the structure-reactivity relationships governing acid-catalysed thermal cleavage. The results illustrate how electronic-structure calculations can explain reaction behaviour.",
+      "es": "Este estudio teórico analiza la descomposición térmica de éteres tert-butílicos en presencia de cloruro de hidrógeno. Los cálculos de química cuántica comparan rutas y barreras energéticas con tendencias experimentales conocidas. Relacionar los patrones de sustitución con las energías de activación ayuda a explicar cómo la estructura molecular influye en la reactividad de estas transformaciones."
+    },
+    "keywords": [
+      "Thermal decomposition",
+      "tert-butyl ethers",
+      "hydrogen chloride",
+      "quantum chemistry"
+    ],
+    "abstractUrl": "https://doi.org/10.1002/qua.26915",
+    "source": "Supplied catalogue; Crossref unavailable: 429",
+    "kind": "research"
+  },
+  {
+    "id": 20,
+    "title": "Novel antimicrobial cruzioseptin peptides extracted from the splendid leaf frog, Cruziohyla calcarifer",
+    "authors": "Cuesta S.A.; Reinoso C.; Morales F.; Pilaquinga F.; Morán-Marcillo G.; Proaño-Bolaños C.; Blasco-Zúñiga A.; Rivera M.; Meneses L.",
+    "journal": "Amino Acids",
+    "year": 2021,
+    "doi": "10.1007/s00726-021-02986-w",
+    "areas": ["antimicrobial"],
+    "summary": {
+      "en": "The skin of the frog Cruziohyla calcarifer contains peptides that can defend against microorganisms. This research identified two previously unreported cruzioseptins using molecular and mass-spectrometric methods, synthesised them and assessed antimicrobial and haemolytic effects. Computational modelling further examined their structures and possible modes of action. The peptides showed antimicrobial activity with relatively low haemolysis, and modelling supported membrane disruption as a plausible mechanism.",
+      "es": "La piel de Cruziohyla calcarifer contiene péptidos que contribuyen a su defensa frente a microorganismos. El estudio identificó dos cruzioseptinas, las sintetizó y evaluó su actividad antimicrobiana y hemolítica. El modelado analizó sus estructuras y posibles interacciones con membranas. Los ensayos mostraron actividad antimicrobiana y hemólisis relativamente baja; las simulaciones aportan una hipótesis de mecanismo, sin demostrar eficacia clínica."
+    },
+    "keywords": [
+      "Cruzioseptins",
+      "frog skin",
+      "antimicrobial activity",
+      "mass spectrometry",
+      "membrane disruption"
+    ],
+    "abstractUrl": "https://pubmed.ncbi.nlm.nih.gov/33942149/",
+    "source": "Supplied catalogue; Crossref unavailable: 429",
+    "kind": "research"
+  },
+  {
+    "id": 21,
+    "title": "Effect of the nucleophile’s nature on chloroacetanilide herbicides cleavage reaction mechanism. A dft study",
+    "authors": "Cuesta S.A.; Torres F.J.; Rincón L.; Paz J.L.; Márquez E.A.; Mora J.R.",
+    "journal": "International Journal of Molecular Sciences",
+    "year": 2021,
+    "doi": "10.3390/ijms22136876",
+    "areas": ["computational", "mechanisms"],
+    "summary": {
+      "en": "The breakdown of chloroacetanilide herbicides depends on the nucleophile involved in the reaction. Using density-functional calculations, this study compared reactions with bromide, iodide, hydrosulfide and thiosulfate, and evaluated their predicted energy barriers. The results were consistent with available experimental measurements for selected herbicides. Understanding these pathways helps explain how molecular structure and reaction conditions may influence herbicide degradation in chemical systems.",
+      "es": "La degradación de herbicidas cloroacetanilida depende del nucleófilo que participa en la reacción. Este trabajo compara mecanismos y barreras energéticas mediante cálculos DFT para diferentes especies nucleofílicas. La comparación con mediciones experimentales disponibles ayuda a interpretar las rutas de ruptura y la influencia de la estructura molecular en estos sistemas químicos."
+    },
+    "keywords": ["Herbicide degradation", "nucleophilic cleavage", "DFT", "activation barriers"],
+    "abstractUrl": "https://doi.org/10.3390/ijms22136876",
+    "source": "Supplied catalogue; Crossref unavailable: 429",
+    "kind": "research"
+  },
+  {
+    "id": 22,
+    "title": "In silico screening of the drugbank database to search for possible drugs against sars-cov-2",
+    "authors": "Cuesta S.A.; Mora J.R.; Márquez E.A.",
+    "journal": "Molecules",
+    "year": 2021,
+    "doi": "10.3390/molecules26041100",
+    "areas": ["computational", "antimicrobial"],
+    "summary": {
+      "en": "During the early COVID-19 pandemic, identifying potential antiviral molecules rapidly was an important research priority. This study developed a predictive structure-activity model and screened compounds in DrugBank for possible activity against SARS-CoV-2. Computational screening generated candidates for further investigation and illustrated the potential of drug repurposing approaches. The paper does not establish that its proposed compounds work as treatments in clinical settings.",
+      "es": "Este estudio desarrolló un modelo de relaciones estructura–actividad y exploró DrugBank para proponer moléculas de interés frente a SARS-CoV-2. El cribado computacional identifica candidatos que merecen investigación adicional y muestra el potencial del reposicionamiento de fármacos. No demuestra que los compuestos propuestos funcionen como tratamientos en pacientes."
+    },
+    "keywords": ["SARS-CoV-2", "DrugBank", "virtual screening", "QSAR", "drug repurposing"],
+    "abstractUrl": "https://doi.org/10.3390/molecules26041100",
+    "source": "Supplied catalogue; Crossref unavailable: 429",
+    "kind": "research"
+  },
+  {
+    "id": 23,
+    "title": "A computational study of steviol and its suggested anticancer activity. A DFT and docking study",
+    "authors": "Meneses L.; Cuesta S.; Salgado G.; Muñoz P.; Belhassan A.; Gerli L.; Mendoza-Huizar L.H.",
+    "journal": "Journal of the Chilean Chemical Society",
+    "year": 2021,
+    "doi": "10.4067/S0717-97072021000305291",
+    "areas": ["computational", "mechanisms"],
+    "summary": {
+      "en": "Steviol, a natural compound associated with the Stevia plant, was examined for chemical properties that might relate to antioxidant or anticancer activity. The researchers used density-functional theory to study electronic behaviour and molecular docking to test possible interactions with the antiapoptotic protein BCL-2. Their calculations suggested that radical scavenging may be a more plausible explanation than strong BCL-2 binding. This is a mechanistic computational hypothesis.",
+      "es": "Se estudian propiedades del esteviol mediante DFT y acoplamiento con la proteína BCL-2. Los cálculos permiten comparar posibles explicaciones moleculares de su actividad sugerida, incluida la captación de radicales frente a una unión intensa a BCL-2. El resultado es una hipótesis mecanística computacional, no una demostración de eficacia anticancerígena."
+    },
+    "keywords": ["Steviol", "oxidative stress", "BCL-2", "antioxidant mechanism", "DFT"],
+    "abstractUrl": "https://doi.org/10.4067/S0717-97072021000305291",
+    "source": "Supplied catalogue; Crossref unavailable: 429",
+    "kind": "research"
+  },
+  {
+    "id": 24,
+    "title": "Computational study of the binding mode, action mechanism and potency of pregabalin through molecular docking and quantum mechanical descriptors",
+    "authors": "Meneses L.; Cuesta Hoyos S.; Salgado Morán G.; Muñoz C. P.; Gerli Candia L.; Mendoza-Huizar L.H.; Belhassan A.",
+    "journal": "Computational and Theoretical Chemistry",
+    "year": 2021,
+    "doi": "10.1016/j.comptc.2021.113200",
+    "areas": ["computational", "mechanisms"],
+    "summary": {
+      "en": "Pregabalin is used to manage neuropathic pain, but its molecular recognition properties are of continuing interest. This study compares pregabalin, its inactive mirror-image form and gabapentin using quantum descriptors and docking. The results point to binding orientation and interactions with the Arg217 residue as potential explanations for pregabalin's stronger affinity. The work provides a molecular interpretation of drug action based on computation.",
+      "es": "Este trabajo compara pregabalina, su enantiómero inactivo y gabapentina mediante descriptores cuánticos y acoplamiento molecular. La orientación de unión y determinadas interacciones con la proteína ofrecen posibles explicaciones para diferencias de afinidad. Los resultados aportan una interpretación molecular basada en cálculos y no constituyen nuevas mediciones clínicas del efecto analgésico."
+    },
+    "keywords": ["Pregabalin", "neuropathic pain", "ligand binding", "Arg217", "molecular docking"],
+    "abstractUrl": "https://doi.org/10.1016/j.comptc.2021.113200",
+    "source": "Supplied catalogue; Crossref unavailable: 429",
+    "kind": "research"
+  },
+  {
+    "id": 25,
+    "title": "Theoretical study on the flash vacuum gas-phase pyrolysis reaction mechanism of 2-(2-benzylidenehydrazinyl)pyridine and analogous",
+    "authors": "Cuesta S.A.; Márquez E.A.; Loroño M.A.; Paz J.L.; Mora J.R.",
+    "journal": "Computational and Theoretical Chemistry",
+    "year": 2021,
+    "doi": "10.1016/j.comptc.2021.113297",
+    "areas": ["computational", "mechanisms"],
+    "summary": {
+      "en": "Substituents can strongly influence the reaction rates of organic molecules during high-temperature pyrolysis. This computational investigation examines the decomposition of benzylidenehydrazinylpyridine derivatives under flash-vacuum conditions. Quantum-chemical calculations connect electron-donating and electron-withdrawing substituents with changes in activation energy, molecular geometry and bond strength. The study offers a mechanistic explanation for observed reactivity trends and supports prediction of related chemical transformations.",
+      "es": "La investigación examina computacionalmente la pirólisis de derivados de benzilidenhidrazinilpiridina en condiciones de vacío y alta temperatura. Los cálculos conectan sustituyentes que donan o retiran electrones con cambios de energía de activación, geometría y fuerza de enlace. Así se interpretan tendencias de reactividad y se orientan predicciones para transformaciones relacionadas."
+    },
+    "keywords": [
+      "Pyrolysis",
+      "substituent effects",
+      "reaction force",
+      "activation barriers",
+      "DFT"
+    ],
+    "abstractUrl": "https://doi.org/10.1016/j.comptc.2021.113297",
+    "source": "Supplied catalogue; Crossref unavailable: 429",
+    "kind": "research"
+  },
+  {
+    "id": 26,
+    "title": "A computational study of the reaction mechanism involved in the fast cleavage of an unconstrained amide bond assisted by an amine intramolecular nucleophilic attack",
+    "authors": "Cuesta S.A.; Rincón L.; Torres F.J.; Rodríguez V.; Mora J.R.",
+    "journal": "Journal of Computational Chemistry",
+    "year": 2021,
+    "doi": "10.1002/jcc.26501",
+    "areas": ["computational", "mechanisms"],
+    "summary": {
+      "en": "Some amide bonds break rapidly when a neighbouring group assists the reaction. This computational study compares possible pathways for cleavage of an unconstrained amide, including the role of water. The analysis favours an intramolecular amine attack followed by proton transfer and bond cleavage. Reaction-path analysis offers a theoretical explanation of the mechanism, with comparison to an experimental benchmark rather than a new experimental demonstration.",
+      "es": "Algunos enlaces amida se rompen rápidamente cuando un grupo vecino facilita la reacción. Este estudio computacional compara rutas para la ruptura de una amida no restringida, incluida la posible asistencia del agua. El análisis favorece un ataque intramolecular de una amina seguido de transferencia de protones y ruptura del enlace. Aporta una explicación teórica del mecanismo, contrastada con un referente experimental."
+    },
+    "keywords": [
+      "Amide cleavage",
+      "intramolecular catalysis",
+      "reaction mechanisms",
+      "quantum chemistry"
+    ],
+    "abstractUrl": "https://pubmed.ncbi.nlm.nih.gov/33590912/",
+    "source": "Supplied catalogue; Crossref unavailable: 429",
+    "kind": "research"
+  },
+  {
+    "id": 27,
+    "title": "The role of organic small molecules in pain management",
+    "authors": "Cuesta S.A.; Meneses L.",
+    "journal": "Molecules",
+    "year": 2021,
+    "doi": "10.3390/molecules26134029",
+    "areas": ["mechanisms"],
+    "summary": {
+      "en": "This review traces how small organic molecules have shaped pain treatment, from traditional remedies to modern medicines. It examines chemical features and modes of action of anti-inflammatory and analgesic agents, including NSAIDs, paracetamol, pregabalin and cannabinoids. It also considers inflammatory and neuropathic pain, oxidative stress and emerging approaches to drug development. As a review, it synthesises existing literature rather than reporting one new experiment.",
+      "es": "Esta revisión examina el papel de moléculas orgánicas pequeñas en el tratamiento del dolor, desde compuestos tradicionales hasta fármacos modernos. Considera características químicas, mecanismos de acción, dolor inflamatorio y neuropático, y oportunidades de investigación. Al ser una revisión, sintetiza literatura existente sobre analgésicos y antiinflamatorios en lugar de presentar un nuevo experimento."
+    },
+    "keywords": ["Pain management", "analgesics", "NSAIDs", "cannabinoids", "review"],
+    "abstractUrl": "https://doi.org/10.3390/molecules26134029",
+    "source": "Supplied catalogue; Crossref unavailable: 429",
+    "kind": "review"
+  },
+  {
+    "id": 28,
+    "title": "Insights on the mechanism, reactivity and selectivity of fructose and tagatose dehydration into 5-hydroxymethylfurfural: A DFT study",
+    "authors": "Meneses-Olmedo L.M.; Cuesta Hoyos S.; Salgado Moran G.; Cardona Villada W.; Gerli Candia L.; Mendoza-Huizar L.H.",
+    "journal": "Computational and Theoretical Chemistry",
+    "year": 2020,
+    "doi": "10.1016/j.comptc.2020.113009",
+    "areas": ["computational", "mechanisms"],
+    "summary": {
+      "en": "Producing 5-hydroxymethylfurfural from renewable sugars is an important route toward bio-based chemical feedstocks. This density-functional study compares acid-catalysed dehydration of fructose and tagatose, exploring why their reaction pathways differ. The authors propose an alternative pathway that avoids a tautomerisation step and lowers a calculated activation barrier. The work helps connect sugar structure with reactivity and the selective formation of a useful platform molecule.",
+      "es": "La obtención de 5-hidroximetilfurfural a partir de azúcares renovables es de interés para producir materias primas químicas. Este estudio DFT compara la deshidratación ácida de fructosa y tagatosa y propone una ruta alternativa con una barrera calculada menor. El análisis conecta la estructura de los azúcares con su reactividad y selectividad."
+    },
+    "keywords": ["Fructose", "tagatose", "5-hydroxymethylfurfural", "dehydration", "DFT"],
+    "abstractUrl": "https://doi.org/10.1016/j.comptc.2020.113009",
+    "source": "Supplied catalogue; Crossref unavailable: 429",
+    "kind": "research"
+  },
+  {
+    "id": 29,
+    "title": "Comparative study of the nucleophilic attack step in the proteases catalytic activity: A theoretical study",
+    "authors": "Cuesta S.A.; Mora J.R.; Zambrano C.H.; Torres F.J.; Rincón L.",
+    "journal": "Molecular Physics",
+    "year": 2020,
+    "doi": "10.1080/00268976.2019.1705412",
+    "areas": ["biocatalysis", "computational", "mechanisms"],
+    "summary": {
+      "en": "Proteases use different catalytic groups to break peptide bonds, but some key reaction steps can be compared through common models. This theoretical study uses density-functional calculations to investigate the nucleophilic attack step for cysteine, threonine, serine, aspartyl and zinc-dependent protease systems. Comparing these simplified mechanisms reveals how catalytic chemistry influences bond hydrolysis. The findings provide conceptual insight into enzyme action rather than a complete model of every protein.",
+      "es": "Este estudio teórico compara el ataque nucleofílico en modelos de diferentes familias de proteasas mediante cálculos DFT. Examina cómo la naturaleza del grupo catalítico influye en la hidrólisis del enlace peptídico. Los modelos simplificados permiten identificar principios químicos compartidos, pero no representan de forma completa cada proteína ni todo su entorno biológico."
+    },
+    "keywords": [
+      "Proteases",
+      "enzymatic hydrolysis",
+      "nucleophilic attack",
+      "catalytic mechanisms"
+    ],
+    "abstractUrl": "https://doi.org/10.1080/00268976.2019.1705412",
+    "source": "Supplied catalogue; Crossref unavailable: 429",
+    "kind": "research"
+  },
+  {
+    "id": 30,
+    "title": "Sulfonylation of Five-Membered Aromatic Heterocycles Compounds through Nucleophilic Aromatic Substitution: Concerted or Stepwise Mechanism?",
+    "authors": "Cuesta S.; Cordova-Sintjago T.; Ramón Mora J.",
+    "journal": "ChemistrySelect",
+    "year": 2020,
+    "doi": "10.1002/slct.202000656",
+    "areas": ["computational", "mechanisms"],
+    "summary": {
+      "en": "When nucleophiles replace groups on five-membered aromatic heterocycles, the reaction may proceed in a single concerted step or through an intermediate. This quantum-chemical study analyses 14 sulfonylation reactions, varying ring atoms, substituents, nucleophiles and leaving groups. Most cases were predicted to follow concerted pathways, with only two favouring a stepwise mechanism. The analysis connects molecular structure with activation barriers and reaction selectivity.",
+      "es": "Las sustituciones en heterociclos aromáticos de cinco miembros pueden ocurrir en una etapa concertada o mediante un intermedio. Este trabajo compara reacciones de sulfonilación con distintos átomos del anillo, sustituyentes, nucleófilos y grupos salientes. El análisis cuántico conecta la estructura molecular con la preferencia de mecanismo, las barreras energéticas y la selectividad."
+    },
+    "keywords": [
+      "Sulfonylation",
+      "aromatic substitution",
+      "concerted mechanism",
+      "intermediates",
+      "DFT"
+    ],
+    "abstractUrl": "https://doi.org/10.1002/slct.202000656",
+    "source": "Supplied catalogue; Crossref unavailable: 429",
+    "kind": "research"
+  },
+  {
+    "id": 31,
+    "title": "Theoretical investigation of the molecular structure and molecular docking of etoricoxib",
+    "authors": "Sadasivam K.; Salgado Moran G.; Mendoza-Huizar L.H.; Cardona Villada W.; Gerli Candia L.; Meneses-Olmedo L.M.; Cuesta Hoyos S.",
+    "journal": "Journal of the Chilean Chemical Society",
+    "year": 2020,
+    "doi": "10.4067/S0717-97072020000204804",
+    "areas": ["computational"],
+    "summary": {
+      "en": "Etoricoxib is a selective cyclooxygenase-2 inhibitor used in pain and inflammation management. This study uses density-functional calculations to compare its molecular properties in different environments and docking to examine interactions with the COX-2 binding site. The calculations suggest solvent-dependent electronic behaviour and several possible protein contacts. These findings offer a structural explanation for aspects of drug binding but are not new clinical efficacy measurements.",
+      "es": "Se estudian propiedades del etoricoxib mediante DFT en diferentes entornos y acoplamiento con COX-2. Los cálculos exploran cambios electrónicos dependientes del medio y posibles contactos con la proteína. El trabajo aporta una explicación estructural de aspectos de la unión molecular; no presenta nuevas mediciones de eficacia clínica del fármaco."
+    },
+    "keywords": ["Etoricoxib", "COX-2", "DFT", "molecular docking", "pain pharmacology"],
+    "abstractUrl": "https://doi.org/10.4067/S0717-97072020000204804",
+    "source": "Supplied catalogue; Crossref unavailable: 429",
+    "kind": "research"
+  },
+  {
+    "id": 32,
+    "title": "Molecular modeling of four Dermaseptin-related peptides of the gliding tree frog Agalychnis spurrelli",
+    "authors": "Cuesta S.; Gallegos F.; Arias J.; Pilaquinga F.; Blasco-Zúñiga A.; Proaño-Bolaños C.; Rivera M.; Meneses L.",
+    "journal": "Journal of Molecular Modeling",
+    "year": 2019,
+    "doi": "10.1007/s00894-019-4141-1",
+    "areas": ["computational", "antimicrobial"],
+    "summary": {
+      "en": "Four peptides related to dermaseptins were identified from the frog Agalychnis spurrelli and assessed using experimental and computational methods. After their sequences and antimicrobial activity were examined, modelling characterised their predicted structure, charge and interactions with microbial components. The analysis suggested positively charged, alpha-helical peptides that may act by damaging cell membranes rather than inhibiting specific enzymes. The work connects biodiversity research with antimicrobial peptide design.",
+      "es": "El estudio combina métodos experimentales y computacionales para investigar cuatro péptidos relacionados con dermaseptinas de Agalychnis spurrelli. Tras analizar secuencias y actividad antimicrobiana, el modelado examina estructura, carga e interacciones con componentes microbianos. Los resultados apoyan la alteración de membranas como posible mecanismo y conectan la biodiversidad con el diseño de péptidos."
+    },
+    "keywords": [
+      "Dermaseptins",
+      "amphibian peptides",
+      "antimicrobial activity",
+      "docking",
+      "membrane lysis"
+    ],
+    "abstractUrl": "https://doi.org/10.1007/s00894-019-4141-1",
+    "source": "Supplied catalogue; Crossref unavailable: 429",
+    "kind": "research"
+  },
+  {
+    "id": 33,
+    "title": "Computational Modeling of the Interaction of Silver Nanoparticles with the Lipid Layer of the Skin",
+    "authors": "Fabara A.; Cuesta S.; Pilaquinga F.; Meneses L.",
+    "journal": "Journal of Nanotechnology",
+    "year": 2018,
+    "doi": "10.1155/2018/4927017",
+    "areas": ["computational", "mechanisms"],
+    "summary": {
+      "en": "Silver nanoparticles are used in medical and consumer applications, making their interactions with skin components important to understand. This computational study models silver clusters alongside selected lipid-layer and coating-related molecules using density-functional theory. The calculated structures and interaction energies explore how silver may associate with biological constituents. These findings provide an atomistic starting point for questions about nanoparticle behaviour at the skin surface.",
+      "es": "Este estudio computacional modela interacciones entre agregados de plata y moléculas relacionadas con la capa lipídica de la piel. Mediante DFT se comparan estructuras y energías de interacción para explorar asociaciones a escala atómica. Los modelos constituyen un punto de partida para investigar el comportamiento de nanopartículas en superficies biológicas, sin establecer por sí solos seguridad o toxicidad."
+    },
+    "keywords": ["Silver nanoparticles", "skin lipids", "DFT", "nanoparticle interactions"],
+    "abstractUrl": "https://doi.org/10.1155/2018/4927017",
+    "source": "Supplied catalogue; Crossref unavailable: 429",
+    "kind": "research"
+  },
+  {
+    "id": 34,
+    "title": "On the reaction mechanism of the 3,4-dimethoxybenzaldehyde formation from 1-(3',4'-Dimethoxyphenyl)Propene",
+    "authors": "Cuesta S.; Arias J.; Gallegos F.; Alzate-Morales J.; Meneses L.",
+    "journal": "Molecules",
+    "year": 2018,
+    "doi": "10.3390/molecules23020412",
+    "areas": ["biocatalysis", "computational", "mechanisms"],
+    "summary": {
+      "en": "Lignin peroxidase helps break down lignin and related aromatic molecules. This study used density-functional theory to investigate non-enzymatic steps within a proposed pathway that converts a lignin-related substrate into veratraldehyde. The calculations trace radical formation, bond rearrangements and oxygen-containing intermediates, helping clarify how enzyme-triggered chemistry may continue outside the active site. The work contributes to a fuller mechanistic picture of oxidative lignin transformation.",
+      "es": "La lignina peroxidasa participa en transformaciones oxidativas de lignina y moléculas aromáticas relacionadas. Este estudio DFT examina pasos no enzimáticos de una ruta propuesta hacia veratraldehído. El seguimiento de radicales, reorganizaciones de enlace e intermedios con oxígeno ayuda a comprender cómo puede continuar la química iniciada por una enzima fuera de su sitio activo."
+    },
+    "keywords": [
+      "Lignin peroxidase",
+      "lignin degradation",
+      "radical reactions",
+      "DFT",
+      "enzymatic mechanisms"
+    ],
+    "abstractUrl": "https://doi.org/10.3390/molecules23020412",
+    "source": "Supplied catalogue; Crossref unavailable: 429",
+    "kind": "research"
+  },
+  {
+    "id": 35,
+    "title": "Computational study of vicarious nucleophilic substitution reactions",
+    "authors": "Meneses L.; Morocho S.; Castellanos A.; Cuesta S.",
+    "journal": "Journal of Molecular Modeling",
+    "year": 2017,
+    "doi": "10.1007/s00894-017-3464-z",
+    "areas": ["computational", "mechanisms"],
+    "summary": {
+      "en": "Vicarious nucleophilic substitution allows chemists to modify electron-poor aromatic compounds, but its detailed reaction pathway can be difficult to observe directly. This computational investigation applies quantum-chemical concepts, including reaction force and electronic rearrangement, to analyse representative substitution reactions. By examining changes along proposed reaction coordinates, the work provides mechanistic insight into bond formation and cleavage in this useful class of aromatic transformations.",
+      "es": "La sustitución nucleofílica vicaria permite modificar compuestos aromáticos pobres en electrones. Este trabajo aplica herramientas de química cuántica para analizar cambios electrónicos y de enlace a lo largo de rutas de reacción propuestas. La interpretación de la fuerza de reacción y la reorganización electrónica aporta información mecanística sobre esta clase de transformaciones."
+    },
+    "keywords": [
+      "Vicarious nucleophilic substitution",
+      "aromatic chemistry",
+      "reaction force",
+      "quantum chemistry"
+    ],
+    "abstractUrl": "https://doi.org/10.1007/s00894-017-3464-z",
+    "source": "Supplied catalogue; Crossref unavailable: 429",
+    "kind": "research"
+  }
+]
