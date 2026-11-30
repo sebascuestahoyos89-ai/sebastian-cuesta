@@ -2,9 +2,7 @@ import type { ReactNode } from "react";
 import { cn } from "@/lib/utils";
 
 export function Container({ className, children }: { className?: string; children: ReactNode }) {
-  return (
-    <div className={cn("mx-auto max-w-7xl px-4 sm:px-6 lg:px-8", className)}>{children}</div>
-  );
+  return <div className={cn("mx-auto max-w-7xl px-4 sm:px-6 lg:px-8", className)}>{children}</div>;
 }
 
 export function PageHeader({
@@ -20,7 +18,9 @@ export function PageHeader({
     <section className="border-b border-border bg-gradient-hero">
       <Container className="py-14 sm:py-20">
         {eyebrow && (
-          <p className="text-sm font-semibold uppercase tracking-[0.18em] text-primary">{eyebrow}</p>
+          <p className="text-sm font-semibold uppercase tracking-[0.18em] text-primary">
+            {eyebrow}
+          </p>
         )}
         <h1 className="mt-3 max-w-3xl text-3xl font-extrabold leading-tight text-foreground sm:text-4xl md:text-5xl">
           {title}
@@ -41,7 +41,7 @@ export function SectionHeading({
   className,
 }: {
   eyebrow?: string;
-  title: string;
+  title: ReactNode;
   className?: string;
 }) {
   return (
