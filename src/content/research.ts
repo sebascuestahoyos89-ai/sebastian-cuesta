@@ -200,7 +200,7 @@ export const architecture = {
     technical: "Technical Expertise",
     catalogue: "Publication catalogue",
     catalogueIntro:
-      "Explore 35 publications across four overlapping research areas. Filter by one or more areas, search the catalogue, or change the year order.",
+      "Explore scientific publications across four overlapping research areas.",
     catalogueNote:
       "Original titles are retained. Summaries explain the research in plain language; the linked official records provide abstracts and full bibliographic details.",
     any: "Selected areas are combined: papers matching any selected area are shown.",
@@ -230,7 +230,7 @@ export const architecture = {
     technical: "Experiencia técnica",
     catalogue: "Catálogo de publicaciones",
     catalogueIntro:
-      "Explora 35 publicaciones en cuatro áreas de investigación que se complementan. Filtra por una o varias áreas, busca en el catálogo o cambia el orden por año.",
+      "Explora publicaciones científicas en cuatro áreas de investigación que se complementan.",
     catalogueNote:
       "Se conservan los títulos originales. Las síntesis explican la investigación en lenguaje accesible; los registros oficiales enlazados ofrecen los resúmenes y los datos bibliográficos completos.",
     any: "Se muestran los artículos que coinciden con cualquiera de las áreas seleccionadas.",

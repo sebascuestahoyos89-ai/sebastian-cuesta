@@ -5,6 +5,7 @@ import { ExpertiseCard } from "@/components/site/ExpertiseCard";
 import { ExpertiseIcon } from "@/components/site/ExpertiseIcon";
 import { publications } from "@/content/publications";
 import { architecture, researchAreas } from "@/content/research";
+import { catalogueUi } from "@/content/catalogue-ui";
 import { useLang } from "@/lib/i18n";
 export function ResearchView() {
   const { lang, content } = useLang();
@@ -37,7 +38,7 @@ export function ResearchView() {
       </section>
       {researchAreas[lang].map((a, i) => {
         const project = a.project >= 0 ? content.projects[a.project] : undefined;
-        const related = publications.filter((p) => p.areas.includes(a.id));
+        const related = publications.filter((p) => p.researchAreas.includes(a.id));
         return (
           <section
             key={a.id}
@@ -120,9 +121,15 @@ export function ResearchView() {
               </div>
               <div className="mt-8">
                 <h3 className="font-semibold">{t.related}</h3>
+                <Link
+                  href={"/publications?area=" + a.id}
+                  className="mt-2 inline-block text-sm font-semibold text-primary hover:underline"
+                >
+                  {catalogueUi[lang].areaLink} →
+                </Link>
                 <ul className="mt-3 grid gap-3 sm:grid-cols-2">
                   {related.slice(0, 3).map((p) => (
-                    <li key={p.doi}>
+                    <li key={p.id}>
                       <Link
                         href={`/publications#publication-${p.id}`}
                         className="block rounded-xl border border-border p-4 text-sm leading-relaxed hover:border-primary"

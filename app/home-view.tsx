@@ -157,7 +157,7 @@ export function HomeView() {
           </div>
           <div className="mt-10 grid gap-6 md:grid-cols-2">
             {featured.map((p) => (
-              <ResearchPublicationCard key={p.doi} pub={p} />
+              <ResearchPublicationCard key={p.id} pub={p} />
             ))}
           </div>
         </Container>

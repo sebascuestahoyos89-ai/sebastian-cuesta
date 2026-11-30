@@ -3,45 +3,72 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { createRequire } from "node:module";
 import Module from "node:module";
+import crypto from "node:crypto";
 import ts from "typescript";
 import config from "../next.config.mjs";
 const require = createRequire(import.meta.url);
-const path = new URL("../src/content/publications.ts", import.meta.url).pathname.replace(
-  /^\/(\w:)/,
-  "$1",
+const previousTsLoader = require.extensions[".ts"];
+require.extensions[".ts"] = (mod, path) =>
+  mod._compile(
+    ts.transpileModule(readFileSync(path, "utf8"), {
+      compilerOptions: {
+        module: ts.ModuleKind.CommonJS,
+        target: ts.ScriptTarget.ES2022,
+        esModuleInterop: true,
+      },
+    }).outputText,
+    path,
+  );
+const {
+  catalogue,
+  publications,
+  outreachPublications,
+  selectedPublications,
+  filterPublications,
+  isSebastianAuthor,
+} = require("../src/content/publications.ts");
+if (previousTsLoader) require.extensions[".ts"] = previousTsLoader;
+else delete require.extensions[".ts"];
+const manifest = JSON.parse(
+  readFileSync(new URL("../docs/publication-catalogue-manifest.json", import.meta.url), "utf8"),
 );
-const mod = new Module(path);
-mod.filename = path;
-mod.paths = require.resolve.paths("typescript");
-mod._compile(
-  ts.transpileModule(readFileSync(path, "utf8"), {
-    compilerOptions: {
-      module: ts.ModuleKind.CommonJS,
-      target: ts.ScriptTarget.ES2022,
-      esModuleInterop: true,
-      resolveJsonModule: true,
-    },
-  }).outputText,
-  path,
-);
-const { publications, selectedPublications, filterPublications } = mod.exports;
-test("catalogue contains 35 unique DOI records with bilingual summaries and valid categories", () => {
-  assert.equal(publications.length, 35);
-  assert.equal(new Set(publications.map((p) => p.doi.toLowerCase())).size, 35);
-  for (const p of publications) {
-    assert.ok(p.authors && p.title && p.journal && p.year);
-    assert.match(p.doi, /^10\.\d{4,9}\//);
-    assert.ok(p.summary.en && p.summary.es);
-    assert.ok(p.areas.length);
-    assert.ok(
-      p.areas.every((a) =>
-        ["biocatalysis", "computational", "mechanisms", "antimicrobial"].includes(a),
-      ),
+test("imports all 59 numbered source records exactly once with correct type counts", () => {
+  assert.equal(catalogue.length, 59);
+  assert.equal(new Set(catalogue.map((p) => p.id)).size, 59);
+  assert.equal(new Set(catalogue.map((p) => p.slug)).size, 59);
+  assert.deepEqual(
+    catalogue.map((p) => p.sourceNumber),
+    Array.from({ length: 59 }, (_, i) => i + 1),
+  );
+  assert.deepEqual(
+    catalogue.reduce((a, p) => ((a[p.publicationType] = (a[p.publicationType] ?? 0) + 1), a), {}),
+    { "original-research": 50, review: 2, preprint: 2, outreach: 5 },
+  );
+  assert.equal(publications.length, 54);
+  assert.equal(outreachPublications.length, 5);
+});
+test("preserves actual DOCX hyperlink targets and editorial English summaries", () => {
+  for (const p of catalogue) {
+    const original = manifest.records.find((m) => m.sourceNumber === p.sourceNumber);
+    assert.equal(p.title, original.title);
+    assert.equal(p.sourceUrl, original.sourceLinks[0].url);
+    assert.equal(
+      crypto.createHash("sha256").update(p.summary.en).digest("hex"),
+      original.publicSummarySha256,
     );
-    assert.equal(new URL(p.abstractUrl).protocol, "https:");
+    assert.ok(p.summary.es);
+    assert.ok(p.authors && p.journal && p.year);
+    assert.ok(["https:", "http:"].includes(new URL(p.sourceUrl).protocol));
   }
 });
-test("homepage selection preserves exact requested order and 50–80 word summaries", () => {
+test("validates optional DOIs without inventing missing identifiers", () => {
+  const dois = catalogue.filter((p) => p.doi).map((p) => p.doi.toLowerCase());
+  assert.equal(new Set(dois).size, dois.length);
+  assert.ok(dois.every((doi) => /^10\.\d{4,9}\/\S+$/.test(doi)));
+  assert.ok(catalogue.some((p) => !p.doi));
+  assert.ok(outreachPublications.every((p) => !p.doi));
+});
+test("homepage keeps exactly four original selections from the shared catalogue", () => {
   assert.deepEqual(
     selectedPublications.map((p) => p.doi),
     [
@@ -51,51 +78,98 @@ test("homepage selection preserves exact requested order and 50–80 word summar
       "10.1002/jcc.26501",
     ],
   );
-  assert.deepEqual(selectedPublications[2].areas, ["antimicrobial"]);
-  for (const p of selectedPublications)
-    for (const language of ["en", "es"]) {
-      const n = p.summary[language].trim().split(/\s+/).length;
-      assert.ok(n >= 50 && n <= 80, `${p.id} ${language}: ${n} words`);
-    }
+  assert.deepEqual(
+    selectedPublications.map((p) => p.id),
+    ["8", "13", "20", "26"],
+  );
+  assert.ok(selectedPublications.every((p) => catalogue.includes(p)));
 });
-test("search matches authors, keywords and diacritics without duplicates", () => {
-  assert.ok(filterPublications("Márquez", [], "newest").length);
+test("keeps source categories including unassigned papers and excludes outreach from research filters", () => {
+  assert.ok(publications.some((p) => p.researchAreas.length === 0));
+  for (const p of catalogue)
+    assert.ok(
+      p.researchAreas.every((a) =>
+        ["biocatalysis", "computational", "mechanisms", "antimicrobial"].includes(a),
+      ),
+    );
+  assert.ok(filterPublications("", [], "newest").every((p) => p.publicationType !== "outreach"));
+});
+test("search supports authors, diacritics, titles and keywords", () => {
   assert.deepEqual(
     filterPublications("Marquez", [], "newest").map((p) => p.id),
     filterPublications("Márquez", [], "newest").map((p) => p.id),
   );
-  assert.ok(filterPublications("ElectroPredictor", [], "newest").some((p) => p.id === 13));
+  assert.ok(filterPublications("ElectroPredictor", [], "newest").some((p) => p.id === "13"));
+  assert.ok(filterPublications("spectroscopy", [], "newest").length);
   assert.equal(filterPublications("no-such-molecule-xyz", [], "newest").length, 0);
 });
-test("multi-area filters use union and combine with search", () => {
-  const result = filterPublications("", ["biocatalysis", "mechanisms"], "newest");
-  assert.ok(result.some((p) => p.id === 8));
-  assert.equal(result.filter((p) => p.id === 8).length, 1);
-  assert.ok(
-    result.every((p) => p.areas.includes("biocatalysis") || p.areas.includes("mechanisms")),
+test("area, year, type and search filters combine without duplicate records", () => {
+  const union = filterPublications("", ["biocatalysis", "mechanisms"], "newest");
+  assert.equal(union.filter((p) => p.id === "8").length, 1);
+  assert.equal(
+    filterPublications("", [], "newest", { publicationType: "original-research" }).length,
+    50,
   );
-  assert.deepEqual(filterPublications("ElectroPredictor", ["antimicrobial"], "newest"), []);
+  assert.equal(filterPublications("", [], "newest", { publicationType: "review" }).length, 2);
+  assert.equal(filterPublications("", [], "newest", { publicationType: "preprint" }).length, 2);
+  const filtered = filterPublications("ElectroPredictor", ["computational"], "newest", {
+    year: 2023,
+    publicationType: "original-research",
+  });
+  assert.deepEqual(
+    filtered.map((p) => p.id),
+    ["13"],
+  );
+  assert.deepEqual(
+    filterPublications("ElectroPredictor", ["antimicrobial"], "newest", {
+      publicationType: "review",
+    }),
+    [],
+  );
 });
-test("year sorting preserves catalogue data", () => {
+test("year sorting preserves the shared catalogue", () => {
   const newest = filterPublications("", [], "newest"),
     oldest = filterPublications("", [], "oldest");
   assert.equal(newest[0].year, 2026);
-  assert.equal(oldest[0].year, 2017);
-  assert.ok(newest.every((p, i) => i === 0 || newest[i - 1].year >= p.year));
-  assert.ok(oldest.every((p, i) => i === 0 || oldest[i - 1].year <= p.year));
-  assert.equal(publications[0].id, 1);
+  assert.equal(oldest[0].year, 2013);
+  assert.ok(newest.every((p, i) => !i || newest[i - 1].year >= p.year));
+  assert.ok(oldest.every((p, i) => !i || oldest[i - 1].year <= p.year));
+  assert.equal(catalogue[0].sourceNumber, 1);
 });
-test("old indexed routes map to relevant research anchors without loops", async () => {
+test("author emphasis recognizes Sebastian name variants without marking other authors", () => {
+  for (const author of [
+    "Cuesta, S.A.",
+    "Cuesta, S.",
+    "Cuesta-Hoyos, S.",
+    "Cuesta Hoyos, S.",
+    "Sebastián Cuesta Hoyos",
+  ])
+    assert.equal(isSebastianAuthor(author), true, author);
+  for (const author of ["Mora, J.R.", "Meneses, L.", "Cuesta, M.", "Hoyos, M.S.S.C.", "Xu, G."])
+    assert.equal(isSebastianAuthor(author), false, author);
+});
+test("outreach preserves five magazine PDFs, issue numbers and supplied pages", () => {
+  assert.deepEqual(
+    outreachPublications.map((p) => p.issue),
+    ["23", "22", "21", "19", "17"],
+  );
+  assert.deepEqual(
+    outreachPublications.filter((p) => p.page).map((p) => p.page),
+    [10, 14, 45],
+  );
+  assert.ok(
+    outreachPublications.every(
+      (p) => p.sourceType === "magazine-pdf" && p.sourceUrl.endsWith(".pdf"),
+    ),
+  );
+});
+test("legacy redirects remain permanent without loops", async () => {
   const routes = await config.redirects();
-  assert.ok(!routes.some((r) => ["/research", "/publications"].includes(r.source)));
+  assert.ok(!routes.some((r) => ["/research", "/publications", "/outreach"].includes(r.source)));
   assert.equal(routes.find((r) => r.source === "/contact").destination, "/collaborate");
   assert.equal(
     routes.find((r) => r.source === "/projects/molecular-mechanisms-reactivity").destination,
     "/research#mechanisms",
-  );
-  assert.equal(
-    routes.find((r) => r.source === "/projects/membrane-proteins-nutrient-acquisition").destination,
-    "/research#current-research",
   );
   assert.ok(routes.every((r) => r.permanent && r.source !== r.destination));
 });

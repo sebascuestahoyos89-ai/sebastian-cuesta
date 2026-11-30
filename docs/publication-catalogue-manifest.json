@@ -1,0 +1,1364 @@
+{
+  "sourceDocument": "Scientific_Publication_Catalogue_Web_Updated.docx",
+  "sourceSha256": "d50119d8aab6dd1f6477bb2af3d2d012f662c9e7d664fa5ef9430494a8707ca4",
+  "records": [
+    {
+      "sourceNumber": 1,
+      "id": "1",
+      "title": "Alternative enzymatic pathways to penicillin antibiotics",
+      "sourceUrl": "https://doi.org/10.1038/s41467-026-72466-w",
+      "sourceLinks": [
+        {
+          "text": "Read publication / original source",
+          "url": "https://doi.org/10.1038/s41467-026-72466-w"
+        }
+      ],
+      "originalSummarySha256": "95c7a703023db6279baca966ae813c4ea0003c241b6d83df93c63ae1b7836185",
+      "publicSummarySha256": "95c7a703023db6279baca966ae813c4ea0003c241b6d83df93c63ae1b7836185",
+      "notes": [
+        "Previously source-checked; expanded with explanatory context."
+      ],
+      "verificationStatus": "source-checked",
+      "doiProvenance": "DOCX hyperlink",
+      "originalAuthors": "Saha, P.; Xu, G.; Panda, D.; Smith, D.; Thong, W.L.; Ward, L.; Bering, L.; Cuesta-Hoyos, S.; Shepherd, S.A.; Micklefield, J.",
+      "originalResearchAreas": "Biocatalysis  ·  Mechanism & Reactivity  ·  Antimicrobial & Anti-infective",
+      "originalVenue": "Nature Communications  ·  2026",
+      "publicationType": "original-research"
+    },
+    {
+      "sourceNumber": 2,
+      "id": "catalogue-002",
+      "title": "The Mechanism of Acid-Catalyzed Decarboxylation of Aromatic o-Hydroxycarboxylic Acids: Insights from o-Hydroxynaphthoic Acids",
+      "sourceUrl": "https://doi.org/10.1021/acs.joc.6c00800",
+      "sourceLinks": [
+        {
+          "text": "Read publication / original source",
+          "url": "https://doi.org/10.1021/acs.joc.6c00800"
+        }
+      ],
+      "originalSummarySha256": "37081c981eb2a473b0c3f9ab5bd2931f9ef9971ff1494432ec620871dab315bf",
+      "publicSummarySha256": "37081c981eb2a473b0c3f9ab5bd2931f9ef9971ff1494432ec620871dab315bf",
+      "notes": [
+        "Previously source-checked; expanded with explanatory context."
+      ],
+      "verificationStatus": "source-checked",
+      "doiProvenance": "DOCX hyperlink",
+      "originalAuthors": "Farias, M.O.; Keller, M.H.; Cuesta, S.A.; Mora, J.R.; Souza, B.S.",
+      "originalResearchAreas": "Computational & AI  ·  Mechanism & Reactivity",
+      "originalVenue": "The Journal of Organic Chemistry  ·  2026",
+      "publicationType": "original-research"
+    },
+    {
+      "sourceNumber": 3,
+      "id": "2",
+      "title": "Hybrid Computational Framework Integrating Ensemble Learning, Molecular Docking, and Dynamics for Predicting Antimalarial Efficacy of Malaria Box Compounds",
+      "sourceUrl": "https://doi.org/10.3390/ijms27041875",
+      "sourceLinks": [
+        {
+          "text": "Read publication / original source",
+          "url": "https://doi.org/10.3390/ijms27041875"
+        }
+      ],
+      "originalSummarySha256": "99a32c094a64280aeddfbc47d8c4d3a4a117a3453ee604e926ee514e833ab283",
+      "publicSummarySha256": "99a32c094a64280aeddfbc47d8c4d3a4a117a3453ee604e926ee514e833ab283",
+      "notes": [
+        "Source consulted during revision; summary includes explanatory context."
+      ],
+      "verificationStatus": "source-checked",
+      "doiProvenance": "DOCX hyperlink",
+      "originalAuthors": "Moreno, M.; Cuesta, S.A.; Mora, J.R.; Márquez Brazon, E.A.; Paz, J.L.; Agüero-Chapin, G.; Pérez-Pérez, N.; García-Jacas, C.R.",
+      "originalResearchAreas": "Computational & AI  ·  Antimicrobial & Anti-infective",
+      "originalVenue": "International Journal of Molecular Sciences  ·  2026",
+      "publicationType": "original-research"
+    },
+    {
+      "sourceNumber": 4,
+      "id": "3",
+      "title": "Phytochemical profiling, antioxidant properties, and anticancer activity of Pourouma cecropiifolia Mart. from the Ecuadorian Amazon",
+      "sourceUrl": "https://doi.org/10.1038/s41538-025-00503-x",
+      "sourceLinks": [
+        {
+          "text": "Read publication / original source",
+          "url": "https://doi.org/10.1038/s41538-025-00503-x"
+        }
+      ],
+      "originalSummarySha256": "3613d80aadd3470e6b0867e29cc9847fdb22304fb5a5ceade43aa3022b10136a",
+      "publicSummarySha256": "3613d80aadd3470e6b0867e29cc9847fdb22304fb5a5ceade43aa3022b10136a",
+      "notes": [
+        "Source consulted during revision; summary includes explanatory context."
+      ],
+      "verificationStatus": "source-checked",
+      "doiProvenance": "DOCX hyperlink",
+      "originalAuthors": "Méndez-Durazno, C.; Cisneros-Pérez, P.A.; Mogollón, N.G.; Mora, J.R.; Cuesta, S.A.; Bailón-Moscoso, N.; Romero-Benavides, J.C.; Monge-Sevilla, R.; Fernández, L.; Romero-Estévez, D.; et al.",
+      "originalResearchAreas": "Outside the four selected areas / not assigned",
+      "originalVenue": "npj Science of Food  ·  2025",
+      "publicationType": "original-research"
+    },
+    {
+      "sourceNumber": 5,
+      "id": "4",
+      "title": "Discovering New Tyrosinase Inhibitors by Using In Silico Modelling, Molecular Docking, and Molecular Dynamics",
+      "sourceUrl": "https://www.mdpi.com/1424-8247/18/3/418",
+      "sourceLinks": [
+        {
+          "text": "Read publication / original source",
+          "url": "https://www.mdpi.com/1424-8247/18/3/418"
+        }
+      ],
+      "originalSummarySha256": "b8ee5bfc8c2e5f3aeb54a9b93d60ccb99c431b949b64cc9df0b0fb59d621bed7",
+      "publicSummarySha256": "b8ee5bfc8c2e5f3aeb54a9b93d60ccb99c431b949b64cc9df0b0fb59d621bed7",
+      "notes": [
+        "Source consulted during revision; summary includes explanatory context."
+      ],
+      "verificationStatus": "source-checked",
+      "doiProvenance": "Existing 35-record supplied bibliography",
+      "originalAuthors": "OréMaldonado, K.A.; Cuesta, S.A.; Mora, J.R.; Loroño, M.A.; Paz, J.L.",
+      "originalResearchAreas": "Computational & AI",
+      "originalVenue": "Pharmaceuticals  ·  2025",
+      "publicationType": "original-research"
+    },
+    {
+      "sourceNumber": 6,
+      "id": "5",
+      "title": "Using computer modeling to find new LRRK2 inhibitors for parkinson’s disease",
+      "sourceUrl": "https://doi.org/10.1038/s41598-025-86926-8",
+      "sourceLinks": [
+        {
+          "text": "Read publication / original source",
+          "url": "https://doi.org/10.1038/s41598-025-86926-8"
+        }
+      ],
+      "originalSummarySha256": "81fb0c6c695f7cc57b4e1b3ff740a27c5e10af9e9582739bee0352a1992232b7",
+      "publicSummarySha256": "81fb0c6c695f7cc57b4e1b3ff740a27c5e10af9e9582739bee0352a1992232b7",
+      "notes": [
+        "Source consulted during revision; summary includes explanatory context."
+      ],
+      "verificationStatus": "source-checked",
+      "doiProvenance": "DOCX hyperlink",
+      "originalAuthors": "García, M.C.; Cuesta, S.A.; Mora, J.R.; Paz, J.L.; Marrero-Ponce, Y.; Alexis, F.; Márquez, E.A.",
+      "originalResearchAreas": "Computational & AI",
+      "originalVenue": "Scientific Reports  ·  2025",
+      "publicationType": "original-research"
+    },
+    {
+      "sourceNumber": 7,
+      "id": "6",
+      "title": "Enzymatic Cascades for Stereoselective and Regioselective Amide Bond Assembly",
+      "sourceUrl": "https://doi.org/10.1002/anie.202422185",
+      "sourceLinks": [
+        {
+          "text": "Read publication / original source",
+          "url": "https://doi.org/10.1002/anie.202422185"
+        }
+      ],
+      "originalSummarySha256": "b3e062c259a78c84a1bfa0f5e384b6e220a93832363d56ea4311c26b5d76a265",
+      "publicSummarySha256": "b3e062c259a78c84a1bfa0f5e384b6e220a93832363d56ea4311c26b5d76a265",
+      "notes": [
+        "Source consulted during revision; summary includes explanatory context."
+      ],
+      "verificationStatus": "source-checked",
+      "doiProvenance": "DOCX hyperlink",
+      "originalAuthors": "Torri, D.; Bering, L.; Yates, L.R.L.; Angiolini, S.M.; Xu, G.; Cuesta-Hoyos, S.; Sheppard, S.A.; Micklefield, J.",
+      "originalResearchAreas": "Biocatalysis  ·  Mechanism & Reactivity",
+      "originalVenue": "Angewandte Chemie International Edition  ·  2025",
+      "publicationType": "original-research"
+    },
+    {
+      "sourceNumber": 8,
+      "id": "11",
+      "title": "Molecular Modeling of Vasodilatory Activity: Unveiling Novel Candidates Through Density Functional Theory, QSAR, and Molecular Dynamics",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/39684360/",
+      "sourceLinks": [
+        {
+          "text": "Read publication / original source",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39684360/"
+        }
+      ],
+      "originalSummarySha256": "a5b0fdccac6b786769984ecdf5e9132b0500ba601f24fa3a72705d95361cfa15",
+      "publicSummarySha256": "a5b0fdccac6b786769984ecdf5e9132b0500ba601f24fa3a72705d95361cfa15",
+      "notes": [
+        "Source consulted during revision; summary includes explanatory context."
+      ],
+      "verificationStatus": "source-checked",
+      "doiProvenance": "Existing 35-record supplied bibliography",
+      "originalAuthors": "Bernal, A.; Márquez, E.A.; Flores-Sumoza, M.; Cuesta, S.A.; Mora, J.R.; Paz, J.L.; Mendoza-Mendoza, A.; Rodríguez-Macías, J.; Salazar, F.; Insuasty, D.; Marrero-Ponce, Y.; Agüero-Chapin, G.; Flores-Morales, V.; Carrascal-Hernández, D.C.",
+      "originalResearchAreas": "Computational & AI  ·  Mechanism & Reactivity",
+      "originalVenue": "International Journal of Molecular Sciences  ·  2024",
+      "publicationType": "original-research"
+    },
+    {
+      "sourceNumber": 9,
+      "id": "9",
+      "title": "Computational approaches for lead compound discovery in dipeptidyl peptidase-4 inhibition using machine learning and molecular dynamics techniques",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/39002224/",
+      "sourceLinks": [
+        {
+          "text": "Read publication / original source",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39002224/"
+        }
+      ],
+      "originalSummarySha256": "ef511caff67660c719a462ba731d5590f397627f7c844462d9fd2acf0805d616",
+      "publicSummarySha256": "ef511caff67660c719a462ba731d5590f397627f7c844462d9fd2acf0805d616",
+      "notes": [
+        "Source consulted during revision; summary includes explanatory context."
+      ],
+      "verificationStatus": "source-checked",
+      "doiProvenance": "Existing 35-record supplied bibliography",
+      "originalAuthors": "De La Torre, S.; Cuesta, S.A.; Calle, L.; Mora, J.R.; Paz, J.L.; Espinoza-Montero, P.J.; Flores-Sumoza, M.; Márquez, E.A.",
+      "originalResearchAreas": "Computational & AI",
+      "originalVenue": "Computational Biology and Chemistry  ·  2024",
+      "publicationType": "original-research"
+    },
+    {
+      "sourceNumber": 10,
+      "id": "10",
+      "title": "Bioactivity of synthetic peptides from Ecuadorian frog skin secretions against Leishmania mexicana, Plasmodium falciparum, and Trypanosoma cruzi",
+      "sourceUrl": "https://doi.org/10.1128/spectrum.03339-23",
+      "sourceLinks": [
+        {
+          "text": "Read publication / original source",
+          "url": "https://doi.org/10.1128/spectrum.03339-23"
+        }
+      ],
+      "originalSummarySha256": "b981b99bde573bba8f0d7be332b5f2917a46c44ba4bb031f1c572ae2fa6ca82a",
+      "publicSummarySha256": "b981b99bde573bba8f0d7be332b5f2917a46c44ba4bb031f1c572ae2fa6ca82a",
+      "notes": [
+        "Source consulted during revision; summary includes explanatory context."
+      ],
+      "verificationStatus": "source-checked",
+      "doiProvenance": "DOCX hyperlink",
+      "originalAuthors": "Proaño-Bolaños, C.; Morán-Marcillo, G.; Espinosa de los Monteros-Silva, N.; Bermúdez-Puga, S.; Salazar, M.A.; Blasco-Zúñiga, A.; Cuesta, S.; Molina, C.; Espinosa, F.; Meneses, L.; Rojas-Silva, P.; Zapata Mena, S.; Sáenz, F.E.; Rivera I., M.; Costales, J.A.",
+      "originalResearchAreas": "Antimicrobial & Anti-infective",
+      "originalVenue": "Microbiology Spectrum  ·  2024",
+      "publicationType": "original-research"
+    },
+    {
+      "sourceNumber": 11,
+      "id": "8",
+      "title": "Cryptic enzymatic assembly of peptides armed with β-lactone warheads",
+      "sourceUrl": "https://doi.org/10.1038/s41589-024-01657-7",
+      "sourceLinks": [
+        {
+          "text": "Read publication / original source",
+          "url": "https://doi.org/10.1038/s41589-024-01657-7"
+        }
+      ],
+      "originalSummarySha256": "390d3360ae311e556634e594101758a78b32447ef00cba83d549ad730d56f9f9",
+      "publicSummarySha256": "390d3360ae311e556634e594101758a78b32447ef00cba83d549ad730d56f9f9",
+      "notes": [
+        "Previously source-checked; expanded with explanatory context."
+      ],
+      "verificationStatus": "source-checked",
+      "doiProvenance": "DOCX hyperlink",
+      "originalAuthors": "Xu, G.; Torri, D.; Cuesta-Hoyos, S.; Panda, D.; Yates, L.R.; Zallot, R.; Bian, K.; Jia, D.; Iorgu, A.I.; Levy, C.; Shepherd, S.A.; Micklefield, J.",
+      "originalResearchAreas": "Biocatalysis  ·  Mechanism & Reactivity  ·  Antimicrobial & Anti-infective",
+      "originalVenue": "Nature chemical biology  ·  2024",
+      "publicationType": "original-research"
+    },
+    {
+      "sourceNumber": 12,
+      "id": "7",
+      "title": "Computational modelling of the antimicrobial peptides Cruzioseptin-4 extracted from the frog Cruziohyla calcarifer and Pictuseptin-1 extracted from the frog Boana picturata",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/38413681/",
+      "sourceLinks": [
+        {
+          "text": "Read publication / original source",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38413681/"
+        }
+      ],
+      "originalSummarySha256": "84f89ad6e88fa0138e07c1ec804f5348e17944e3f37b67c94c36fb9fca00c773",
+      "publicSummarySha256": "84f89ad6e88fa0138e07c1ec804f5348e17944e3f37b67c94c36fb9fca00c773",
+      "notes": [
+        "Source consulted during revision; summary includes explanatory context."
+      ],
+      "verificationStatus": "source-checked",
+      "doiProvenance": "Existing 35-record supplied bibliography",
+      "originalAuthors": "Rengifo-Lema, M.J.; Proaño-Bolaños, C.; Cuesta, S.; Meneses, L.",
+      "originalResearchAreas": "Computational & AI  ·  Antimicrobial & Anti-infective",
+      "originalVenue": "Scientific Reports  ·  2024",
+      "publicationType": "original-research"
+    },
+    {
+      "sourceNumber": 13,
+      "id": "13",
+      "title": "ElectroPredictor: An Application to Predict Mayr’s Electrophilicity E through Implementation of an Ensemble Model Based on Machine Learning Algorithms",
+      "sourceUrl": "https://doi.org/10.1021/acs.jcim.2c01367",
+      "sourceLinks": [
+        {
+          "text": "Read publication / original source",
+          "url": "https://doi.org/10.1021/acs.jcim.2c01367"
+        }
+      ],
+      "originalSummarySha256": "50412c50ff370885dc868a71e8a37b046ce6bc64e98d768027f96a2723474c59",
+      "publicSummarySha256": "50412c50ff370885dc868a71e8a37b046ce6bc64e98d768027f96a2723474c59",
+      "notes": [
+        "Source consulted during revision; summary includes explanatory context."
+      ],
+      "verificationStatus": "source-checked",
+      "doiProvenance": "DOCX hyperlink",
+      "originalAuthors": "Cuesta, S.A.; Moreno, M.; López, R.A.; Mora, J.R.; Paz, J.L.; Márquez, E.A.",
+      "originalResearchAreas": "Computational & AI  ·  Mechanism & Reactivity",
+      "originalVenue": "Journal of Chemical Information and Modeling  ·  2023",
+      "publicationType": "original-research"
+    },
+    {
+      "sourceNumber": 14,
+      "id": "12",
+      "title": "Study of potential inhibition of the estrogen receptor α by cannabinoids using an in silico approach: Agonist vs antagonist mechanism",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/36543006/",
+      "sourceLinks": [
+        {
+          "text": "Read publication / original source",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36543006/"
+        }
+      ],
+      "originalSummarySha256": "c7e21f595718bb61dee7da9c6da0803ca3bbb470484d66963b7841f6c789eb36",
+      "publicSummarySha256": "c7e21f595718bb61dee7da9c6da0803ca3bbb470484d66963b7841f6c789eb36",
+      "notes": [
+        "Source consulted during revision; summary includes explanatory context."
+      ],
+      "verificationStatus": "source-checked",
+      "doiProvenance": "Existing 35-record supplied bibliography",
+      "originalAuthors": "Rocha-Roa, C.; Cortes, E.; Cuesta, S.A.; Mora, J.R.; Paz, J.L.; Flores-Sumoza, M.; Márquez, E.A.",
+      "originalResearchAreas": "Computational & AI  ·  Mechanism & Reactivity",
+      "originalVenue": "Computers in Biology and Medicine  ·  2023",
+      "publicationType": "original-research"
+    },
+    {
+      "sourceNumber": 15,
+      "id": "catalogue-015",
+      "title": "Gas phase decomposition of t-butyl methyl ether catalyzed by different hydrogen halides: A dft study",
+      "sourceUrl": "https://infoanalitica-puce.edu.ec/index.php/infoanalitica/en/article/view/237",
+      "sourceLinks": [
+        {
+          "text": "Read publication / original source",
+          "url": "https://infoanalitica-puce.edu.ec/index.php/infoanalitica/en/article/view/237"
+        }
+      ],
+      "originalSummarySha256": "71e451fd6d419dc17eb103fe4425b43764aa6e2676db809cb318a442b596d7fe",
+      "publicSummarySha256": "71e451fd6d419dc17eb103fe4425b43764aa6e2676db809cb318a442b596d7fe",
+      "notes": [
+        "Source consulted during revision; summary includes explanatory context."
+      ],
+      "verificationStatus": "source-checked",
+      "doiProvenance": "No DOI supplied",
+      "originalAuthors": "Cuesta, S.A.; Mora, J.; Márquez, E.",
+      "originalResearchAreas": "Computational & AI  ·  Mechanism & Reactivity",
+      "originalVenue": "infoANALÍTICA  ·  2022",
+      "publicationType": "original-research"
+    },
+    {
+      "sourceNumber": 16,
+      "id": "14",
+      "title": "QSAR Studies, Molecular Docking, Molecular Dynamics, Synthesis, and Biological Evaluation of Novel Quinolinone-Based Thiosemicarbazones against Mycobacterium tuberculosis",
+      "sourceUrl": "https://www.mdpi.com/2079-6382/12/1/61",
+      "sourceLinks": [
+        {
+          "text": "Read publication / original source",
+          "url": "https://www.mdpi.com/2079-6382/12/1/61"
+        }
+      ],
+      "originalSummarySha256": "ba8732d44782e518d979568169d2eaa7ca76a838eb8c8945016d11def4bc38bd",
+      "publicSummarySha256": "ba8732d44782e518d979568169d2eaa7ca76a838eb8c8945016d11def4bc38bd",
+      "notes": [
+        "Editorial draft based on supplied catalogue and scientific context; verify against official abstract before publication."
+      ],
+      "verificationStatus": "editorial-review",
+      "doiProvenance": "Existing 35-record supplied bibliography",
+      "originalAuthors": "Valencia, J.; Rubio, V.; Puerto, G.; Vasquez, L.; Bernal, A.; Mora, J.R.; Cuesta, S.A.; Paz, J.L.; Insuasty, B.; Abonia, R.; et al.",
+      "originalResearchAreas": "Computational & AI  ·  Antimicrobial & Anti-infective",
+      "originalVenue": "Antibiotics  ·  2022",
+      "publicationType": "original-research"
+    },
+    {
+      "sourceNumber": 17,
+      "id": "16",
+      "title": "Searching glycolate oxidase inhibitors based on QSAR, molecular docking, and molecular dynamic simulation approaches",
+      "sourceUrl": "https://doi.org/10.1038/s41598-022-24196-4",
+      "sourceLinks": [
+        {
+          "text": "Read publication / original source",
+          "url": "https://doi.org/10.1038/s41598-022-24196-4"
+        }
+      ],
+      "originalSummarySha256": "8788fbc5169253ac37cc343c958b8cfda8d95d0ce82c1d64175a3129670b9e36",
+      "publicSummarySha256": "8788fbc5169253ac37cc343c958b8cfda8d95d0ce82c1d64175a3129670b9e36",
+      "notes": [
+        "Source consulted during revision; summary includes explanatory context."
+      ],
+      "verificationStatus": "source-checked",
+      "doiProvenance": "DOCX hyperlink",
+      "originalAuthors": "Cabrera, N.; Cuesta, S.A.; Mora, J.R.; Paz, J.L.; Márquez, E.A.; Espinoza-Montero, P.J.; Marrero-Ponce, Y.; Pérez, N.; Contreras-Torres, E.",
+      "originalResearchAreas": "Computational & AI",
+      "originalVenue": "Scientific Reports  ·  2022",
+      "publicationType": "original-research"
+    },
+    {
+      "sourceNumber": 18,
+      "id": "19",
+      "title": "Unveiling the structure-reactivity relationship involved in the reaction mechanism of the HCl-catalyzed alkyl t-butyl ethers thermal decomposition. A computational study",
+      "sourceUrl": "https://onlinelibrary.wiley.com/doi/full/10.1002/qua.26915",
+      "sourceLinks": [
+        {
+          "text": "Read publication / original source",
+          "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/qua.26915"
+        }
+      ],
+      "originalSummarySha256": "381fa40b8cb92f2f07433e3d9840ec5fb7348d24dfe66bf3c6fa78dc232c0faa",
+      "publicSummarySha256": "381fa40b8cb92f2f07433e3d9840ec5fb7348d24dfe66bf3c6fa78dc232c0faa",
+      "notes": [
+        "Editorial draft based on supplied catalogue and scientific context; verify against official abstract before publication."
+      ],
+      "verificationStatus": "editorial-review",
+      "doiProvenance": "DOCX hyperlink",
+      "originalAuthors": "Cuesta, S.A.; Mora, J.R.; Meneses, L.M.; Márquez, E.A.; Flores-Morales, V.; Rincón, L.; Torres, F.J.; Zambrano, C.H.",
+      "originalResearchAreas": "Computational & AI  ·  Mechanism & Reactivity",
+      "originalVenue": "International Journal of Quantum Chemistry  ·  2022",
+      "publicationType": "original-research"
+    },
+    {
+      "sourceNumber": 19,
+      "id": "18",
+      "title": "Computational Modeling of the Interaction of Silver Clusters with Carbohydrates",
+      "sourceUrl": "https://doi.org/10.1021/acsomega.1c04149",
+      "sourceLinks": [
+        {
+          "text": "Read publication / original source",
+          "url": "https://doi.org/10.1021/acsomega.1c04149"
+        }
+      ],
+      "originalSummarySha256": "1090c9887326931353899f2fdf68a407a5bb1ac9bd49f6cd33bb09f1825b3183",
+      "publicSummarySha256": "1090c9887326931353899f2fdf68a407a5bb1ac9bd49f6cd33bb09f1825b3183",
+      "notes": [
+        "Source consulted during revision; summary includes explanatory context."
+      ],
+      "verificationStatus": "source-checked",
+      "doiProvenance": "DOCX hyperlink",
+      "originalAuthors": "Gallegos, F.E.; Meneses, L.M.; Cuesta, S.A.; Santos, J.C.; Arias, J.; Carrillo, P.; Pilaquinga, F.",
+      "originalResearchAreas": "Computational & AI  ·  Mechanism & Reactivity",
+      "originalVenue": "ACS omega  ·  2022",
+      "publicationType": "original-research"
+    },
+    {
+      "sourceNumber": 20,
+      "id": "15",
+      "title": "In Silico Searching for Alternative Lead Compounds to Treat Type 2 Diabetes through a QSAR and Molecular Dynamics Study",
+      "sourceUrl": "https://doi.org/10.3390/pharmaceutics14020232",
+      "sourceLinks": [
+        {
+          "text": "Read publication / original source",
+          "url": "https://doi.org/10.3390/pharmaceutics14020232"
+        }
+      ],
+      "originalSummarySha256": "fc3d5e3ca0cad4f432931546a16fb73c12cce0691aeca030ecbcfbe2b696cdeb",
+      "publicSummarySha256": "fc3d5e3ca0cad4f432931546a16fb73c12cce0691aeca030ecbcfbe2b696cdeb",
+      "notes": [
+        "Source consulted during revision; summary includes explanatory context."
+      ],
+      "verificationStatus": "source-checked",
+      "doiProvenance": "DOCX hyperlink",
+      "originalAuthors": "Cabrera, N.; Cuesta, S.A.; Mora, J.R.; Calle, L.; Márquez, E.A.; Kaunas, R.; Paz, J.L.",
+      "originalResearchAreas": "Computational & AI",
+      "originalVenue": "Pharmaceutics  ·  2022",
+      "publicationType": "original-research"
+    },
+    {
+      "sourceNumber": 21,
+      "id": "17",
+      "title": "Molecular docking and molecular dynamics studies of sars-cov-2 inhibitors: Crocin, digitoxigenin, beta-eudesmol and favipiravir: Comparative study",
+      "sourceUrl": "https://repositorio.ucsc.cl/entities/publication/fd1a3ea4-707b-4a14-90ea-e55f4d3e65e7",
+      "sourceLinks": [
+        {
+          "text": "Read publication / original source",
+          "url": "https://repositorio.ucsc.cl/entities/publication/fd1a3ea4-707b-4a14-90ea-e55f4d3e65e7"
+        }
+      ],
+      "originalSummarySha256": "42b169544786f01f146ebd9379b915aefe25014cdb6a3009a415e5976fcd37f8",
+      "publicSummarySha256": "42b169544786f01f146ebd9379b915aefe25014cdb6a3009a415e5976fcd37f8",
+      "notes": [
+        "Editorial draft based on supplied catalogue and scientific context; verify against official abstract before publication."
+      ],
+      "verificationStatus": "editorial-review",
+      "doiProvenance": "Existing 35-record supplied bibliography",
+      "originalAuthors": "Mora, J.R.; Cuesta, S.A.; Belhassan, A.; Salgado Morán, G.; Lakhlifi, T.; Bouachrine, M.; Peña, C.; Gerli, L.; Mendoza-Huízar, L.H.",
+      "originalResearchAreas": "Computational & AI  ·  Antimicrobial & Anti-infective",
+      "originalVenue": "AMG Transcend Association  ·  2022",
+      "publicationType": "original-research"
+    },
+    {
+      "sourceNumber": 22,
+      "id": "24",
+      "title": "Computational study of the binding mode, action mechanism and potency of pregabalin through molecular docking and quantum mechanical descriptors",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S2210271X21000591",
+      "sourceLinks": [
+        {
+          "text": "Read publication / original source",
+          "url": "https://www.sciencedirect.com/science/article/pii/S2210271X21000591"
+        }
+      ],
+      "originalSummarySha256": "957a7b8948a14f9064855eede9567fbd84bfc3dfb3be0e330ba517801e0b243a",
+      "publicSummarySha256": "957a7b8948a14f9064855eede9567fbd84bfc3dfb3be0e330ba517801e0b243a",
+      "notes": [
+        "Source consulted during revision; summary includes explanatory context."
+      ],
+      "verificationStatus": "source-checked",
+      "doiProvenance": "Existing 35-record supplied bibliography",
+      "originalAuthors": "Meneses, L.; Hoyos, S.C.; Morán, G.S.; Muñoz, P.; Candia, L.G.; Mendoza-Huizar, L.H.; Belhassan, A.",
+      "originalResearchAreas": "Computational & AI  ·  Mechanism & Reactivity",
+      "originalVenue": "Computational and Theoretical Chemistry  ·  2021",
+      "publicationType": "original-research"
+    },
+    {
+      "sourceNumber": 23,
+      "id": "catalogue-023",
+      "title": "Modelamiento computacional de la cruzioseptina cc-17 extraída de la rana Cruziohyla calcarifer",
+      "sourceUrl": "https://infoanalitica-puce.edu.ec/index.php/infoanalitica/es/article/view/214",
+      "sourceLinks": [
+        {
+          "text": "Read publication / original source",
+          "url": "https://infoanalitica-puce.edu.ec/index.php/infoanalitica/es/article/view/214"
+        }
+      ],
+      "originalSummarySha256": "59e46ededbb6ead04756795674bc280f94d71014db4ecbafbfa6a792dd90b0a5",
+      "publicSummarySha256": "59e46ededbb6ead04756795674bc280f94d71014db4ecbafbfa6a792dd90b0a5",
+      "notes": [
+        "Source consulted during revision; summary includes explanatory context."
+      ],
+      "verificationStatus": "source-checked",
+      "doiProvenance": "No DOI supplied",
+      "originalAuthors": "Reinoso, D.; Cuesta, S.; Proaño-Bolaños, C.; Meneses, L.",
+      "originalResearchAreas": "Computational & AI  ·  Antimicrobial & Anti-infective",
+      "originalVenue": "infoANALÍTICA  ·  2021",
+      "publicationType": "original-research"
+    },
+    {
+      "sourceNumber": 24,
+      "id": "catalogue-024",
+      "title": "Modelamiento molecular de la cruzioseptina cc-16 extraída de la rana Cruziohyla calcarifer",
+      "sourceUrl": "https://infoanalitica-puce.edu.ec/index.php/infoanalitica/article/view/215",
+      "sourceLinks": [
+        {
+          "text": "Read publication / original source",
+          "url": "https://infoanalitica-puce.edu.ec/index.php/infoanalitica/article/view/215"
+        }
+      ],
+      "originalSummarySha256": "35c5c4c054ecd802bf12253e90b60eaeeef1e0101a9ad73a1626c2c05a37cad7",
+      "publicSummarySha256": "35c5c4c054ecd802bf12253e90b60eaeeef1e0101a9ad73a1626c2c05a37cad7",
+      "notes": [
+        "Source consulted during revision; summary includes explanatory context."
+      ],
+      "verificationStatus": "source-checked",
+      "doiProvenance": "No DOI supplied",
+      "originalAuthors": "Morales, F.; Cuesta, S.; Proaño-Bolaños, C.; Meneses, L.",
+      "originalResearchAreas": "Computational & AI  ·  Antimicrobial & Anti-infective",
+      "originalVenue": "infoANALÍTICA  ·  2021",
+      "publicationType": "original-research"
+    },
+    {
+      "sourceNumber": 25,
+      "id": "23",
+      "title": "A COMPUTATIONAL STUDY OF STEVIOL AND ITS SUGGESTED ANTICANCER ACTIVITY. A DFT AND DOCKING STUDY.",
+      "sourceUrl": "https://www.scielo.cl/scielo.php?lng=en&nrm=iso&pid=S0717-97072021000305291&script=sci_arttext",
+      "sourceLinks": [
+        {
+          "text": "Read publication / original source",
+          "url": "https://www.scielo.cl/scielo.php?lng=en&nrm=iso&pid=S0717-97072021000305291&script=sci_arttext"
+        }
+      ],
+      "originalSummarySha256": "c9499e1f55710f6ddc189b2b956999410861469e9de5bc3117ae85ede7e685be",
+      "publicSummarySha256": "c9499e1f55710f6ddc189b2b956999410861469e9de5bc3117ae85ede7e685be",
+      "notes": [
+        "Source consulted during revision; summary includes explanatory context."
+      ],
+      "verificationStatus": "source-checked",
+      "doiProvenance": "Existing 35-record supplied bibliography",
+      "originalAuthors": "Meneses, L.; Cuesta, S.; Salgado, G.; Muñoz, P.; Belhassan, A.; Gerli, L.; Mendoza-Huizar, L.H.",
+      "originalResearchAreas": "Computational & AI  ·  Mechanism & Reactivity",
+      "originalVenue": "Journal of the Chilean Chemical Society  ·  2021",
+      "publicationType": "original-research"
+    },
+    {
+      "sourceNumber": 26,
+      "id": "21",
+      "title": "Effect of the Nucleophile’s Nature on Chloroacetanilide Herbicides Cleavage Reaction Mechanism. A DFT Study",
+      "sourceUrl": "https://www.mdpi.com/1422-0067/22/13/6876",
+      "sourceLinks": [
+        {
+          "text": "Read publication / original source",
+          "url": "https://www.mdpi.com/1422-0067/22/13/6876"
+        }
+      ],
+      "originalSummarySha256": "85ffd36fee03e4df9636dfd0f44743155a0192ea8b8221ff92bed097061d3606",
+      "publicSummarySha256": "85ffd36fee03e4df9636dfd0f44743155a0192ea8b8221ff92bed097061d3606",
+      "notes": [
+        "Source consulted during revision; summary includes explanatory context."
+      ],
+      "verificationStatus": "source-checked",
+      "doiProvenance": "Existing 35-record supplied bibliography",
+      "originalAuthors": "Cuesta, S.A.; Torres, F.J.; Rincón, L.; Paz, J.L.; Márquez, E.A.; Mora, J.R.",
+      "originalResearchAreas": "Computational & AI  ·  Mechanism & Reactivity",
+      "originalVenue": "International journal of molecular sciences  ·  2021",
+      "publicationType": "original-research"
+    },
+    {
+      "sourceNumber": 27,
+      "id": "20",
+      "title": "Novel antimicrobial cruzioseptin peptides extracted from the splendid leaf frog, Cruziohyla calcarifer",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33942149/",
+      "sourceLinks": [
+        {
+          "text": "Read publication / original source",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33942149/"
+        }
+      ],
+      "originalSummarySha256": "1e9127148da8fa5d0d81c652f4ec144d185a54bd4991733f8bae8ad944c6361c",
+      "publicSummarySha256": "1e9127148da8fa5d0d81c652f4ec144d185a54bd4991733f8bae8ad944c6361c",
+      "notes": [
+        "Source consulted during revision; summary includes explanatory context."
+      ],
+      "verificationStatus": "source-checked",
+      "doiProvenance": "Existing 35-record supplied bibliography",
+      "originalAuthors": "Cuesta, S.A.; Reinoso, C.; Morales, F.; Pilaquinga, F.; Morán-Marcillo, G.; Proaño-Bolaños, C.; Blasco-Zúñiga, A.; Rivera, M.; Meneses, L.",
+      "originalResearchAreas": "Antimicrobial & Anti-infective",
+      "originalVenue": "Amino Acids  ·  2021",
+      "publicationType": "original-research"
+    },
+    {
+      "sourceNumber": 28,
+      "id": "22",
+      "title": "In Silico Screening of the DrugBank Database to Search for Possible Drugs against SARS-CoV-2",
+      "sourceUrl": "https://www.mdpi.com/1420-3049/26/4/1100",
+      "sourceLinks": [
+        {
+          "text": "Read publication / original source",
+          "url": "https://www.mdpi.com/1420-3049/26/4/1100"
+        }
+      ],
+      "originalSummarySha256": "6b97e7f24143930d92a0ef1d2aedc08a5b8a0bc3c1ce8f0847a1846cbd5e23b3",
+      "publicSummarySha256": "6b97e7f24143930d92a0ef1d2aedc08a5b8a0bc3c1ce8f0847a1846cbd5e23b3",
+      "notes": [
+        "Source consulted during revision; summary includes explanatory context."
+      ],
+      "verificationStatus": "source-checked",
+      "doiProvenance": "Existing 35-record supplied bibliography",
+      "originalAuthors": "Cuesta, S.A.; Mora, J.R.; Márquez, E.A.",
+      "originalResearchAreas": "Computational & AI  ·  Antimicrobial & Anti-infective",
+      "originalVenue": "Molecules  ·  2021",
+      "publicationType": "original-research"
+    },
+    {
+      "sourceNumber": 29,
+      "id": "25",
+      "title": "Theoretical study on the flash vacuum gas-phase pyrolysis reaction mechanism of 2-(2-benzylidenehydrazinyl) pyridine and analogous",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/abs/pii/S2210271X21001559",
+      "sourceLinks": [
+        {
+          "text": "Read publication / original source",
+          "url": "https://www.sciencedirect.com/science/article/abs/pii/S2210271X21001559"
+        }
+      ],
+      "originalSummarySha256": "5ea24f9019e959ba84df12d2f617499748d0e8d708982b18f2945310537f9c26",
+      "publicSummarySha256": "5ea24f9019e959ba84df12d2f617499748d0e8d708982b18f2945310537f9c26",
+      "notes": [
+        "Source consulted during revision; summary includes explanatory context."
+      ],
+      "verificationStatus": "source-checked",
+      "doiProvenance": "Existing 35-record supplied bibliography",
+      "originalAuthors": "Cuesta, S.A.; Marquez, E.A.; Lorono, M.A.; Paz, J.; Mora, J.R.",
+      "originalResearchAreas": "Computational & AI  ·  Mechanism & Reactivity",
+      "originalVenue": "Computational and Theoretical Chemistry  ·  2021",
+      "publicationType": "original-research"
+    },
+    {
+      "sourceNumber": 30,
+      "id": "26",
+      "title": "A computational study of the reaction mechanism involved in the fast cleavage of an unconstrained amide bond assisted by an amine intramolecular nucleophilic attack",
+      "sourceUrl": "https://doi.org/10.1002/jcc.26501",
+      "sourceLinks": [
+        {
+          "text": "Read publication / original source",
+          "url": "https://doi.org/10.1002/jcc.26501"
+        }
+      ],
+      "originalSummarySha256": "382941b9eac8939b12f89baf765d6a0a54e1c3be3cfe77ebc1e65b78096160de",
+      "publicSummarySha256": "382941b9eac8939b12f89baf765d6a0a54e1c3be3cfe77ebc1e65b78096160de",
+      "notes": [
+        "Source consulted during revision; summary includes explanatory context."
+      ],
+      "verificationStatus": "source-checked",
+      "doiProvenance": "DOCX hyperlink",
+      "originalAuthors": "Cuesta, S.A.; Rincón, L.; Torres, F.J.; Rodríguez, V.; Mora, J.R.",
+      "originalResearchAreas": "Computational & AI  ·  Mechanism & Reactivity",
+      "originalVenue": "Journal of Computational Chemistry  ·  2021",
+      "publicationType": "original-research"
+    },
+    {
+      "sourceNumber": 31,
+      "id": "28",
+      "title": "Insights on the mechanism, reactivity and selectivity of fructose and tagatose dehydration into 5-hydroxymethylfurfural: A DFT study",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/abs/pii/S2210271X20303091",
+      "sourceLinks": [
+        {
+          "text": "Read publication / original source",
+          "url": "https://www.sciencedirect.com/science/article/abs/pii/S2210271X20303091"
+        }
+      ],
+      "originalSummarySha256": "b3e0856079052ea911ac75ef7673a478adff5da2edae1cc9b07ef9536cc51899",
+      "publicSummarySha256": "b3e0856079052ea911ac75ef7673a478adff5da2edae1cc9b07ef9536cc51899",
+      "notes": [
+        "Source consulted during revision; summary includes explanatory context."
+      ],
+      "verificationStatus": "source-checked",
+      "doiProvenance": "Existing 35-record supplied bibliography",
+      "originalAuthors": "Meneses-Olmedo, L.M.; Hoyos, S.C.; Moran, G.S.; Villada, W.C.; Candia, L.G.; Mendoza-Huizar, L.H.",
+      "originalResearchAreas": "Computational & AI  ·  Mechanism & Reactivity",
+      "originalVenue": "Computational and Theoretical Chemistry  ·  2020",
+      "publicationType": "original-research"
+    },
+    {
+      "sourceNumber": 32,
+      "id": "31",
+      "title": "Theoretical investigation of the molecular structure and molecular docking of etoricoxib",
+      "sourceUrl": "https://jcchems.com/index.php/JCCHEMS/article/view/1357",
+      "sourceLinks": [
+        {
+          "text": "Read publication / original source",
+          "url": "https://jcchems.com/index.php/JCCHEMS/article/view/1357"
+        }
+      ],
+      "originalSummarySha256": "dc442d5271f3069797880db0449063d5783e035b261a66db138a0ab72e7bd01d",
+      "publicSummarySha256": "dc442d5271f3069797880db0449063d5783e035b261a66db138a0ab72e7bd01d",
+      "notes": [
+        "Source consulted during revision; summary includes explanatory context."
+      ],
+      "verificationStatus": "source-checked",
+      "doiProvenance": "Existing 35-record supplied bibliography",
+      "originalAuthors": "Sadasivam, K.; Salgado Moran, G.; Mendoza-Huizar, L.H.; Cardona Villada, W.; Gerli Candia, L.; Meneses-Olmedo, L.M.; Cuesta Hoyos, S.",
+      "originalResearchAreas": "Computational & AI  ·  Mechanism & Reactivity",
+      "originalVenue": "Journal of the Chilean Chemical Society  ·  2020",
+      "publicationType": "original-research"
+    },
+    {
+      "sourceNumber": 33,
+      "id": "30",
+      "title": "Sulfonylation of Five-Membered Aromatic Heterocycles Compounds through Nucleophilic Aromatic Substitution: Concerted or Stepwise Mechanism?",
+      "sourceUrl": "https://chemistry-europe.onlinelibrary.wiley.com/doi/full/10.1002/slct.202000656",
+      "sourceLinks": [
+        {
+          "text": "Read publication / original source",
+          "url": "https://chemistry-europe.onlinelibrary.wiley.com/doi/full/10.1002/slct.202000656"
+        }
+      ],
+      "originalSummarySha256": "4270ea3511fbb55127518bc26bc6d3e78b4d97c7f75ccede0c94a02041128bf4",
+      "publicSummarySha256": "4270ea3511fbb55127518bc26bc6d3e78b4d97c7f75ccede0c94a02041128bf4",
+      "notes": [
+        "Editorial draft based on supplied catalogue and scientific context; verify against official abstract before publication."
+      ],
+      "verificationStatus": "editorial-review",
+      "doiProvenance": "DOCX hyperlink",
+      "originalAuthors": "Adolfo Cuesta, S.; Cordova-Sintjago, T.; Ramón Mora, J.",
+      "originalResearchAreas": "Computational & AI  ·  Mechanism & Reactivity",
+      "originalVenue": "ChemistrySelect  ·  2020",
+      "publicationType": "original-research"
+    },
+    {
+      "sourceNumber": 34,
+      "id": "29",
+      "title": "Comparative study of the nucleophilic attack step in the proteases catalytic activity: A theoretical study",
+      "sourceUrl": "https://www.tandfonline.com/doi/abs/10.1080/00268976.2019.1705412",
+      "sourceLinks": [
+        {
+          "text": "Read publication / original source",
+          "url": "https://www.tandfonline.com/doi/abs/10.1080/00268976.2019.1705412"
+        }
+      ],
+      "originalSummarySha256": "576c0a87eaff7f24f0e9358836dd2e4629b849dc6a9c07cabbb22141ab238adb",
+      "publicSummarySha256": "576c0a87eaff7f24f0e9358836dd2e4629b849dc6a9c07cabbb22141ab238adb",
+      "notes": [
+        "Editorial draft based on supplied catalogue and scientific context; verify against official abstract before publication."
+      ],
+      "verificationStatus": "editorial-review",
+      "doiProvenance": "DOCX hyperlink",
+      "originalAuthors": "Cuesta, S.A.; Mora, J.R.; Zambrano, C.H.; Torres, F.J.; Rincón, L.",
+      "originalResearchAreas": "Computational & AI  ·  Mechanism & Reactivity",
+      "originalVenue": "Molecular Physics  ·  2020",
+      "publicationType": "original-research"
+    },
+    {
+      "sourceNumber": 35,
+      "id": "32",
+      "title": "Molecular modeling of four Dermaseptin-related peptides of the gliding tree frog Agalychnis spurrelli",
+      "sourceUrl": "https://link.springer.com/article/10.1007/s00894-019-4141-1",
+      "sourceLinks": [
+        {
+          "text": "Read publication / original source",
+          "url": "https://link.springer.com/article/10.1007/s00894-019-4141-1"
+        }
+      ],
+      "originalSummarySha256": "76e3238f2c3115eaadfd04b926e5afa5b6a70ef6c974c216088aaf95cc1609f7",
+      "publicSummarySha256": "76e3238f2c3115eaadfd04b926e5afa5b6a70ef6c974c216088aaf95cc1609f7",
+      "notes": [
+        "Editorial draft based on supplied catalogue and scientific context; verify against official abstract before publication."
+      ],
+      "verificationStatus": "editorial-review",
+      "doiProvenance": "Existing 35-record supplied bibliography",
+      "originalAuthors": "Cuesta, S.; Gallegos, F.; Arias, J.; Pilaquinga, F.; Blasco-Zúñiga, A.; Proaño-Bolaños, C.; Rivera, M.; Meneses, L.",
+      "originalResearchAreas": "Computational & AI  ·  Antimicrobial & Anti-infective",
+      "originalVenue": "Journal of Molecular Modeling  ·  2019",
+      "publicationType": "original-research"
+    },
+    {
+      "sourceNumber": 36,
+      "id": "catalogue-036",
+      "title": "Modelamiento molecular de la dermaseptina SP2 extraída de Agalychnis spurrelli",
+      "sourceUrl": "https://www.infoanalitica-puce.edu.ec/index.php/infoanalitica/en/article/view/95",
+      "sourceLinks": [
+        {
+          "text": "Read publication / original source",
+          "url": "https://www.infoanalitica-puce.edu.ec/index.php/infoanalitica/en/article/view/95"
+        }
+      ],
+      "originalSummarySha256": "38820c7bce1ea461de20d0c497f5ef0852fe7cdc78c77bdf918e4533609ddf6e",
+      "publicSummarySha256": "38820c7bce1ea461de20d0c497f5ef0852fe7cdc78c77bdf918e4533609ddf6e",
+      "notes": [
+        "Editorial draft based on supplied catalogue and scientific context; verify against official abstract before publication."
+      ],
+      "verificationStatus": "editorial-review",
+      "doiProvenance": "No DOI supplied",
+      "originalAuthors": "Cuesta, S.; Gallegos, F.; Proaño-Bolaños, C.; Zúñiga, A.B.; Rivera, M.; Meneses, L.; et al.",
+      "originalResearchAreas": "Computational & AI  ·  Antimicrobial & Anti-infective",
+      "originalVenue": "infoANALÍTICA  ·  2019",
+      "publicationType": "original-research"
+    },
+    {
+      "sourceNumber": 37,
+      "id": "34",
+      "title": "On the Reaction Mechanism of the 3, 4-Dimethoxybenzaldehyde Formation from 1-(3′, 4′-Dimethoxyphenyl) Propene",
+      "sourceUrl": "https://www.mdpi.com/1420-3049/23/2/412",
+      "sourceLinks": [
+        {
+          "text": "Read publication / original source",
+          "url": "https://www.mdpi.com/1420-3049/23/2/412"
+        }
+      ],
+      "originalSummarySha256": "5fdc56ccd009fd0d1837d12414e326f039089c21346ab3f666753b5cef7badfb",
+      "publicSummarySha256": "5fdc56ccd009fd0d1837d12414e326f039089c21346ab3f666753b5cef7badfb",
+      "notes": [
+        "Editorial draft based on supplied catalogue and scientific context; verify against official abstract before publication."
+      ],
+      "verificationStatus": "editorial-review",
+      "doiProvenance": "Existing 35-record supplied bibliography",
+      "originalAuthors": "Cuesta, S.; Arias, J.; Gallegos, F.; Alzate-Morales, J.; Meneses, L.",
+      "originalResearchAreas": "Computational & AI  ·  Mechanism & Reactivity",
+      "originalVenue": "Molecules  ·  2018",
+      "publicationType": "original-research"
+    },
+    {
+      "sourceNumber": 38,
+      "id": "33",
+      "title": "Computational modeling of the interaction of silver nanoparticles with the lipid layer of the skin",
+      "sourceUrl": "https://onlinelibrary.wiley.com/doi/10.1155/2018/4927017",
+      "sourceLinks": [
+        {
+          "text": "Read publication / original source",
+          "url": "https://onlinelibrary.wiley.com/doi/10.1155/2018/4927017"
+        }
+      ],
+      "originalSummarySha256": "f207fc34de284749468c6185607a37c1bb087b6cd314b40efb2940a3249f0cfc",
+      "publicSummarySha256": "f207fc34de284749468c6185607a37c1bb087b6cd314b40efb2940a3249f0cfc",
+      "notes": [
+        "Editorial draft based on supplied catalogue and scientific context; verify against official abstract before publication."
+      ],
+      "verificationStatus": "editorial-review",
+      "doiProvenance": "DOCX hyperlink",
+      "originalAuthors": "Fabara, A.; Cuesta, S.; Pilaquinga, F.; Meneses, L.",
+      "originalResearchAreas": "Computational & AI  ·  Mechanism & Reactivity",
+      "originalVenue": "Journal of Nanotechnology  ·  2018",
+      "publicationType": "original-research"
+    },
+    {
+      "sourceNumber": 39,
+      "id": "catalogue-039",
+      "title": "Estudio computacional de RMN del acetaminofén y sus precursores químicos",
+      "sourceUrl": "https://infoanalitica-puce.edu.ec/index.php/infoanalitica/en/article/view/75",
+      "sourceLinks": [
+        {
+          "text": "Read publication / original source",
+          "url": "https://infoanalitica-puce.edu.ec/index.php/infoanalitica/en/article/view/75"
+        }
+      ],
+      "originalSummarySha256": "3dff5787bf96599adf157b9051655cdf87fd3089f05088a1a9fc2a80b8347920",
+      "publicSummarySha256": "3dff5787bf96599adf157b9051655cdf87fd3089f05088a1a9fc2a80b8347920",
+      "notes": [
+        "Editorial draft based on supplied catalogue and scientific context; verify against official abstract before publication."
+      ],
+      "verificationStatus": "editorial-review",
+      "doiProvenance": "No DOI supplied",
+      "originalAuthors": "Cuesta, S.; Morocho, S.; Meneses, L.",
+      "originalResearchAreas": "Computational & AI",
+      "originalVenue": "infoANALÍTICA  ·  2018",
+      "publicationType": "original-research"
+    },
+    {
+      "sourceNumber": 40,
+      "id": "catalogue-040",
+      "title": "Modelación molecular de la interacción del paracetamol y el 4-aminofenol con las enzimas Ciclooxigenasa 1 y 2",
+      "sourceUrl": "https://remcb-puce.edu.ec/remcb/en/article/view/546",
+      "sourceLinks": [
+        {
+          "text": "Read publication / original source",
+          "url": "https://remcb-puce.edu.ec/remcb/en/article/view/546"
+        }
+      ],
+      "originalSummarySha256": "ec841d09aa54beacae9faab80357b24bc81136a8d4000f7e5aa9afb2b30881c0",
+      "publicSummarySha256": "ec841d09aa54beacae9faab80357b24bc81136a8d4000f7e5aa9afb2b30881c0",
+      "notes": [
+        "Editorial draft based on supplied catalogue and scientific context; verify against official abstract before publication."
+      ],
+      "verificationStatus": "editorial-review",
+      "doiProvenance": "No DOI supplied",
+      "originalAuthors": "Cuesta, S.; Vela, C.; Meneses, L.",
+      "originalResearchAreas": "Computational & AI  ·  Mechanism & Reactivity",
+      "originalVenue": "Revista Ecuatoriana de Medicina y Ciencias Biológicas  ·  2017",
+      "publicationType": "original-research"
+    },
+    {
+      "sourceNumber": 41,
+      "id": "35",
+      "title": "Computational study of vicarious nucleophilic substitution reactions",
+      "sourceUrl": "https://link.springer.com/article/10.1007/s00894-017-3464-z",
+      "sourceLinks": [
+        {
+          "text": "Read publication / original source",
+          "url": "https://link.springer.com/article/10.1007/s00894-017-3464-z"
+        }
+      ],
+      "originalSummarySha256": "abce3f4920a3237ea0e7a449138333806e06ff765bd2725a169a99171f07b07c",
+      "publicSummarySha256": "abce3f4920a3237ea0e7a449138333806e06ff765bd2725a169a99171f07b07c",
+      "notes": [
+        "Editorial draft based on supplied catalogue and scientific context; verify against official abstract before publication."
+      ],
+      "verificationStatus": "editorial-review",
+      "doiProvenance": "Existing 35-record supplied bibliography",
+      "originalAuthors": "Meneses, L.; Morocho, S.; Castellanos, A.; Cuesta, S.",
+      "originalResearchAreas": "Computational & AI  ·  Mechanism & Reactivity",
+      "originalVenue": "Journal of Molecular Modeling  ·  2017",
+      "publicationType": "original-research"
+    },
+    {
+      "sourceNumber": 42,
+      "id": "catalogue-042",
+      "title": "Caracterización de los productos intermedios en la ruta sintética del acetaminofén.",
+      "sourceUrl": "https://infoanalitica-puce.edu.ec/index.php/infoanalitica/en/article/view/57",
+      "sourceLinks": [
+        {
+          "text": "Read publication / original source",
+          "url": "https://infoanalitica-puce.edu.ec/index.php/infoanalitica/en/article/view/57"
+        }
+      ],
+      "originalSummarySha256": "a736d019a7431b85883f926139dcfb88c208c2b552e84e8d8fcb9244e72b188e",
+      "publicSummarySha256": "a736d019a7431b85883f926139dcfb88c208c2b552e84e8d8fcb9244e72b188e",
+      "notes": [
+        "Editorial draft based on supplied catalogue and scientific context; verify against official abstract before publication."
+      ],
+      "verificationStatus": "editorial-review",
+      "doiProvenance": "No DOI supplied",
+      "originalAuthors": "Morocho, S.; Cuesta, S.; Meneses, L.",
+      "originalResearchAreas": "Mechanism & Reactivity",
+      "originalVenue": "infoANALÍTICA  ·  2017",
+      "publicationType": "original-research"
+    },
+    {
+      "sourceNumber": 43,
+      "id": "catalogue-043",
+      "title": "Estudio computacional de la electrofilia global de 35 derivados de nitrobenceno que participan en reacciones de sustitución nucleofílica de Vicarius",
+      "sourceUrl": "https://rte.espol.edu.ec/index.php/tecnologica/article/download/556/350/1707",
+      "sourceLinks": [
+        {
+          "text": "Read publication / original source",
+          "url": "https://rte.espol.edu.ec/index.php/tecnologica/article/download/556/350/1707"
+        }
+      ],
+      "originalSummarySha256": "18e0bc9f5beb6dfa166ebb09031e61d63b4606f95b8d9f945f0686c264de02f7",
+      "publicSummarySha256": "18e0bc9f5beb6dfa166ebb09031e61d63b4606f95b8d9f945f0686c264de02f7",
+      "notes": [
+        "Source consulted during revision; summary includes explanatory context."
+      ],
+      "verificationStatus": "source-checked",
+      "doiProvenance": "No DOI supplied",
+      "originalAuthors": "Meneses, L.; Chicaiza, I.; Morocho, S.; Pilaquinga, F.; Castellanos, A.; Cuesta, S.",
+      "originalResearchAreas": "Computational & AI  ·  Mechanism & Reactivity",
+      "originalVenue": "Revista Tecnológica-ESPOL  ·  2016",
+      "publicationType": "original-research"
+    },
+    {
+      "sourceNumber": 44,
+      "id": "catalogue-044",
+      "title": "Theoretical characterization of the mechanism of Alder-ene reactions",
+      "sourceUrl": "http://www.researchtrends.net/tia/abstract.asp?in=0&vn=16&tid=16&aid=5899&pub=2016&type=3",
+      "sourceLinks": [
+        {
+          "text": "Read publication / original source",
+          "url": "http://www.researchtrends.net/tia/abstract.asp?in=0&vn=16&tid=16&aid=5899&pub=2016&type=3"
+        }
+      ],
+      "originalSummarySha256": "aec6cf5974aeafc9689c051f8080754e5641086193619cc80f2d31150cb14414",
+      "publicSummarySha256": "aec6cf5974aeafc9689c051f8080754e5641086193619cc80f2d31150cb14414",
+      "notes": [
+        "Editorial draft based on supplied catalogue and scientific context; verify against official abstract before publication."
+      ],
+      "verificationStatus": "editorial-review",
+      "doiProvenance": "No DOI supplied",
+      "originalAuthors": "Cuesta, S.; Carrillo, P.; Pilaquinga, F.; Meneses, L.",
+      "originalResearchAreas": "Computational & AI  ·  Mechanism & Reactivity",
+      "originalVenue": "Trends in Physical Chemistry  ·  2016",
+      "publicationType": "original-research"
+    },
+    {
+      "sourceNumber": 45,
+      "id": "catalogue-045",
+      "title": "Estudio espectroscópico computacional de resonancia magnética nuclear del ibuprofeno y sus principales precursores químicos",
+      "sourceUrl": "https://rte.espol.edu.ec/index.php/tecnologica/article/download/334/242",
+      "sourceLinks": [
+        {
+          "text": "Read publication / original source",
+          "url": "https://rte.espol.edu.ec/index.php/tecnologica/article/download/334/242"
+        }
+      ],
+      "originalSummarySha256": "db553730a0d285bd75f5e28f34d664e71474dd4436c06843d6d6564a7f10f724",
+      "publicSummarySha256": "db553730a0d285bd75f5e28f34d664e71474dd4436c06843d6d6564a7f10f724",
+      "notes": [
+        "Source consulted during revision; summary includes explanatory context."
+      ],
+      "verificationStatus": "source-checked",
+      "doiProvenance": "No DOI supplied",
+      "originalAuthors": "Meneses O., L.; Pilaquinga F., M.F.; Cuesta H., S.",
+      "originalResearchAreas": "Computational & AI",
+      "originalVenue": "Revista Tecnológica-ESPOL  ·  2015",
+      "publicationType": "original-research"
+    },
+    {
+      "sourceNumber": 46,
+      "id": "catalogue-046",
+      "title": "Estudio espectroscópico experimental y computacional de Ibuprofeno y sus precursores de síntesis",
+      "sourceUrl": "https://retos.ups.edu.ec/index.php/granja/article/view/21.2015.01",
+      "sourceLinks": [
+        {
+          "text": "Read publication / original source",
+          "url": "https://retos.ups.edu.ec/index.php/granja/article/view/21.2015.01"
+        }
+      ],
+      "originalSummarySha256": "00e14c67979478f548f6b5d527a79b09c43e42b89c1a6573323e3c94edfff33e",
+      "publicSummarySha256": "00e14c67979478f548f6b5d527a79b09c43e42b89c1a6573323e3c94edfff33e",
+      "notes": [
+        "Source consulted during revision; summary includes explanatory context."
+      ],
+      "verificationStatus": "source-checked",
+      "doiProvenance": "No DOI supplied",
+      "originalAuthors": "Cuesta, S.; Meneses, L.",
+      "originalResearchAreas": "Computational & AI  ·  Mechanism & Reactivity",
+      "originalVenue": "La Granja  ·  2015",
+      "publicationType": "original-research"
+    },
+    {
+      "sourceNumber": 47,
+      "id": "catalogue-047",
+      "title": "Caracterización por espectrofotometría infrarroja de los productos intermedios en la ruta sintética de ibuprofeno",
+      "sourceUrl": "https://infoanalitica-puce.edu.ec/index.php/infoanalitica/en/article/view/18",
+      "sourceLinks": [
+        {
+          "text": "Read publication / original source",
+          "url": "https://infoanalitica-puce.edu.ec/index.php/infoanalitica/en/article/view/18"
+        }
+      ],
+      "originalSummarySha256": "64283f78f960f780f0b948bda2b4b214687db9f9a4acc72c454a53b620c6d80a",
+      "publicSummarySha256": "64283f78f960f780f0b948bda2b4b214687db9f9a4acc72c454a53b620c6d80a",
+      "notes": [
+        "Editorial draft based on supplied catalogue and scientific context; verify against official abstract before publication."
+      ],
+      "verificationStatus": "editorial-review",
+      "doiProvenance": "No DOI supplied",
+      "originalAuthors": "Cuesta, S.; Meneses, L.",
+      "originalResearchAreas": "Mechanism & Reactivity",
+      "originalVenue": "infoANALÍTICA  ·  2015",
+      "publicationType": "original-research"
+    },
+    {
+      "sourceNumber": 48,
+      "id": "catalogue-048",
+      "title": "Determinación Computacional de la Afinidad y Eficiencia de Enlace de Antinflamatorios No Esteroideos Inhibidores de la Ciclooxigenasa-2",
+      "sourceUrl": "https://remcb-puce.edu.ec/remcb/en/article/view/260",
+      "sourceLinks": [
+        {
+          "text": "Read publication / original source",
+          "url": "https://remcb-puce.edu.ec/remcb/en/article/view/260"
+        }
+      ],
+      "originalSummarySha256": "99742d3afce9e018f2a9e476d150013db758542f86ebfaf4dfeaae2721677d69",
+      "publicSummarySha256": "99742d3afce9e018f2a9e476d150013db758542f86ebfaf4dfeaae2721677d69",
+      "notes": [
+        "Editorial draft based on supplied catalogue and scientific context; verify against official abstract before publication."
+      ],
+      "verificationStatus": "editorial-review",
+      "doiProvenance": "No DOI supplied",
+      "originalAuthors": "Meneses, L.; Cuesta, S.",
+      "originalResearchAreas": "Computational & AI  ·  Mechanism & Reactivity",
+      "originalVenue": "Revista Ecuatoriana de Medicina y Ciencias Biológicas  ·  2015",
+      "publicationType": "original-research"
+    },
+    {
+      "sourceNumber": 49,
+      "id": "catalogue-049",
+      "title": "Modelamiento molecular de la interacción de ibuprofeno con las enzimas Ciclooxigenasa 1, 2 y el Citocromo P450 2C9",
+      "sourceUrl": "https://remcb-puce.edu.ec/remcb/en/article/view/248",
+      "sourceLinks": [
+        {
+          "text": "Read publication / original source",
+          "url": "https://remcb-puce.edu.ec/remcb/en/article/view/248"
+        }
+      ],
+      "originalSummarySha256": "a804511670445f3794a503a5918aff417bf99ed04f5e5a49befddfedbf373521",
+      "publicSummarySha256": "a804511670445f3794a503a5918aff417bf99ed04f5e5a49befddfedbf373521",
+      "notes": [
+        "Editorial draft based on supplied catalogue and scientific context; verify against official abstract before publication."
+      ],
+      "verificationStatus": "editorial-review",
+      "doiProvenance": "No DOI supplied",
+      "originalAuthors": "Meneses, L.; Pilaquinga, M.F.; Cuesta, S.",
+      "originalResearchAreas": "Computational & AI  ·  Mechanism & Reactivity",
+      "originalVenue": "Revista Ecuatoriana de Medicina y Ciencias Biológicas  ·  2014",
+      "publicationType": "original-research"
+    },
+    {
+      "sourceNumber": 50,
+      "id": "catalogue-050",
+      "title": "Estudio Teórico de Reacciones Alder-eno",
+      "sourceUrl": "https://rte.espol.edu.ec/index.php/tecnologica/en/article/view/100",
+      "sourceLinks": [
+        {
+          "text": "Read publication / original source",
+          "url": "https://rte.espol.edu.ec/index.php/tecnologica/en/article/view/100"
+        }
+      ],
+      "originalSummarySha256": "79262ec60e91380a3a46348350e14dfbf7a81858c5e9bb0e8b8603933a945f83",
+      "publicSummarySha256": "79262ec60e91380a3a46348350e14dfbf7a81858c5e9bb0e8b8603933a945f83",
+      "notes": [
+        "Editorial draft based on supplied catalogue and scientific context; verify against official abstract before publication."
+      ],
+      "verificationStatus": "editorial-review",
+      "doiProvenance": "No DOI supplied",
+      "originalAuthors": "Sánchez, F.; Carrillo, P.; Espín, M.; Cuesta, S.; Pilaquinga, F.; Meneses, L.",
+      "originalResearchAreas": "Computational & AI  ·  Mechanism & Reactivity",
+      "originalVenue": "Revista Tecnológica ESPOL--RTE  ·  2013",
+      "publicationType": "original-research"
+    },
+    {
+      "sourceNumber": 51,
+      "id": "27",
+      "title": "The Role of Organic Small Molecules in Pain Management",
+      "sourceUrl": "https://www.mdpi.com/1420-3049/26/13/4029",
+      "sourceLinks": [
+        {
+          "text": "Read publication / original source",
+          "url": "https://www.mdpi.com/1420-3049/26/13/4029"
+        }
+      ],
+      "originalSummarySha256": "3340e077a95a175482bdc11033e456f0832341b3ef9642db8ab15bf81390ef58",
+      "publicSummarySha256": "3340e077a95a175482bdc11033e456f0832341b3ef9642db8ab15bf81390ef58",
+      "notes": [
+        "Editorial draft based on supplied catalogue and scientific context; verify against official abstract before publication."
+      ],
+      "verificationStatus": "editorial-review",
+      "doiProvenance": "Existing 35-record supplied bibliography",
+      "originalAuthors": "Cuesta, S.A.; Meneses, L.",
+      "originalResearchAreas": "Outside the four selected areas / not assigned",
+      "originalVenue": "Molecules  ·  2021",
+      "publicationType": "review"
+    },
+    {
+      "sourceNumber": 52,
+      "id": "catalogue-052",
+      "title": "La química computacional como herramienta para entender procesos químicos y bioquímicos a nivel molecular",
+      "sourceUrl": "https://doi.org/10.26807/ia.vi.175",
+      "sourceLinks": [
+        {
+          "text": "Read publication / original source",
+          "url": "https://doi.org/10.26807/ia.vi.175"
+        }
+      ],
+      "originalSummarySha256": "b33b52ee414af2c30d7e1d1f7e2b0b9cf4db7ff5aa28d94de9fc990557ede6a0",
+      "publicSummarySha256": "b33b52ee414af2c30d7e1d1f7e2b0b9cf4db7ff5aa28d94de9fc990557ede6a0",
+      "notes": [
+        "Source consulted during revision; summary includes explanatory context."
+      ],
+      "verificationStatus": "source-checked",
+      "doiProvenance": "DOCX hyperlink",
+      "originalAuthors": "Cuesta, S.; Meneses, L.",
+      "originalResearchAreas": "Computational & AI",
+      "originalVenue": "InfoANALÍTICA  ·  2020",
+      "publicationType": "review"
+    },
+    {
+      "sourceNumber": 53,
+      "id": "catalogue-053",
+      "title": "Phytochemical profile, antioxidant properties, and anticancer activity of Mauritia flexuosa L. from the Ecuadorian Amazon",
+      "sourceUrl": "https://doi.org/10.21203/rs.3.rs-8116295/v1",
+      "sourceLinks": [
+        {
+          "text": "Read publication / original source",
+          "url": "https://doi.org/10.21203/rs.3.rs-8116295/v1"
+        }
+      ],
+      "originalSummarySha256": "97d02ff55b1d475932d7b37226c967dabe2fe2982b1fd31b4b8b41263b677131",
+      "publicSummarySha256": "97d02ff55b1d475932d7b37226c967dabe2fe2982b1fd31b4b8b41263b677131",
+      "notes": [
+        "Previously source-checked; expanded with explanatory context."
+      ],
+      "verificationStatus": "source-checked",
+      "doiProvenance": "DOCX hyperlink",
+      "originalAuthors": "Méndez-Durazno, C.; Mogollón, N.G.; Garzón, T.; Espinoza-Montero, G.; Cisneros-Pérez, P.A.; Quezada-Alulima, D.A.; Bailon-Moscoso, N.; Cuesta, S.A.; Mora, J.R.; Romero-Benavides, J.C.; et al.",
+      "originalResearchAreas": "Outside the four selected areas / not assigned",
+      "originalVenue": "Research Square  ·  2026",
+      "publicationType": "preprint"
+    },
+    {
+      "sourceNumber": 54,
+      "id": "catalogue-054",
+      "title": "Synthesis and Computational Modeling of the Interaction between Silver Nanoparticles and Trans-Anethole",
+      "sourceUrl": "https://www.scopus.com/pages/publications/85166339546",
+      "sourceLinks": [
+        {
+          "text": "Read publication / original source",
+          "url": "https://www.scopus.com/pages/publications/85166339546"
+        }
+      ],
+      "originalSummarySha256": "aa5baba6902e5c04031cf715ab055b9e4a6dfb08b5ac1538a3150eced48234c7",
+      "publicSummarySha256": "ccc983d82f174044026f30c9996d4d83933d91b7364c8c4129dc126f2d94e2f2",
+      "notes": [
+        "Editorial draft based on supplied catalogue and scientific context; verify against official abstract before publication."
+      ],
+      "verificationStatus": "editorial-review",
+      "doiProvenance": "No DOI supplied",
+      "editorialSentenceMovedFromSummary": "This entry is retained as a preprint in the catalogue because a final peer-reviewed publication has not been verified.",
+      "originalAuthors": "Pilaquinga, F.; Rodríguez, P.; Cuesta, S.; Debut, A.; Meneses, L.",
+      "originalResearchAreas": "Computational & AI  ·  Mechanism & Reactivity",
+      "originalVenue": "Available at SSRN 4518197  ·  2023",
+      "publicationType": "preprint"
+    },
+    {
+      "sourceNumber": 55,
+      "id": "catalogue-055",
+      "title": "Aplicar Inteligencia Artificial para acelerar la resolución de problemas científicos",
+      "sourceUrl": "https://www.puce.edu.ec/wp-content/uploads/2021/10/Revista-Nuestra-Ciencia-23.pdf",
+      "sourceLinks": [
+        {
+          "text": "Read full article in Nuestra Ciencia (PDF, p. 10)",
+          "url": "https://www.puce.edu.ec/wp-content/uploads/2021/10/Revista-Nuestra-Ciencia-23.pdf"
+        }
+      ],
+      "originalSummarySha256": "5d8d1faa12c5512b6eb6b8ba624ab7e7b39198194698d314bc3aa4a7ddfcf06f",
+      "publicSummarySha256": "5d8d1faa12c5512b6eb6b8ba624ab7e7b39198194698d314bc3aa4a7ddfcf06f",
+      "notes": [
+        "Source-checked against the PUCE magazine PDF; outreach article, not an original peer-reviewed research report."
+      ],
+      "verificationStatus": "source-checked",
+      "doiProvenance": "No DOI supplied",
+      "originalAuthors": "Lorena Meneses Olmedo; Sebastián Cuesta Hoyos",
+      "originalResearchAreas": "Computational & AI",
+      "originalVenue": "Nuestra Ciencia · n.º 23 · 2021 · PUCE (Ecuador)",
+      "publicationType": "outreach"
+    },
+    {
+      "sourceNumber": 56,
+      "id": "catalogue-056",
+      "title": "Diseño racional de medicamentos",
+      "sourceUrl": "https://www.puce.edu.ec/wp-content/uploads/2021/04/Revista-Nuestra-Ciencia-22.pdf",
+      "sourceLinks": [
+        {
+          "text": "Read full article in Nuestra Ciencia (PDF)",
+          "url": "https://www.puce.edu.ec/wp-content/uploads/2021/04/Revista-Nuestra-Ciencia-22.pdf"
+        }
+      ],
+      "originalSummarySha256": "6bf1879227504b574f95d8ee62ba48215eb9c89d9372088874e5aeb042930b8d",
+      "publicSummarySha256": "6bf1879227504b574f95d8ee62ba48215eb9c89d9372088874e5aeb042930b8d",
+      "notes": [
+        "Existing editorial summary retained; source link preserved. Confirm exact issue metadata before publication."
+      ],
+      "verificationStatus": "editorial-review",
+      "doiProvenance": "No DOI supplied",
+      "originalAuthors": "Olmedo, L.M.; Hoyos, M.S.S.C.",
+      "originalResearchAreas": "Computational & AI",
+      "originalVenue": "Nuestra Ciencia · n.º 22 · 2020 · PUCE (Ecuador)",
+      "publicationType": "outreach"
+    },
+    {
+      "sourceNumber": 57,
+      "id": "catalogue-057",
+      "title": "Caracterización computacional de péptidos antimicrobianos extraídos de anfibios ecuatorianos",
+      "sourceUrl": "https://www.puce.edu.ec/wp-content/uploads/2021/04/Revista-Nuestra-Ciencia-21.pdf",
+      "sourceLinks": [
+        {
+          "text": "Read full article in Nuestra Ciencia (PDF)",
+          "url": "https://www.puce.edu.ec/wp-content/uploads/2021/04/Revista-Nuestra-Ciencia-21.pdf"
+        }
+      ],
+      "originalSummarySha256": "076ab57fb98c6e437d32ce3a419b9ca1f0f480734738408fe5586f1fe5d08a98",
+      "publicSummarySha256": "076ab57fb98c6e437d32ce3a419b9ca1f0f480734738408fe5586f1fe5d08a98",
+      "notes": [
+        "Existing editorial summary retained; source link preserved. Confirm exact issue metadata before publication."
+      ],
+      "verificationStatus": "editorial-review",
+      "doiProvenance": "No DOI supplied",
+      "originalAuthors": "Olmedo, L.M.; Hoyos, M.S.S.C.",
+      "originalResearchAreas": "Computational & AI · Antimicrobial & Anti-infective",
+      "originalVenue": "Nuestra Ciencia · n.º 21 · 2019 · PUCE (Ecuador)",
+      "publicationType": "outreach"
+    },
+    {
+      "sourceNumber": 58,
+      "id": "catalogue-058",
+      "title": "Modelación computacional de fármacos",
+      "sourceUrl": "https://www.puce.edu.ec/wp-content/uploads/2021/04/Revista-Nuestra-Ciencia-19.pdf",
+      "sourceLinks": [
+        {
+          "text": "Read full article in Nuestra Ciencia (PDF, p. 14)",
+          "url": "https://www.puce.edu.ec/wp-content/uploads/2021/04/Revista-Nuestra-Ciencia-19.pdf"
+        }
+      ],
+      "originalSummarySha256": "9ce0499b56a8c47d813de3b984c5892d8567e30c2dfec777eb00a5cc162154c0",
+      "publicSummarySha256": "9ce0499b56a8c47d813de3b984c5892d8567e30c2dfec777eb00a5cc162154c0",
+      "notes": [
+        "Source-checked against the PUCE magazine PDF; outreach article, not an original peer-reviewed research report."
+      ],
+      "verificationStatus": "source-checked",
+      "doiProvenance": "No DOI supplied",
+      "originalAuthors": "Lorena Meneses Olmedo; Sebastián Cuesta Hoyos",
+      "originalResearchAreas": "Computational & AI",
+      "originalVenue": "Nuestra Ciencia · n.º 19 · 2017 · PUCE (Ecuador)",
+      "publicationType": "outreach"
+    },
+    {
+      "sourceNumber": 59,
+      "id": "catalogue-059",
+      "title": "Espectroscopia infrarroja en la identificación de fármacos",
+      "sourceUrl": "https://www.puce.edu.ec/wp-content/uploads/2021/04/Revista-Nuestra-Ciencia-17.pdf",
+      "sourceLinks": [
+        {
+          "text": "Read full article in Nuestra Ciencia (PDF, p. 45)",
+          "url": "https://www.puce.edu.ec/wp-content/uploads/2021/04/Revista-Nuestra-Ciencia-17.pdf"
+        }
+      ],
+      "originalSummarySha256": "0bc586606cf457b7ad3654947bd6b1e4b496724c53c564534808b207b852c729",
+      "publicSummarySha256": "0bc586606cf457b7ad3654947bd6b1e4b496724c53c564534808b207b852c729",
+      "notes": [
+        "Source-checked against the PUCE magazine PDF; outreach article, not an original peer-reviewed research report."
+      ],
+      "verificationStatus": "source-checked",
+      "doiProvenance": "No DOI supplied",
+      "originalAuthors": "Lorena Meneses Olmedo; Sebastián Cuesta Hoyos",
+      "originalResearchAreas": "Related expertise: Analytical Chemistry & Pharmaceutical R&D (outside the four core research areas)",
+      "originalVenue": "Nuestra Ciencia · n.º 17 · 2015 · PUCE (Ecuador)",
+      "publicationType": "outreach"
+    }
+  ]
+}
