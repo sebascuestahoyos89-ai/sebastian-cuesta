@@ -1,6 +1,5 @@
 "use client";
 import Link from "next/link";
-import { ResearchAreaNavigation } from "@/components/site/ResearchAreaNavigation";
 import { Container, PageHeader, SectionHeading } from "@/components/site/primitives";
 import { ExpertiseCard } from "@/components/site/ExpertiseCard";
 import { ExpertiseIcon } from "@/components/site/ExpertiseIcon";
@@ -17,13 +16,14 @@ export function ResearchView() {
       <PageHeader
         eyebrow={t.nav[2]}
         title={t.research}
-        intro={<p>{content.ui.research.intro}</p>}
+        intro={
+          <div className="space-y-4">
+            {t.researchIntro.map((paragraph) => (
+              <p key={paragraph}>{paragraph}</p>
+            ))}
+          </div>
+        }
       />
-      <section className="py-10">
-        <Container>
-          <ResearchAreaNavigation />
-        </Container>
-      </section>
       {researchAreas[lang].map((a, i) => {
         const project = a.project >= 0 ? content.projects[a.project] : undefined;
         const related = publications.filter((p) => p.researchAreas.includes(a.id));

@@ -110,7 +110,16 @@ export function HomeView() {
       {/* Focus areas */}
       <section className="py-16 sm:py-20">
         <Container>
-          <SectionHeading eyebrow={t.focusEyebrow} title={a.research} />
+          <SectionHeading
+            title={
+              <Link
+                href="/research"
+                className="rounded-sm hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
+              >
+                {a.research}
+              </Link>
+            }
+          />
           <div className="mt-10 grid gap-6 md:grid-cols-2">
             {researchAreas[lang].map((c) => (
               <Link
@@ -148,7 +157,16 @@ export function HomeView() {
       <section className="border-y border-border bg-secondary/30 py-16 sm:py-20">
         <Container>
           <div className="flex flex-wrap items-end justify-between gap-4">
-            <SectionHeading eyebrow={t.selectedEyebrow} title={a.selected} />
+            <SectionHeading
+              title={
+                <Link
+                  href="/publications"
+                  className="rounded-sm hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
+                >
+                  {a.selected}
+                </Link>
+              }
+            />
             <LinkButton to="/publications" variant="outline">
               {a.allPublications}
             </LinkButton>

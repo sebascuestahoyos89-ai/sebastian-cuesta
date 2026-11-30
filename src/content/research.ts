@@ -179,7 +179,11 @@ export const architecture = {
     nav: ["Home", "About", "Research", "Publications", "Collaborate"],
     selected: "Selected Publications",
     allPublications: "View All Publications",
-    research: "Four connected research areas",
+    research: "Research & Scientific Expertise",
+    researchIntro: [
+      "My research combines experimental chemical biology, computational chemistry and pharmaceutical sciences to investigate molecular mechanisms, discover and characterise enzymes, and advance the discovery of biologically active molecules.",
+      "By integrating experimental and computational approaches, I explore fundamental scientific questions with applications in biocatalysis, natural product biosynthesis and therapeutic discovery.",
+    ],
     search: "Search title, author or keyword",
     sort: "Sort by year",
     newest: "Newest first",
@@ -199,8 +203,7 @@ export const architecture = {
     current: "Current Research",
     technical: "Technical Expertise",
     catalogue: "Publication catalogue",
-    catalogueIntro:
-      "Explore scientific publications across four overlapping research areas.",
+    catalogueIntro: "Explore scientific publications across four overlapping research areas.",
     catalogueNote:
       "Original titles are retained. Summaries explain the research in plain language; the linked official records provide abstracts and full bibliographic details.",
     any: "Selected areas are combined: papers matching any selected area are shown.",
@@ -209,7 +212,11 @@ export const architecture = {
     nav: ["Inicio", "Acerca de", "Investigación", "Publicaciones", "Colaborar"],
     selected: "Publicaciones seleccionadas",
     allPublications: "Ver todas las publicaciones",
-    research: "Cuatro áreas de investigación conectadas",
+    research: "Investigación y experiencia científica",
+    researchIntro: [
+      "Mi investigación combina biología química experimental, química computacional y ciencias farmacéuticas para estudiar mecanismos moleculares, descubrir y caracterizar enzimas, y contribuir al descubrimiento de moléculas biológicamente activas.",
+      "Mediante la integración de enfoques experimentales y computacionales, investigo cuestiones científicas fundamentales con aplicaciones en biocatálisis, biosíntesis de productos naturales y descubrimiento de agentes terapéuticos.",
+    ],
     search: "Buscar por título, autor o palabra clave",
     sort: "Ordenar por año",
     newest: "Más recientes primero",
