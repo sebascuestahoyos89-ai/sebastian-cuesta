@@ -67,7 +67,7 @@ export function Footer() {
             ))}
           </div>
           <div className="mt-4 flex flex-wrap gap-3 text-sm">
-            <Link href="/contact" className="font-medium text-primary hover:underline">
+            <Link href="/collaborate" className="font-medium text-primary hover:underline">
               {content.ui.common.getInTouch}
             </Link>
             <a

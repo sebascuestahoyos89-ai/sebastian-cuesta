@@ -1,17 +1,33 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   reactStrictMode: true,
-  // The shadcn/ui library bundled by the scaffold isn't fully wired into the
-  // pages yet, so don't let lint failures block production builds.
   eslint: { ignoreDuringBuilds: true },
-  // Old standalone pages were consolidated: expertise merged into /about and
-  // publications merged into /projects. Keep their URLs alive for SEO/links.
   async redirects() {
     return [
-      { source: "/research", destination: "/about", permanent: true },
-      { source: "/publications", destination: "/projects", permanent: true },
+      {
+        source: "/projects/enzyme-engineering-biosynthesis",
+        destination: "/research#biocatalysis",
+        permanent: true,
+      },
+      {
+        source: "/projects/computational-ai-drug-discovery",
+        destination: "/research#computational",
+        permanent: true,
+      },
+      {
+        source: "/projects/molecular-mechanisms-reactivity",
+        destination: "/research#mechanisms",
+        permanent: true,
+      },
+      {
+        source: "/projects/membrane-proteins-nutrient-acquisition",
+        destination: "/research#current-research",
+        permanent: true,
+      },
+      { source: "/projects/:slug", destination: "/research", permanent: true },
+      { source: "/projects", destination: "/research", permanent: true },
+      { source: "/contact", destination: "/collaborate", permanent: true },
     ];
   },
 };
-
 export default nextConfig;

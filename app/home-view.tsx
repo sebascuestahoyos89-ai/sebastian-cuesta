@@ -16,17 +16,20 @@ import heroBg from "@/assets/hero-bg.jpg";
 import headshot from "@/assets/headshot.jpg";
 import { Container, SectionHeading } from "@/components/site/primitives";
 import { LinkButton, AnchorButton } from "@/components/site/buttons";
-import { ProjectCard } from "@/components/site/ProjectCard";
+import { ResearchPublicationCard } from "@/components/site/ResearchPublicationCard";
+import { selectedPublications } from "@/content/publications";
+import { researchAreas, architecture } from "@/content/research";
 import { ExpertiseIcon } from "@/components/site/ExpertiseIcon";
 import { profile } from "@/content/site";
 import { useLang } from "@/lib/i18n";
 
-const credIcons = [FileText, Award, Clock, BriefcaseBusiness, FlaskConical];
+const credIcons = [FlaskConical, Award, Clock, BriefcaseBusiness, FileText];
 
 export function HomeView() {
   const { content, lang } = useLang();
   const t = content.ui.home;
-  const featured = content.projects.filter((p) => !p.draft).slice(0, 3);
+  const a = architecture[lang];
+  const featured = selectedPublications;
 
   return (
     <>
@@ -54,7 +57,7 @@ export function HomeView() {
               {t.heroIntro}
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
-              <LinkButton to="/projects">{content.ui.nav.work}</LinkButton>
+              <LinkButton to="/research">{a.nav[2]}</LinkButton>
               <LinkButton to="/about" variant="outline">
                 {content.ui.nav.about}
               </LinkButton>
@@ -86,18 +89,20 @@ export function HomeView() {
       <section className="border-b border-border bg-card">
         <Container className="py-10">
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
-            {content.credibility.map((item, i) => {
-              const Icon = credIcons[i % credIcons.length];
-              return (
-                <div
-                  key={item}
-                  className="flex items-start gap-3 rounded-xl border border-border bg-background p-4"
-                >
-                  <Icon className="mt-0.5 h-5 w-5 shrink-0 text-primary" aria-hidden="true" />
-                  <span className="text-sm font-medium leading-snug text-foreground">{item}</span>
-                </div>
-              );
-            })}
+            {[4, 1, 2, 3, 0]
+              .map((index) => content.credibility[index])
+              .map((item, i) => {
+                const Icon = credIcons[i % credIcons.length];
+                return (
+                  <div
+                    key={item}
+                    className="flex items-start gap-3 rounded-xl border border-border bg-background p-4"
+                  >
+                    <Icon className="mt-0.5 h-5 w-5 shrink-0 text-primary" aria-hidden="true" />
+                    <span className="text-sm font-medium leading-snug text-foreground">{item}</span>
+                  </div>
+                );
+              })}
           </div>
         </Container>
       </section>
@@ -105,9 +110,9 @@ export function HomeView() {
       {/* Focus areas */}
       <section className="py-16 sm:py-20">
         <Container>
-          <SectionHeading eyebrow={t.focusEyebrow} title={t.focusTitle} />
-          <div className="mt-10 grid gap-6 md:grid-cols-3">
-            {content.whatIWorkOn.map((c) => (
+          <SectionHeading eyebrow={t.focusEyebrow} title={a.research} />
+          <div className="mt-10 grid gap-6 md:grid-cols-2">
+            {researchAreas[lang].map((c) => (
               <div
                 key={c.title}
                 className="flex h-full flex-col rounded-2xl border border-border bg-card p-6 shadow-soft transition-all duration-300 hover:-translate-y-1 hover:shadow-card"
@@ -130,7 +135,7 @@ export function HomeView() {
                   ))}
                 </div>
                 <Link
-                  href={`/projects/${c.slug}`}
+                  href={`/research#${c.id}`}
                   className="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-primary transition-colors hover:gap-2.5"
                 >
                   {content.ui.common.readMore} <ArrowRight className="h-4 w-4" />
@@ -145,14 +150,14 @@ export function HomeView() {
       <section className="border-y border-border bg-secondary/30 py-16 sm:py-20">
         <Container>
           <div className="flex flex-wrap items-end justify-between gap-4">
-            <SectionHeading eyebrow={t.selectedEyebrow} title={t.featuredTitle} />
-            <LinkButton to="/projects" variant="outline">
-              {t.allProjects}
+            <SectionHeading eyebrow={t.selectedEyebrow} title={a.selected} />
+            <LinkButton to="/publications" variant="outline">
+              {a.allPublications}
             </LinkButton>
           </div>
-          <div className="mt-10 grid gap-6 md:grid-cols-3">
+          <div className="mt-10 grid gap-6 md:grid-cols-2">
             {featured.map((p) => (
-              <ProjectCard key={p.slug} project={p} />
+              <ResearchPublicationCard key={p.doi} pub={p} />
             ))}
           </div>
         </Container>
@@ -166,8 +171,8 @@ export function HomeView() {
               {t.ctaTitle}
             </h2>
             <div className="mt-8 flex flex-wrap justify-center gap-3">
-              <LinkButton to="/contact">
-                <Mail className="h-4 w-4" /> {content.ui.common.contact}
+              <LinkButton to="/collaborate">
+                <Mail className="h-4 w-4" /> {a.nav[4]}
               </LinkButton>
               <AnchorButton
                 href={lang === "es" ? profile.links.cvEs : profile.links.cv}

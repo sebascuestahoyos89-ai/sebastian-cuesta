@@ -275,29 +275,6 @@ export const en = {
     "5+ years pharmaceutical R&D experience",
     "Biocatalysis, drug discovery & protein science",
   ],
-  whatIWorkOn: [
-    {
-      icon: "FlaskConical",
-      title: "Enzyme discovery & biocatalysis",
-      text: "Exploring and engineering enzymes for selective transformations and therapeutic biosynthesis.",
-      keywords: ["Enzyme discovery", "Biocatalysis", "Substrate scope", "Biosynthesis"],
-      slug: "enzyme-engineering-biosynthesis",
-    },
-    {
-      icon: "Cpu",
-      title: "Computational & AI-guided drug discovery",
-      text: "Applying molecular modelling, docking, molecular dynamics, quantum chemistry and machine learning to therapeutic discovery.",
-      keywords: ["Docking", "Molecular dynamics", "Machine learning", "QSAR"],
-      slug: "computational-ai-drug-discovery",
-    },
-    {
-      icon: "Atom",
-      title: "Molecular mechanisms & protein science",
-      text: "Connecting chemical reactivity, biochemical function and molecular recognition across enzymes, proteins and drug-like molecules.",
-      keywords: ["DFT", "Reaction mechanisms", "Selectivity", "Quantum chemistry"],
-      slug: "molecular-mechanisms-reactivity",
-    },
-  ] as FocusArea[],
   projects,
   expertiseAreas: [
     {
@@ -379,93 +356,6 @@ export const en = {
       ],
     },
   ] as ExpertiseArea[],
-  themes: [
-    { id: "biocatalysis", label: "Biocatalysis" },
-    { id: "computational", label: "Computational & AI" },
-    { id: "mechanisms", label: "Mechanisms & reactivity" },
-    { id: "proteins", label: "Protein science" },
-    { id: "antimicrobial", label: "Antimicrobial & anti-infective" },
-  ] as Theme[],
-  publicationCategories: [
-    "Enzyme discovery & biocatalysis",
-    "Computational drug discovery",
-    "Molecular mechanisms & chemical reactivity",
-    "Antimicrobial peptides & anti-infective discovery",
-  ] as PublicationCategory[],
-  publications: [
-    {
-      title: "Enzyme-mediated amide bond assembly — [add full citation]",
-      category: "Enzyme discovery & biocatalysis",
-      themeId: "biocatalysis",
-      note: "Add authors, journal and year.",
-    },
-    {
-      title: "Beta-lactone biosynthesis and enzymatic cascades — [add full citation]",
-      category: "Enzyme discovery & biocatalysis",
-      themeId: "biocatalysis",
-      note: "Add authors, journal and year.",
-    },
-    {
-      title: "LRRK2 inhibitors: computational study — [add full citation]",
-      category: "Computational drug discovery",
-      themeId: "computational",
-      note: "Add authors, journal and year.",
-    },
-    {
-      title: "DPP-4 inhibitors via molecular modelling — [add full citation]",
-      category: "Computational drug discovery",
-      themeId: "computational",
-      note: "Add authors, journal and year.",
-    },
-    {
-      title: "Tyrosinase inhibitors and QSAR — [add full citation]",
-      category: "Computational drug discovery",
-      themeId: "computational",
-      note: "Add authors, journal and year.",
-    },
-    {
-      title: "SARS-CoV-2 drug repurposing — [add full citation]",
-      category: "Computational drug discovery",
-      themeId: "computational",
-      note: "Add authors, journal and year.",
-    },
-    {
-      title: "ElectroPredictor: molecular property prediction — [add full citation]",
-      category: "Computational drug discovery",
-      themeId: "computational",
-      note: "Add authors, journal and year.",
-    },
-    {
-      title: "Nucleophilic substitution mechanisms — [add full citation]",
-      category: "Molecular mechanisms & chemical reactivity",
-      themeId: "mechanisms",
-      note: "Add authors, journal and year.",
-    },
-    {
-      title: "Amide bond cleavage reactivity — [add full citation]",
-      category: "Molecular mechanisms & chemical reactivity",
-      themeId: "mechanisms",
-      note: "Add authors, journal and year.",
-    },
-    {
-      title: "Fructose/tagatose dehydration pathways — [add full citation]",
-      category: "Molecular mechanisms & chemical reactivity",
-      themeId: "mechanisms",
-      note: "Add authors, journal and year.",
-    },
-    {
-      title: "Antimicrobial peptides: design and activity — [add full citation]",
-      category: "Antimicrobial peptides & anti-infective discovery",
-      themeId: "antimicrobial",
-      note: "Add authors, journal and year.",
-    },
-    {
-      title: "Anti-infective discovery approaches — [add full citation]",
-      category: "Antimicrobial peptides & anti-infective discovery",
-      themeId: "antimicrobial",
-      note: "Add authors, journal and year.",
-    },
-  ] as Publication[],
   scientificNotes: [
     {
       title: "Choosing biophysical methods for ligand screening in protein science",
@@ -525,7 +415,7 @@ export const en = {
       heroTitleAccent: "therapeutic discovery",
       heroTitlePost: "",
       heroIntro:
-        "From molecular mechanisms to therapeutic discovery — I combine computational chemistry, pharmaceutical R&D experience and experimental biochemistry to study enzymes, proteins and molecular recognition, with applications in biocatalysis, biotechnology and drug discovery.",
+        "I combine computational chemistry, pharmaceutical R&D experience and experimental biochemistry to study enzymes, proteins and molecular recognition, with applications in biocatalysis, biotechnology and drug discovery.",
       viewResearch: "View Research",
       viewProjects: "View Projects",
       focusEyebrow: "Focus areas",
@@ -602,8 +492,8 @@ export const en = {
       inPreparation: "Article in preparation",
     },
     contact: {
-      eyebrow: "Contact",
-      title: "Let's connect",
+      eyebrow: "Collaborate",
+      title: "Let's collaborate",
       intro:
         "Please get in touch for biotech/pharma opportunities, scientific collaborations, consulting discussions, invited talks, mentoring initiatives or research-related enquiries.",
       directContact: "Direct contact",

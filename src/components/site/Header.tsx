@@ -6,6 +6,7 @@ import { usePathname } from "next/navigation";
 import { Menu, X, Download } from "lucide-react";
 import { profile } from "@/content/site";
 import { useLang } from "@/lib/i18n";
+import { architecture } from "@/content/research";
 import { cn } from "@/lib/utils";
 import { BenzeneMark } from "@/components/site/Logo";
 
@@ -14,11 +15,11 @@ export function Header() {
   const pathname = usePathname();
   const { lang, setLang, content } = useLang();
 
-  const nav = [
-    { to: "/about", label: content.ui.nav.about },
-    { to: "/projects", label: content.ui.nav.work },
-    { to: "/contact", label: content.ui.nav.contact },
-  ] as const;
+  const labels = architecture[lang].nav;
+  const nav = ["/", "/about", "/research", "/publications", "/collaborate"].map((to, i) => ({
+    to,
+    label: labels[i],
+  }));
 
   const isActive = (to: string) => (to === "/" ? pathname === "/" : pathname.startsWith(to));
 
@@ -33,11 +34,15 @@ export function Header() {
           <span className="truncate">{profile.name}</span>
         </Link>
 
-        <nav className="hidden items-center gap-1 lg:flex">
+        <nav
+          aria-label={lang === "es" ? "Navegación principal" : "Main navigation"}
+          className="hidden items-center gap-1 lg:flex"
+        >
           {nav.map((item) => (
             <Link
               key={item.to}
               href={item.to}
+              aria-current={isActive(item.to) ? "page" : undefined}
               className={cn(
                 "rounded-md px-3 py-2 text-sm font-medium transition-colors hover:text-foreground",
                 isActive(item.to) ? "text-foreground" : "text-muted-foreground",
@@ -54,7 +59,7 @@ export function Header() {
             type="button"
             onClick={() => setLang(lang === "en" ? "es" : "en")}
             title={lang === "en" ? "Cambiar a español" : "Switch to English"}
-            aria-label="Toggle language"
+            aria-label={lang === "en" ? "Switch to Spanish" : "Cambiar a inglés"}
             className="inline-flex items-center rounded-md border border-border px-2.5 py-1.5 text-xs font-semibold text-muted-foreground transition-colors hover:text-foreground"
           >
             <span className={cn(lang === "en" && "text-foreground")}>EN</span>
@@ -73,7 +78,7 @@ export function Header() {
             type="button"
             className="inline-flex items-center justify-center rounded-md p-2 text-foreground lg:hidden"
             onClick={() => setOpen((v) => !v)}
-            aria-label="Toggle menu"
+            aria-label={lang === "en" ? "Toggle menu" : "Abrir o cerrar menú"}
             aria-expanded={open}
             aria-controls="mobile-navigation"
           >
@@ -91,11 +96,15 @@ export function Header() {
           "transition-[max-height] duration-300",
         )}
       >
-        <nav className="flex flex-col gap-1 px-4 py-3">
+        <nav
+          aria-label={lang === "es" ? "Navegación móvil" : "Mobile navigation"}
+          className="flex flex-col gap-1 px-4 py-3"
+        >
           {nav.map((item) => (
             <Link
               key={item.to}
               href={item.to}
+              aria-current={isActive(item.to) ? "page" : undefined}
               onClick={() => setOpen(false)}
               className={cn(
                 "rounded-md px-3 py-2.5 text-sm font-medium",

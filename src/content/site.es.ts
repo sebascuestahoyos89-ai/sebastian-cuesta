@@ -115,8 +115,7 @@ const projects: Project[] = [
 export const es: Content = {
   profile: {
     role: "Investigador Postdoctoral, Universidad de Manchester",
-    tagline:
-      "Desde los mecanismos moleculares hasta el descubrimiento terapéutico.",
+    tagline: "Desde los mecanismos moleculares hasta el descubrimiento terapéutico.",
   },
   credibility: [
     "Más de 30 publicaciones revisadas por pares",
@@ -124,23 +123,6 @@ export const es: Content = {
     "Más de 10 años de experiencia en química computacional",
     "Más de 5 años de experiencia en I+D farmacéutica",
     "Biocatálisis, descubrimiento de fármacos y ciencia de proteínas",
-  ],
-  whatIWorkOn: [
-    {
-      ...en.whatIWorkOn[0],
-      title: "Descubrimiento de enzimas y biocatálisis",
-      text: "Exploración e ingeniería de enzimas para transformaciones selectivas y biosíntesis terapéutica.",
-    },
-    {
-      ...en.whatIWorkOn[1],
-      title: "Descubrimiento de fármacos computacional y guiado por IA",
-      text: "Aplicación de modelado molecular, docking, dinámica molecular, química cuántica y aprendizaje automático al descubrimiento terapéutico.",
-    },
-    {
-      ...en.whatIWorkOn[2],
-      title: "Mecanismos moleculares y ciencia de proteínas",
-      text: "Conexión entre reactividad química, función bioquímica y reconocimiento molecular en enzimas, proteínas y moléculas tipo fármaco.",
-    },
   ],
   projects,
   expertiseAreas: [
@@ -165,37 +147,6 @@ export const es: Content = {
       title: "Mecanismos moleculares y reactividad química",
     },
   ],
-  themes: [
-    { id: "biocatalysis", label: "Biocatálisis" },
-    { id: "computational", label: "Computacional e IA" },
-    { id: "mechanisms", label: "Mecanismos y reactividad" },
-    { id: "proteins", label: "Ciencia de proteínas" },
-    { id: "antimicrobial", label: "Péptidos y antiinfecciosos" },
-  ],
-  publicationCategories: [
-    "Descubrimiento de enzimas y biocatálisis",
-    "Descubrimiento de fármacos computacional",
-    "Mecanismos moleculares y reactividad química",
-    "Péptidos antimicrobianos y descubrimiento antiinfeccioso",
-  ],
-  publications: en.publications.map((p, i) => ({
-    ...p,
-    category: [
-      "Descubrimiento de enzimas y biocatálisis",
-      "Descubrimiento de enzimas y biocatálisis",
-      "Descubrimiento de fármacos computacional",
-      "Descubrimiento de fármacos computacional",
-      "Descubrimiento de fármacos computacional",
-      "Descubrimiento de fármacos computacional",
-      "Descubrimiento de fármacos computacional",
-      "Mecanismos moleculares y reactividad química",
-      "Mecanismos moleculares y reactividad química",
-      "Mecanismos moleculares y reactividad química",
-      "Péptidos antimicrobianos y descubrimiento antiinfeccioso",
-      "Péptidos antimicrobianos y descubrimiento antiinfeccioso",
-    ][i],
-    note: "Añadir autores, revista y año.",
-  })),
   scientificNotes: [
     {
       title: "Cómo elegir métodos biofísicos para el cribado de ligandos en ciencia de proteínas",
@@ -256,7 +207,7 @@ export const es: Content = {
       heroTitleAccent: "descubrimiento terapéutico",
       heroTitlePost: "",
       heroIntro:
-        "De los mecanismos moleculares al descubrimiento terapéutico: combino química computacional, experiencia en I+D farmacéutica y bioquímica experimental para estudiar enzimas, proteínas y reconocimiento molecular, con aplicaciones en biocatálisis, biotecnología y descubrimiento de fármacos.",
+        "Combino química computacional, experiencia en I+D farmacéutica y bioquímica experimental para estudiar enzimas, proteínas y reconocimiento molecular, con aplicaciones en biocatálisis, biotecnología y descubrimiento de fármacos.",
       viewResearch: "Ver Investigación",
       viewProjects: "Ver Proyectos",
       focusEyebrow: "Áreas de enfoque",
@@ -333,8 +284,8 @@ export const es: Content = {
       inPreparation: "Artículo en preparación",
     },
     contact: {
-      eyebrow: "Contacto",
-      title: "Conectemos",
+      eyebrow: "Colaborar",
+      title: "Colaboremos",
       intro:
         "Ponte en contacto para oportunidades en biotech/farma, colaboraciones científicas, consultoría, charlas invitadas, iniciativas de mentoría o consultas relacionadas con la investigación.",
       directContact: "Contacto directo",
@@ -347,8 +298,7 @@ export const es: Content = {
         "Gracias — tu mensaje ha sido registrado. Este es un formulario de muestra; conéctalo a un servicio de correo o backend para recibir envíos.",
     },
     footer: {
-      blurb:
-        "Desde los mecanismos moleculares hasta el descubrimiento terapéutico.",
+      blurb: "Desde los mecanismos moleculares hasta el descubrimiento terapéutico.",
       connect: "Conectar",
       contact: "Contacto",
       rights: "Todos los derechos reservados.",

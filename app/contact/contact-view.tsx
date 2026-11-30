@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import Script from "next/script";
 import { Mail, Linkedin, GraduationCap, BadgeCheck, Download, Send } from "lucide-react";
+import { CollaborationOptions } from "@/components/site/CollaborationOptions";
 import { Container, PageHeader } from "@/components/site/primitives";
 import { AnchorButton } from "@/components/site/buttons";
 import { profile } from "@/content/site";
@@ -150,7 +151,8 @@ export function ContactView() {
   return (
     <>
       <PageHeader eyebrow={t.eyebrow} title={t.title} intro={<p>{t.intro}</p>} />
-      <section className="py-14 sm:py-20">
+      <CollaborationOptions />
+      <section id="enquiry" className="scroll-mt-24 py-14 sm:py-20">
         <Container className="grid gap-10 lg:grid-cols-[1fr_1.2fr]">
           <div className="space-y-6">
             <div className="rounded-2xl border border-border bg-card p-6 shadow-soft">
