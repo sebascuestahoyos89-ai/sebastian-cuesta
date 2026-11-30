@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { PublicationsView } from "./publications-view";
 import { publications } from "@/content/publications";
-import { researchIds, type ResearchId } from "@/content/research";
 export const metadata: Metadata = {
   title: "Scientific Publications — Sebastian Cuesta Hoyos",
   description:
@@ -14,11 +13,7 @@ export default async function Page({
 }: {
   searchParams: Promise<Record<string, string | string[] | undefined>>;
 }) {
-  const params = await searchParams;
-  const requested = Array.isArray(params.area) ? params.area : params.area ? [params.area] : [];
-  const areas = [
-    ...new Set(requested.filter((a): a is ResearchId => researchIds.includes(a as ResearchId))),
-  ];
+  await searchParams;
   const data = {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
@@ -48,7 +43,7 @@ export default async function Page({
   };
   return (
     <>
-      <PublicationsView key={areas.join(",")} initialAreas={areas} />
+      <PublicationsView />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(data).replace(/</g, "\\u003c") }}

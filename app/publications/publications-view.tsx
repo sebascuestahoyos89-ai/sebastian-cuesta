@@ -1,25 +1,42 @@
 "use client";
 import Link from "next/link";
 import { useState } from "react";
+import { useSearchParams } from "next/navigation";
 import { Container, PageHeader } from "@/components/site/primitives";
 import { ResearchPublicationCard } from "@/components/site/ResearchPublicationCard";
 import { filterPublications, publications } from "@/content/publications";
 import type { PublicationType } from "@/content/catalogue-types";
-import { architecture, researchAreas, type ResearchId } from "@/content/research";
+import { architecture, researchAreas, researchIds, type ResearchId } from "@/content/research";
 import { catalogueUi } from "@/content/catalogue-ui";
 import { useLang } from "@/lib/i18n";
-import { profile } from "@/content/site";
 const years = [...new Set(publications.map((p) => p.year))].sort((a, b) => b - a);
-export function PublicationsView({ initialAreas = [] }: { initialAreas?: ResearchId[] }) {
+export function PublicationsView() {
   const { lang } = useLang();
   const t = architecture[lang],
     c = catalogueUi[lang];
-  const [query, setQuery] = useState("");
-  const [areas, setAreas] = useState<ResearchId[]>(initialAreas);
+  const searchParams = useSearchParams();
+  const areas = [
+    ...new Set(
+      searchParams
+        .getAll("area")
+        .filter((id): id is ResearchId => researchIds.includes(id as ResearchId)),
+    ),
+  ];
+  function selectAreas(next: ResearchId[]) {
+    const params = new URLSearchParams(searchParams.toString());
+    params.delete("area");
+    next.forEach((id) => params.append("area", id));
+    const query = params.toString();
+    window.history.pushState(
+      null,
+      "",
+      "/publications" + (query ? "?" + query : "") + window.location.hash,
+    );
+  }
   const [order, setOrder] = useState<"newest" | "oldest">("newest");
   const [year, setYear] = useState("");
   const [type, setType] = useState<"all" | Exclude<PublicationType, "outreach">>("all");
-  const list = filterPublications(query, areas, order, {
+  const list = filterPublications("", areas, order, {
     year: year ? Number(year) : undefined,
     publicationType: type === "all" ? undefined : type,
   });
@@ -30,8 +47,7 @@ export function PublicationsView({ initialAreas = [] }: { initialAreas?: Researc
     { value: "preprint", label: c.preprint },
   ] as const;
   function clear() {
-    setQuery("");
-    setAreas([]);
+    selectAreas([]);
     setOrder("newest");
     setYear("");
     setType("all");
@@ -63,16 +79,7 @@ export function PublicationsView({ initialAreas = [] }: { initialAreas?: Researc
                 ))}
               </div>
             </fieldset>
-            <div className="mt-6 grid gap-5 md:grid-cols-[minmax(0,1fr)_auto_auto]">
-              <label className="text-sm font-semibold">
-                {t.search}
-                <input
-                  type="search"
-                  value={query}
-                  onChange={(e) => setQuery(e.target.value)}
-                  className="mt-2 block w-full rounded-md border border-input bg-background px-3 py-2.5 font-normal"
-                />
-              </label>
+            <div className="mt-6 grid gap-5 sm:grid-cols-2">
               <label className="text-sm font-semibold">
                 {c.year}
                 <select
@@ -103,20 +110,40 @@ export function PublicationsView({ initialAreas = [] }: { initialAreas?: Researc
               </label>
             </div>
             <fieldset className="mt-6">
-              <legend className="text-sm font-semibold">{t.all}</legend>
+              <legend className="text-sm font-semibold">{c.areas}</legend>
+              <button
+                type="button"
+                aria-pressed={areas.length === 0}
+                onClick={() => selectAreas([])}
+                className={
+                  "mt-3 rounded-full border px-4 py-2 text-sm font-medium " +
+                  (areas.length === 0
+                    ? "border-primary bg-primary text-primary-foreground"
+                    : "border-border bg-background text-muted-foreground")
+                }
+              >
+                {c.allAreas}
+              </button>
               <div className="mt-3 grid gap-3 sm:grid-cols-2">
                 {researchAreas[lang].map((a) => (
                   <label
                     key={a.id}
-                    className="flex cursor-pointer items-start gap-3 rounded-xl border border-border p-3 text-sm"
+                    className={
+                      "flex cursor-pointer items-start gap-3 rounded-xl border p-3 text-sm " +
+                      (areas.includes(a.id)
+                        ? "border-primary bg-secondary text-foreground"
+                        : "border-border")
+                    }
                   >
                     <input
                       className="mt-1 accent-primary"
                       type="checkbox"
                       checked={areas.includes(a.id)}
                       onChange={() =>
-                        setAreas((prev) =>
-                          prev.includes(a.id) ? prev.filter((id) => id !== a.id) : [...prev, a.id],
+                        selectAreas(
+                          areas.includes(a.id)
+                            ? areas.filter((id) => id !== a.id)
+                            : [...areas, a.id],
                         )
                       }
                     />
@@ -143,34 +170,18 @@ export function PublicationsView({ initialAreas = [] }: { initialAreas?: Researc
           <h2 className="sr-only">
             {lang === "es" ? "Resultados de publicaciones" : "Publication results"}
           </h2>
-          <div className="grid gap-6 md:grid-cols-2">
+          <div className="divide-y divide-border">
             {list.map((p) => (
-              <ResearchPublicationCard key={p.id} pub={p} />
+              <ResearchPublicationCard
+                key={p.id}
+                pub={p}
+                mode={areas.length ? "expanded" : "compact"}
+              />
             ))}
           </div>
           {!list.length && (
             <p className="rounded-xl border border-border p-8 text-center">{t.empty}</p>
           )}
-          <p className="mt-10 text-sm leading-relaxed text-muted-foreground">
-            {t.catalogueNote}{" "}
-            <a
-              className="font-semibold text-primary hover:underline"
-              href={profile.links.scholar}
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Google Scholar
-            </a>{" "}
-            ·{" "}
-            <a
-              className="font-semibold text-primary hover:underline"
-              href={profile.links.orcid}
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              ORCID
-            </a>
-          </p>
           <section className="mt-12 rounded-2xl border border-border bg-secondary/30 p-6 sm:p-8">
             <h2 className="font-display text-2xl font-bold">{c.outreach}</h2>
             <p className="mt-3 max-w-3xl text-sm leading-relaxed text-muted-foreground">
