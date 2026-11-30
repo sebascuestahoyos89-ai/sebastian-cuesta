@@ -1,5 +1,6 @@
 "use client";
 import Link from "next/link";
+import { ResearchAreaNavigation } from "@/components/site/ResearchAreaNavigation";
 import { Container, PageHeader, SectionHeading } from "@/components/site/primitives";
 import { ExpertiseCard } from "@/components/site/ExpertiseCard";
 import { ExpertiseIcon } from "@/components/site/ExpertiseIcon";
@@ -20,20 +21,7 @@ export function ResearchView() {
       />
       <section className="py-10">
         <Container>
-          <nav
-            aria-label={lang === "es" ? "Áreas de investigación" : "Research areas"}
-            className="grid gap-3 sm:grid-cols-2"
-          >
-            {researchAreas[lang].map((a, i) => (
-              <a
-                key={a.id}
-                href={`/publications?area=${a.id}`}
-                className="rounded-xl border border-border bg-card p-4 text-sm font-semibold text-primary hover:bg-secondary"
-              >
-                0{i + 1} · {a.title}
-              </a>
-            ))}
-          </nav>
+          <ResearchAreaNavigation />
         </Container>
       </section>
       {researchAreas[lang].map((a, i) => {

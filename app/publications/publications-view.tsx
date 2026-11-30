@@ -1,12 +1,13 @@
 "use client";
 import Link from "next/link";
+import { ResearchAreaNavigation } from "@/components/site/ResearchAreaNavigation";
 import { useState } from "react";
 import { useSearchParams } from "next/navigation";
 import { Container, PageHeader } from "@/components/site/primitives";
 import { ResearchPublicationCard } from "@/components/site/ResearchPublicationCard";
 import { filterPublications, publications } from "@/content/publications";
 import type { PublicationType } from "@/content/catalogue-types";
-import { architecture, researchAreas, researchIds, type ResearchId } from "@/content/research";
+import { architecture, researchIds, type ResearchId } from "@/content/research";
 import { catalogueUi } from "@/content/catalogue-ui";
 import { useLang } from "@/lib/i18n";
 const years = [...new Set(publications.map((p) => p.year))].sort((a, b) => b - a);
@@ -22,17 +23,6 @@ export function PublicationsView() {
         .filter((id): id is ResearchId => researchIds.includes(id as ResearchId)),
     ),
   ];
-  function selectAreas(next: ResearchId[]) {
-    const params = new URLSearchParams(searchParams.toString());
-    params.delete("area");
-    next.forEach((id) => params.append("area", id));
-    const query = params.toString();
-    window.history.pushState(
-      null,
-      "",
-      "/publications" + (query ? "?" + query : "") + window.location.hash,
-    );
-  }
   const [order, setOrder] = useState<"newest" | "oldest">("newest");
   const [year, setYear] = useState("");
   const [type, setType] = useState<"all" | Exclude<PublicationType, "outreach">>("all");
@@ -47,7 +37,7 @@ export function PublicationsView() {
     { value: "preprint", label: c.preprint },
   ] as const;
   function clear() {
-    selectAreas([]);
+    window.history.pushState(null, "", "/publications");
     setOrder("newest");
     setYear("");
     setType("all");
@@ -109,51 +99,11 @@ export function PublicationsView() {
                 </select>
               </label>
             </div>
-            <fieldset className="mt-6">
-              <legend className="text-sm font-semibold">{c.areas}</legend>
-              <button
-                type="button"
-                aria-pressed={areas.length === 0}
-                onClick={() => selectAreas([])}
-                className={
-                  "mt-3 rounded-full border px-4 py-2 text-sm font-medium " +
-                  (areas.length === 0
-                    ? "border-primary bg-primary text-primary-foreground"
-                    : "border-border bg-background text-muted-foreground")
-                }
-              >
-                {c.allAreas}
-              </button>
-              <div className="mt-3 grid gap-3 sm:grid-cols-2">
-                {researchAreas[lang].map((a) => (
-                  <label
-                    key={a.id}
-                    className={
-                      "flex cursor-pointer items-start gap-3 rounded-xl border p-3 text-sm " +
-                      (areas.includes(a.id)
-                        ? "border-primary bg-secondary text-foreground"
-                        : "border-border")
-                    }
-                  >
-                    <input
-                      className="mt-1 accent-primary"
-                      type="checkbox"
-                      checked={areas.includes(a.id)}
-                      onChange={() =>
-                        selectAreas(
-                          areas.includes(a.id)
-                            ? areas.filter((id) => id !== a.id)
-                            : [...areas, a.id],
-                        )
-                      }
-                    />
-                    {a.title}
-                  </label>
-                ))}
-              </div>
-            </fieldset>
+            <div className="mt-6">
+              <h2 className="mb-3 text-sm font-semibold">{c.areas}</h2>
+              <ResearchAreaNavigation selected={areas} showAll />
+            </div>
             <div className="mt-4 flex flex-wrap items-center justify-between gap-3">
-              <p className="text-xs text-muted-foreground">{t.any}</p>
               <button
                 type="button"
                 onClick={clear}
