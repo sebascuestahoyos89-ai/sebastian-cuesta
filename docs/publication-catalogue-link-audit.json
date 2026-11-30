@@ -1,0 +1,498 @@
+{
+  "checkedAt": "2026-11-30",
+  "method": "HEAD with standard TLS validation; no bypass; 2xx response does not verify article contents",
+  "results": [
+    {
+      "sourceNumber": 1,
+      "url": "https://doi.org/10.1038/s41467-026-72466-w",
+      "status": 200,
+      "classification": "reachable"
+    },
+    {
+      "sourceNumber": 2,
+      "url": "https://doi.org/10.1021/acs.joc.6c00800",
+      "status": 403,
+      "classification": "unverified"
+    },
+    {
+      "sourceNumber": 3,
+      "url": "https://doi.org/10.3390/ijms27041875",
+      "status": 200,
+      "classification": "reachable"
+    },
+    {
+      "sourceNumber": 4,
+      "url": "https://doi.org/10.1038/s41538-025-00503-x",
+      "status": 200,
+      "classification": "reachable"
+    },
+    {
+      "sourceNumber": 5,
+      "url": "https://www.mdpi.com/1424-8247/18/3/418",
+      "status": 200,
+      "classification": "reachable"
+    },
+    {
+      "sourceNumber": 6,
+      "url": "https://doi.org/10.1038/s41598-025-86926-8",
+      "status": 200,
+      "classification": "reachable"
+    },
+    {
+      "sourceNumber": 7,
+      "url": "https://doi.org/10.1002/anie.202422185",
+      "status": 403,
+      "classification": "unverified"
+    },
+    {
+      "sourceNumber": 8,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39684360/",
+      "status": 203,
+      "classification": "reachable"
+    },
+    {
+      "sourceNumber": 9,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39002224/",
+      "status": 203,
+      "classification": "reachable"
+    },
+    {
+      "sourceNumber": 10,
+      "url": "https://doi.org/10.1128/spectrum.03339-23",
+      "status": 403,
+      "classification": "unverified"
+    },
+    {
+      "sourceNumber": 11,
+      "url": "https://doi.org/10.1038/s41589-024-01657-7",
+      "status": 200,
+      "classification": "reachable"
+    },
+    {
+      "sourceNumber": 12,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38413681/",
+      "status": 203,
+      "classification": "reachable"
+    },
+    {
+      "sourceNumber": 13,
+      "url": "https://doi.org/10.1021/acs.jcim.2c01367",
+      "status": 403,
+      "classification": "unverified"
+    },
+    {
+      "sourceNumber": 14,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36543006/",
+      "status": 203,
+      "classification": "reachable"
+    },
+    {
+      "sourceNumber": 15,
+      "url": "https://infoanalitica-puce.edu.ec/index.php/infoanalitica/en/article/view/237",
+      "classification": "unverified",
+      "error": "fetch failed"
+    },
+    {
+      "sourceNumber": 16,
+      "url": "https://www.mdpi.com/2079-6382/12/1/61",
+      "status": 200,
+      "classification": "reachable"
+    },
+    {
+      "sourceNumber": 17,
+      "url": "https://doi.org/10.1038/s41598-022-24196-4",
+      "status": 200,
+      "classification": "reachable"
+    },
+    {
+      "sourceNumber": 18,
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/qua.26915",
+      "status": 403,
+      "classification": "unverified"
+    },
+    {
+      "sourceNumber": 19,
+      "url": "https://doi.org/10.1021/acsomega.1c04149",
+      "status": 403,
+      "classification": "unverified"
+    },
+    {
+      "sourceNumber": 20,
+      "url": "https://doi.org/10.3390/pharmaceutics14020232",
+      "status": 200,
+      "classification": "reachable"
+    },
+    {
+      "sourceNumber": 21,
+      "url": "https://repositorio.ucsc.cl/entities/publication/fd1a3ea4-707b-4a14-90ea-e55f4d3e65e7",
+      "status": 200,
+      "classification": "reachable"
+    },
+    {
+      "sourceNumber": 22,
+      "url": "https://www.sciencedirect.com/science/article/pii/S2210271X21000591",
+      "status": 403,
+      "classification": "unverified"
+    },
+    {
+      "sourceNumber": 23,
+      "url": "https://infoanalitica-puce.edu.ec/index.php/infoanalitica/es/article/view/214",
+      "status": 200,
+      "classification": "reachable"
+    },
+    {
+      "sourceNumber": 24,
+      "url": "https://infoanalitica-puce.edu.ec/index.php/infoanalitica/article/view/215",
+      "status": 200,
+      "classification": "reachable"
+    },
+    {
+      "sourceNumber": 25,
+      "url": "https://www.scielo.cl/scielo.php?lng=en&nrm=iso&pid=S0717-97072021000305291&script=sci_arttext",
+      "status": 403,
+      "classification": "unverified"
+    },
+    {
+      "sourceNumber": 26,
+      "url": "https://www.mdpi.com/1422-0067/22/13/6876",
+      "status": 200,
+      "classification": "reachable"
+    },
+    {
+      "sourceNumber": 27,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33942149/",
+      "status": 203,
+      "classification": "reachable"
+    },
+    {
+      "sourceNumber": 28,
+      "url": "https://www.mdpi.com/1420-3049/26/4/1100",
+      "status": 200,
+      "classification": "reachable"
+    },
+    {
+      "sourceNumber": 29,
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S2210271X21001559",
+      "status": 403,
+      "classification": "unverified"
+    },
+    {
+      "sourceNumber": 30,
+      "url": "https://doi.org/10.1002/jcc.26501",
+      "status": 403,
+      "classification": "unverified"
+    },
+    {
+      "sourceNumber": 31,
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S2210271X20303091",
+      "status": 403,
+      "classification": "unverified"
+    },
+    {
+      "sourceNumber": 32,
+      "url": "https://jcchems.com/index.php/JCCHEMS/article/view/1357",
+      "status": 200,
+      "classification": "reachable"
+    },
+    {
+      "sourceNumber": 33,
+      "url": "https://chemistry-europe.onlinelibrary.wiley.com/doi/full/10.1002/slct.202000656",
+      "status": 403,
+      "classification": "unverified"
+    },
+    {
+      "sourceNumber": 34,
+      "url": "https://www.tandfonline.com/doi/abs/10.1080/00268976.2019.1705412",
+      "status": 403,
+      "classification": "unverified"
+    },
+    {
+      "sourceNumber": 35,
+      "url": "https://link.springer.com/article/10.1007/s00894-019-4141-1",
+      "status": 200,
+      "classification": "reachable"
+    },
+    {
+      "sourceNumber": 36,
+      "url": "https://www.infoanalitica-puce.edu.ec/index.php/infoanalitica/en/article/view/95",
+      "classification": "unverified",
+      "error": "fetch failed"
+    },
+    {
+      "sourceNumber": 37,
+      "url": "https://www.mdpi.com/1420-3049/23/2/412",
+      "status": 200,
+      "classification": "reachable"
+    },
+    {
+      "sourceNumber": 38,
+      "url": "https://onlinelibrary.wiley.com/doi/10.1155/2018/4927017",
+      "status": 403,
+      "classification": "unverified"
+    },
+    {
+      "sourceNumber": 39,
+      "url": "https://infoanalitica-puce.edu.ec/index.php/infoanalitica/en/article/view/75",
+      "classification": "unverified",
+      "error": "fetch failed"
+    },
+    {
+      "sourceNumber": 40,
+      "url": "https://remcb-puce.edu.ec/remcb/en/article/view/546",
+      "classification": "unverified",
+      "error": "fetch failed"
+    },
+    {
+      "sourceNumber": 41,
+      "url": "https://link.springer.com/article/10.1007/s00894-017-3464-z",
+      "status": 200,
+      "classification": "reachable"
+    },
+    {
+      "sourceNumber": 42,
+      "url": "https://infoanalitica-puce.edu.ec/index.php/infoanalitica/en/article/view/57",
+      "classification": "unverified",
+      "error": "fetch failed"
+    },
+    {
+      "sourceNumber": 43,
+      "url": "https://rte.espol.edu.ec/index.php/tecnologica/article/download/556/350/1707",
+      "status": 200,
+      "classification": "reachable"
+    },
+    {
+      "sourceNumber": 44,
+      "url": "http://www.researchtrends.net/tia/abstract.asp?in=0&vn=16&tid=16&aid=5899&pub=2016&type=3",
+      "status": 200,
+      "classification": "reachable"
+    },
+    {
+      "sourceNumber": 45,
+      "url": "https://rte.espol.edu.ec/index.php/tecnologica/article/download/334/242",
+      "status": 200,
+      "classification": "reachable"
+    },
+    {
+      "sourceNumber": 46,
+      "url": "https://retos.ups.edu.ec/index.php/granja/article/view/21.2015.01",
+      "status": 200,
+      "classification": "reachable"
+    },
+    {
+      "sourceNumber": 47,
+      "url": "https://infoanalitica-puce.edu.ec/index.php/infoanalitica/en/article/view/18",
+      "classification": "unverified",
+      "error": "fetch failed"
+    },
+    {
+      "sourceNumber": 48,
+      "url": "https://remcb-puce.edu.ec/remcb/en/article/view/260",
+      "classification": "unverified",
+      "error": "fetch failed"
+    },
+    {
+      "sourceNumber": 49,
+      "url": "https://remcb-puce.edu.ec/remcb/en/article/view/248",
+      "classification": "unverified",
+      "error": "fetch failed"
+    },
+    {
+      "sourceNumber": 50,
+      "url": "https://rte.espol.edu.ec/index.php/tecnologica/en/article/view/100",
+      "classification": "unverified",
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "sourceNumber": 51,
+      "url": "https://www.mdpi.com/1420-3049/26/13/4029",
+      "status": 200,
+      "classification": "reachable"
+    },
+    {
+      "sourceNumber": 52,
+      "url": "https://doi.org/10.26807/ia.vi.175",
+      "status": 200,
+      "classification": "reachable"
+    },
+    {
+      "sourceNumber": 53,
+      "url": "https://doi.org/10.21203/rs.3.rs-8116295/v1",
+      "status": 200,
+      "classification": "reachable"
+    },
+    {
+      "sourceNumber": 54,
+      "url": "https://www.scopus.com/pages/publications/85166339546",
+      "status": 403,
+      "classification": "unverified"
+    },
+    {
+      "sourceNumber": 55,
+      "url": "https://www.puce.edu.ec/wp-content/uploads/2021/10/Revista-Nuestra-Ciencia-23.pdf",
+      "status": 200,
+      "classification": "reachable"
+    },
+    {
+      "sourceNumber": 56,
+      "url": "https://www.puce.edu.ec/wp-content/uploads/2021/04/Revista-Nuestra-Ciencia-22.pdf",
+      "status": 200,
+      "classification": "reachable"
+    },
+    {
+      "sourceNumber": 57,
+      "url": "https://www.puce.edu.ec/wp-content/uploads/2021/04/Revista-Nuestra-Ciencia-21.pdf",
+      "status": 200,
+      "classification": "reachable"
+    },
+    {
+      "sourceNumber": 58,
+      "url": "https://www.puce.edu.ec/wp-content/uploads/2021/04/Revista-Nuestra-Ciencia-19.pdf",
+      "status": 200,
+      "classification": "reachable"
+    },
+    {
+      "sourceNumber": 59,
+      "url": "https://www.puce.edu.ec/wp-content/uploads/2021/04/Revista-Nuestra-Ciencia-17.pdf",
+      "status": 200,
+      "classification": "reachable"
+    },
+    {
+      "sourceNumber": 5,
+      "url": "https://doi.org/10.3390/ph18030418",
+      "status": 200,
+      "classification": "reachable"
+    },
+    {
+      "sourceNumber": 9,
+      "url": "https://doi.org/10.1016/j.compbiolchem.2024.108145",
+      "status": 200,
+      "classification": "reachable"
+    },
+    {
+      "sourceNumber": 12,
+      "url": "https://doi.org/10.1038/s41598-024-55171-w",
+      "status": 200,
+      "classification": "reachable"
+    },
+    {
+      "sourceNumber": 14,
+      "url": "https://doi.org/10.1016/j.compbiomed.2022.106403",
+      "status": 200,
+      "classification": "reachable"
+    },
+    {
+      "sourceNumber": 16,
+      "url": "https://doi.org/10.3390/antibiotics12010061",
+      "status": 200,
+      "classification": "reachable"
+    },
+    {
+      "sourceNumber": 18,
+      "url": "https://doi.org/10.1002/qua.26915",
+      "status": 403,
+      "classification": "unverified"
+    },
+    {
+      "sourceNumber": 21,
+      "url": "https://doi.org/10.33263/BRIAC124.55915600",
+      "status": 200,
+      "classification": "reachable"
+    },
+    {
+      "sourceNumber": 22,
+      "url": "https://doi.org/10.1016/j.comptc.2021.113200",
+      "status": 200,
+      "classification": "reachable"
+    },
+    {
+      "sourceNumber": 25,
+      "url": "https://doi.org/10.4067/S0717-97072021000305291",
+      "status": 403,
+      "classification": "unverified"
+    },
+    {
+      "sourceNumber": 26,
+      "url": "https://doi.org/10.3390/ijms22136876",
+      "status": 200,
+      "classification": "reachable"
+    },
+    {
+      "sourceNumber": 27,
+      "url": "https://doi.org/10.1007/s00726-021-02986-w",
+      "status": 200,
+      "classification": "reachable"
+    },
+    {
+      "sourceNumber": 28,
+      "url": "https://doi.org/10.3390/molecules26041100",
+      "status": 200,
+      "classification": "reachable"
+    },
+    {
+      "sourceNumber": 29,
+      "url": "https://doi.org/10.1016/j.comptc.2021.113297",
+      "status": 200,
+      "classification": "reachable"
+    },
+    {
+      "sourceNumber": 31,
+      "url": "https://doi.org/10.1016/j.comptc.2020.113009",
+      "status": 200,
+      "classification": "reachable"
+    },
+    {
+      "sourceNumber": 32,
+      "url": "https://doi.org/10.4067/S0717-97072020000204804",
+      "status": 403,
+      "classification": "unverified"
+    },
+    {
+      "sourceNumber": 33,
+      "url": "https://doi.org/10.1002/slct.202000656",
+      "status": 403,
+      "classification": "unverified"
+    },
+    {
+      "sourceNumber": 34,
+      "url": "https://doi.org/10.1080/00268976.2019.1705412",
+      "status": 403,
+      "classification": "unverified"
+    },
+    {
+      "sourceNumber": 35,
+      "url": "https://doi.org/10.1007/s00894-019-4141-1",
+      "status": 200,
+      "classification": "reachable"
+    },
+    {
+      "sourceNumber": 37,
+      "url": "https://doi.org/10.3390/molecules23020412",
+      "status": 200,
+      "classification": "reachable"
+    },
+    {
+      "sourceNumber": 38,
+      "url": "https://doi.org/10.1155/2018/4927017",
+      "status": 403,
+      "classification": "unverified"
+    },
+    {
+      "sourceNumber": 41,
+      "url": "https://doi.org/10.1007/s00894-017-3464-z",
+      "status": 200,
+      "classification": "reachable"
+    },
+    {
+      "sourceNumber": 51,
+      "url": "https://doi.org/10.3390/molecules26134029",
+      "status": 200,
+      "classification": "reachable"
+    },
+    {
+      "sourceNumber": 8,
+      "url": "https://doi.org/10.3390/ijms252312649",
+      "classification": "unverified",
+      "error": "The operation was aborted due to timeout"
+    }
+  ]
+}

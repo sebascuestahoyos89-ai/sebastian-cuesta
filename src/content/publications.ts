@@ -1,11 +1,19 @@
-import records from "./publications.json";
+import { catalogue } from "./catalogue-data";
+import type { CatalogueRecord, PublicationType } from "./catalogue-types";
 import type { ResearchId } from "./research";
-export type PublicationRecord = Omit<(typeof records)[number], "areas"> & { areas: ResearchId[] };
-export const publications = records as PublicationRecord[];
-export const selectedPublications = [8, 13, 20, 26].map((id) =>
-  publications.find((p) => p.id === id)!,
-);
-export function filterPublications(query: string, areas: ResearchId[], order: "newest" | "oldest") {
+export type PublicationRecord = CatalogueRecord;
+export { catalogue };
+export const publications = catalogue.filter((p) => p.publicationType !== "outreach");
+export const outreachPublications = catalogue.filter((p) => p.publicationType === "outreach");
+export const selectedPublications = publications
+  .filter((p) => p.featured)
+  .sort((a, b) => (a.featuredOrder ?? 0) - (b.featuredOrder ?? 0));
+export function filterPublications(
+  query: string,
+  areas: ResearchId[],
+  order: "newest" | "oldest",
+  options: { year?: number; publicationType?: Exclude<PublicationType, "outreach"> } = {},
+) {
   const normalize = (text: string) =>
     text
       .normalize("NFD")
@@ -18,7 +26,9 @@ export function filterPublications(query: string, areas: ResearchId[], order: "n
         [p.title, p.authors, p.journal, p.doi, ...p.keywords, p.summary.en, p.summary.es].join(" "),
       );
       return (
-        (!areas.length || p.areas.some((area) => areas.includes(area))) &&
+        (!areas.length || p.researchAreas.some((a) => areas.includes(a))) &&
+        (!options.year || p.year === options.year) &&
+        (!options.publicationType || p.publicationType === options.publicationType) &&
         terms.every((term) => text.includes(term))
       );
     })
@@ -26,4 +36,9 @@ export function filterPublications(query: string, areas: ResearchId[], order: "n
       (a, b) =>
         (order === "newest" ? b.year - a.year : a.year - b.year) || a.title.localeCompare(b.title),
     );
+}
+export function isSebastianAuthor(author: string) {
+  return /^(?:Cuesta(?:[- ]Hoyos)?[,]?\s*S(?:\.|ebasti[aá]n|\s|$)|Sebasti[aá]n(?:\s+A(?:dolfo)?\.?)?\s+Cuesta(?:[- ]Hoyos)?)/i.test(
+    author.trim(),
+  );
 }

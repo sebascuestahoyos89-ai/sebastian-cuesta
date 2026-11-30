@@ -1,18 +1,28 @@
 import type { Metadata } from "next";
 import { PublicationsView } from "./publications-view";
 import { publications } from "@/content/publications";
+import { researchIds, type ResearchId } from "@/content/research";
 export const metadata: Metadata = {
-  title: "Publications — Sebastian Cuesta Hoyos",
+  title: "Scientific Publications — Sebastian Cuesta Hoyos",
   description:
-    "Explore publications in biocatalysis, computational chemistry, molecular mechanisms and anti-infective discovery, with research summaries and official article links.",
+    "Original research articles, reviews and preprints across computational chemistry, chemical biology, biocatalysis, molecular mechanisms and therapeutic discovery.",
   alternates: { canonical: "/publications" },
-  openGraph: { title: "Publications — Sebastian Cuesta Hoyos", url: "/publications" },
+  openGraph: { title: "Scientific Publications — Sebastian Cuesta Hoyos", url: "/publications" },
 };
-export default function Page() {
+export default async function Page({
+  searchParams,
+}: {
+  searchParams: Promise<Record<string, string | string[] | undefined>>;
+}) {
+  const params = await searchParams;
+  const requested = Array.isArray(params.area) ? params.area : params.area ? [params.area] : [];
+  const areas = [
+    ...new Set(requested.filter((a): a is ResearchId => researchIds.includes(a as ResearchId))),
+  ];
   const data = {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
-    name: "Publications — Sebastian Cuesta Hoyos",
+    name: "Scientific Publications — Sebastian Cuesta Hoyos",
     url: "https://sebastiancuesta.com/publications",
     mainEntity: {
       "@type": "ItemList",
@@ -23,16 +33,22 @@ export default function Page() {
           "@type": "ScholarlyArticle",
           name: p.title,
           datePublished: String(p.year),
-          identifier: p.doi,
-          url: "https://doi.org/" + p.doi,
-          isPartOf: { "@type": "Periodical", name: p.journal },
+          ...(p.doi ? { identifier: p.doi } : {}),
+          url: p.sourceUrl,
+          creativeWorkStatus:
+            p.publicationType === "preprint"
+              ? "Preprint"
+              : p.publicationType === "review"
+                ? "Review article"
+                : "Original research article",
+          isPartOf: { "@type": "CreativeWork", name: p.journal },
         },
       })),
     },
   };
   return (
     <>
-      <PublicationsView />
+      <PublicationsView key={areas.join(",")} initialAreas={areas} />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(data).replace(/</g, "\\u003c") }}
