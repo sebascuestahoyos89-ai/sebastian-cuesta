@@ -122,19 +122,15 @@ export function HomeView() {
           />
           <div className="mt-10 grid gap-6 md:grid-cols-2">
             {researchAreas[lang].map((c) => (
-              <Link
+              <div
                 key={c.title}
-                href={`/publications?area=${c.id}`}
-                className="flex h-full flex-col rounded-2xl border border-border bg-card p-6 shadow-soft transition-all duration-300 hover:-translate-y-1 hover:shadow-card"
+                className="flex h-full flex-col rounded-2xl border border-border bg-card p-6 shadow-soft"
               >
                 <div className="grid h-12 w-12 place-items-center rounded-xl bg-gradient-accent text-primary-foreground">
                   <ExpertiseIcon name={c.icon} className="h-6 w-6" />
                 </div>
                 <h3 className="mt-5 font-display text-lg font-bold text-foreground">{c.title}</h3>
-                <p className="mt-3 flex-1 text-sm leading-relaxed text-muted-foreground">
-                  {c.text}
-                </p>
-                <div className="mt-4 flex flex-wrap gap-2">
+                <div className="mb-5 mt-4 flex flex-1 flex-wrap content-start gap-2">
                   {c.keywords.map((k) => (
                     <span
                       key={k}
@@ -144,10 +140,13 @@ export function HomeView() {
                     </span>
                   ))}
                 </div>
-                <span className="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-primary transition-colors hover:gap-2.5">
-                  {content.ui.common.readMore} <ArrowRight className="h-4 w-4" />
-                </span>
-              </Link>
+                <Link
+                  href={`/publications?area=${c.id}`}
+                  className="inline-flex w-fit items-center gap-1.5 rounded-sm text-sm font-semibold text-primary hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
+                >
+                  {content.ui.common.readMore} <ArrowRight aria-hidden="true" className="h-4 w-4" />
+                </Link>
+              </div>
             ))}
           </div>
         </Container>
@@ -173,7 +172,7 @@ export function HomeView() {
           </div>
           <div className="mt-10 grid gap-6 md:grid-cols-2">
             {featured.map((p) => (
-              <ResearchPublicationCard key={p.id} pub={p} />
+              <ResearchPublicationCard key={p.id} pub={p} mode="featured" />
             ))}
           </div>
         </Container>
@@ -186,6 +185,9 @@ export function HomeView() {
             <h2 className="mx-auto max-w-2xl text-2xl font-bold text-foreground sm:text-3xl">
               {t.ctaTitle}
             </h2>
+            <p className="mx-auto mt-4 max-w-2xl leading-relaxed text-muted-foreground">
+              {t.ctaText}
+            </p>
             <div className="mt-8 flex flex-wrap justify-center gap-3">
               <LinkButton to="/collaborate">
                 <Mail className="h-4 w-4" /> {a.nav[4]}
