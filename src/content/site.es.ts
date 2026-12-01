@@ -177,7 +177,7 @@ export const es: Content = {
     "Ciencia de proteínas y métodos bioquímicos",
   ],
   awards: [
-    "Beca Postdoctoral Marie Skłodowska-Curie Actions — otorgada, inicio en julio de 2027",
+    "Beca Postdoctoral Marie Skłodowska-Curie Actions — otorgada, inicio en 2027",
     "Dean's Doctoral Scholarship Award, Universidad de Manchester",
     "Beca SENESCYT",
     "Mejor Graduado en Química",
@@ -215,23 +215,25 @@ export const es: Content = {
       selectedEyebrow: "Trabajo seleccionado",
       featuredTitle: "Proyectos destacados",
       allProjects: "Todos los proyectos",
-      ctaTitle:
-        "Construyamos algo juntos: ya sea una colaboración, consultoría científica o una oportunidad en biotech/farma, me encantaría saber de ti.",
+      ctaTitle: "Colaboremos",
+      ctaText:
+        "Estoy abierto a oportunidades para aportar mi experiencia científica y abordar nuevos desafíos mediante colaboraciones académicas y alianzas con la industria. Estaré encantado de explorar cómo podemos trabajar juntos.",
       headshotNote: "Foto de muestra — sube una foto profesional",
     },
     about: {
       eyebrow: "Sobre mí",
       title: "Un químico y biólogo químico multidisciplinario",
       intro:
-        "Sebastian Cuesta Hoyos es un químico y biólogo químico multidisciplinario con experiencia en química computacional, I+D farmacéutica, descubrimiento de enzimas, biocatálisis, descubrimiento de fármacos y bioquímica experimental. Su trabajo integra enfoques computacionales y experimentales para comprender mecanismos moleculares y acelerar el descubrimiento de moléculas terapéuticas.",
+        "Soy un químico y biólogo químico multidisciplinario con experiencia en química computacional, I+D farmacéutica, descubrimiento de enzimas, biocatálisis, descubrimiento de fármacos y bioquímica experimental. Mi trabajo integra enfoques computacionales y experimentales para comprender mecanismos moleculares y acelerar el descubrimiento de moléculas terapéuticas.",
       currentRole: "Puesto actual",
       expertise: "Áreas de especialización",
       education: "Formación",
       background: "Experiencia profesional",
       awards: "Beca y premios",
-      mentoring: "Mentoría científica y fortalecimiento de capacidades",
+      mentoring: "Mentoría en investigación y divulgación científica",
+      mentoringLink: "Explorar mentoría y divulgación",
       mentoringText:
-        "Sebastian asesora a estudiantes e investigadores en etapas tempranas en Ecuador, apoyando el desarrollo de tesis, el diseño de investigación, el análisis de datos, la escritura científica y la investigación orientada a la publicación. Este trabajo busca fortalecer la capacidad científica y ayudar a los nuevos investigadores a producir ciencia rigurosa y de relevancia internacional.",
+        "Asesoro a estudiantes e investigadores en etapas iniciales de su carrera en América Latina, brindando apoyo en diseño de investigaciones, análisis de datos, redacción científica y desarrollo de tesis. También he contribuido a la divulgación científica mediante artículos accesibles que exploran la química y sus aplicaciones en la investigación farmacéutica. A través de estas actividades, busco fortalecer las capacidades de investigación en la región y ayudar a nuevos investigadores a desarrollar sus carreras científicas.",
     },
     research: {
       eyebrow: "Investigación / Especialización",

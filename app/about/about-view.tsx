@@ -2,9 +2,7 @@
 
 import { GraduationCap, Award, Briefcase, Users, CheckCircle2 } from "lucide-react";
 import { Container, PageHeader } from "@/components/site/primitives";
-import { ExpertiseCard } from "@/components/site/ExpertiseCard";
 import Link from "next/link";
-import { catalogueUi } from "@/content/catalogue-ui";
 import { useLang } from "@/lib/i18n";
 
 function Card({
@@ -30,7 +28,7 @@ function Card({
 }
 
 export function AboutView() {
-  const { content, lang } = useLang();
+  const { content } = useLang();
   const t = content.ui.about;
   return (
     <>
@@ -80,21 +78,13 @@ export function AboutView() {
 
           <Card icon={Users} title={t.mentoring}>
             <p className="text-sm leading-relaxed text-muted-foreground">{t.mentoringText}</p>
+            <Link
+              href="/outreach"
+              className="mt-4 inline-block rounded-sm font-semibold text-primary hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
+            >
+              {t.mentoringLink} →
+            </Link>
           </Card>
-        </Container>
-      </section>
-      <section className="border-t border-border bg-secondary/30 py-12 sm:py-16">
-        <Container>
-          <h2 className="font-display text-2xl font-bold">{catalogueUi[lang].outreach}</h2>
-          <p className="mt-4 max-w-3xl text-sm leading-relaxed text-muted-foreground">
-            {catalogueUi[lang].outreachIntro}
-          </p>
-          <Link
-            href="/outreach"
-            className="mt-5 inline-block font-semibold text-primary hover:underline"
-          >
-            {catalogueUi[lang].outreachLink} →
-          </Link>
         </Container>
       </section>
     </>

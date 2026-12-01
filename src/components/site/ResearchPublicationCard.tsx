@@ -10,7 +10,7 @@ export function ResearchPublicationCard({
   mode = "card",
 }: {
   pub: PublicationRecord;
-  mode?: "compact" | "expanded" | "card";
+  mode?: "compact" | "expanded" | "card" | "featured";
 }) {
   const compact = mode === "compact";
   const { lang } = useLang();
@@ -38,7 +38,7 @@ export function ResearchPublicationCard({
       id={"publication-" + pub.id}
       data-publication-mode={mode}
       className={
-        mode === "card"
+        mode === "card" || mode === "featured"
           ? "flex h-full scroll-mt-24 flex-col rounded-2xl border border-border bg-card p-6 shadow-soft"
           : "min-w-0 scroll-mt-24 py-6 first:pt-0 last:pb-0 [overflow-wrap:anywhere]"
       }
@@ -81,7 +81,7 @@ export function ResearchPublicationCard({
           {t.page}: {pub.page}
         </p>
       )}
-      {!compact && (
+      {!compact && mode !== "featured" && (
         <p
           data-publication-summary
           className="mt-5 flex-1 text-sm leading-relaxed text-muted-foreground"

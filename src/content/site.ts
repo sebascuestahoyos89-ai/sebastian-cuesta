@@ -385,7 +385,7 @@ export const en = {
     "Protein science and biochemical methods",
   ],
   awards: [
-    "Marie Skłodowska-Curie Actions Postdoctoral Fellowship — awarded, starting July 2027",
+    "Marie Skłodowska-Curie Actions Postdoctoral Fellowship — awarded, starting 2027",
     "Dean's Doctoral Scholarship Award, University of Manchester",
     "SENESCYT Scholarship",
     "Best Graduate in Chemistry",
@@ -423,23 +423,25 @@ export const en = {
       selectedEyebrow: "Selected work",
       featuredTitle: "Featured projects",
       allProjects: "All projects",
-      ctaTitle:
-        "Let's build something together — whether it's a collaboration, scientific consulting, or a biotech/pharma opportunity, I'd love to hear from you.",
+      ctaTitle: "Let's Collaborate",
+      ctaText:
+        "I welcome opportunities to contribute scientific expertise and tackle new challenges through academic collaborations and industry partnerships. I'd be happy to explore how we could work together.",
       headshotNote: "Headshot placeholder — upload professional photo",
     },
     about: {
       eyebrow: "About",
       title: "A multidisciplinary chemist & chemical biologist",
       intro:
-        "Sebastian Cuesta Hoyos is a multidisciplinary chemist and chemical biologist with experience spanning computational chemistry, pharmaceutical R&D, enzyme discovery, biocatalysis, drug discovery and experimental biochemistry. His work integrates computational and experimental approaches to understand molecular mechanisms and accelerate the discovery of therapeutic molecules.",
+        "I am a multidisciplinary chemist and chemical biologist with experience spanning computational chemistry, pharmaceutical R&D, enzyme discovery, biocatalysis, drug discovery and experimental biochemistry. My work integrates computational and experimental approaches to understand molecular mechanisms and accelerate the discovery of therapeutic molecules.",
       currentRole: "Current role",
       expertise: "Areas of expertise",
       education: "Education",
       background: "Professional background",
       awards: "Fellowship & awards",
-      mentoring: "Scientific mentoring & capacity building",
+      mentoring: "Research Mentoring & Science Communication",
+      mentoringLink: "Explore Mentoring & Outreach",
       mentoringText:
-        "Sebastian mentors students and early-career researchers in Ecuador, supporting thesis development, research design, data analysis, scientific writing and publication-oriented research. This work aims to strengthen scientific capacity and help emerging researchers produce rigorous, internationally relevant science.",
+        "I mentor students and early-career researchers in Latin America, supporting research design, data analysis, scientific writing, and thesis development. I have also contributed to science communication through accessible articles exploring chemistry and its applications in pharmaceutical research. Through these activities, I aim to strengthen research capacity in the region and help emerging researchers pursue careers in science.",
     },
     research: {
       eyebrow: "Research / Expertise",
