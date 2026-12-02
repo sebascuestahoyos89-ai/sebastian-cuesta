@@ -140,6 +140,7 @@ test("requires both distinct configured recipients, including Manchester", async
 test("sends to both recipients with visitor Reply-To only after server verification", async () => {
   const res = await POST(request());
   assert.equal(res.status, 200);
+  assert.equal((await res.clone().json()).accepted, true);
   assert.equal(res.headers.get("cache-control"), "no-store");
   assert.equal(calls.length, 2);
   assert.ok(calls[0].url.includes("siteverify"));
@@ -191,12 +192,18 @@ test("configured preview hostname works for origin and verification", async () =
 test("trusts only its exact Vercel deployment hostname and only in Preview", async () => {
   process.env.VERCEL_URL = "website-test-team.vercel.app";
   process.env.VERCEL_ENV = "preview";
-  globalThis.fetch = async (url) => Response.json(url.includes("siteverify")
-    ? { success: true, hostname: process.env.VERCEL_URL, action: "contact" }
-    : { id: "accepted" });
+  globalThis.fetch = async (url) =>
+    Response.json(
+      url.includes("siteverify")
+        ? { success: true, hostname: process.env.VERCEL_URL, action: "contact" }
+        : { id: "accepted" },
+    );
   const previewRequest = () => request(valid, { origin: "https://website-test-team.vercel.app" });
   assert.equal((await POST(previewRequest())).status, 200);
-  assert.equal((await POST(request(valid, { origin: "https://other-team.vercel.app" }))).status, 403);
+  assert.equal(
+    (await POST(request(valid, { origin: "https://other-team.vercel.app" }))).status,
+    403,
+  );
   process.env.VERCEL_ENV = "production";
   assert.equal((await POST(previewRequest())).status, 403);
   process.env.VERCEL_ENV = "preview";

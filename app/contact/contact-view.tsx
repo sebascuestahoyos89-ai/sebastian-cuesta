@@ -28,7 +28,7 @@ const messages = {
     verify: "Complete the security verification before sending.",
     privacy: "Your details will be used only to respond to your enquiry.",
     sending: "Sending…",
-    success: "Thank you! Your message was sent successfully.",
+    success: "Thank you! Your message was accepted for sending.",
     error: "We couldn't send your message. Please try again or email me directly.",
     securityError: "Security verification could not load. Please reload or email me directly.",
     securityLabel: "Security verification",
@@ -49,7 +49,7 @@ const messages = {
     verify: "Completa la verificación de seguridad antes de enviar.",
     privacy: "Tus datos se utilizarán únicamente para responder a tu consulta.",
     sending: "Enviando…",
-    success: "¡Gracias! Tu mensaje se envió correctamente.",
+    success: "¡Gracias! Tu mensaje fue aceptado para su envío.",
     error: "No pudimos enviar tu mensaje. Inténtalo de nuevo o escríbeme por correo.",
     securityError:
       "No se pudo cargar la verificación de seguridad. Recarga la página o escríbeme por correo.",
@@ -77,6 +77,7 @@ export function ContactView() {
   const [scriptReady, setScriptReady] = useState(false);
   const [token, setToken] = useState("");
   const [busy, setBusy] = useState(false);
+  const submitting = useRef(false);
   const [sent, setSent] = useState(false);
   const [error, setError] = useState("");
   const [securityError, setSecurityError] = useState(false);
@@ -113,10 +114,12 @@ export function ContactView() {
 
   async function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
-    if (busy || !token) {
+    if (submitting.current) return;
+    if (!token) {
       setError(m.verify);
       return;
     }
+    submitting.current = true;
     setBusy(true);
     setError("");
     const form = event.currentTarget;
@@ -136,7 +139,8 @@ export function ContactView() {
           turnstileToken: token,
         }),
       });
-      if (!res.ok) throw new Error("delivery failed");
+      const result: { accepted?: boolean } = await res.json();
+      if (!res.ok || result.accepted !== true) throw new Error("delivery failed");
       setSent(true);
       form.reset();
     } catch {
@@ -144,13 +148,14 @@ export function ContactView() {
       setToken("");
       if (widgetId.current) window.turnstile?.reset(widgetId.current);
     } finally {
+      submitting.current = false;
       setBusy(false);
     }
   }
 
   return (
     <>
-      <PageHeader eyebrow={t.eyebrow} title={t.title} intro={<p>{t.intro}</p>} />
+      <PageHeader title={t.title} intro={<p>{t.intro}</p>} />
       <CollaborationOptions />
       <section id="enquiry" className="scroll-mt-24 py-14 sm:py-20">
         <Container className="grid gap-10 lg:grid-cols-[1fr_1.2fr]">

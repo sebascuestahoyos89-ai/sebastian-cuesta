@@ -26,12 +26,23 @@ const {
   selectedPublications,
   filterPublications,
   isSebastianAuthor,
+  resolvePublication,
 } = require("../src/content/publications.ts");
 if (previousTsLoader) require.extensions[".ts"] = previousTsLoader;
 else delete require.extensions[".ts"];
 const manifest = JSON.parse(
   readFileSync(new URL("../docs/publication-catalogue-manifest.json", import.meta.url), "utf8"),
 );
+test("individual publication URLs resolve existing scientific records by stable slug or ID", () => {
+  for (const publication of publications) {
+    assert.equal(resolvePublication(publication.slug), publication);
+    assert.equal(resolvePublication(publication.id), publication);
+  }
+  assert.equal(resolvePublication(null), undefined);
+  assert.equal(resolvePublication("missing-publication"), undefined);
+  assert.equal(resolvePublication(outreachPublications[0].slug), undefined);
+  assert.equal(publications.length, 54);
+});
 test("imports all 59 numbered source records exactly once with correct type counts", () => {
   assert.equal(catalogue.length, 59);
   assert.equal(new Set(catalogue.map((p) => p.id)).size, 59);

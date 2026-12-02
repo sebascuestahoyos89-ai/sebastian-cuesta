@@ -495,15 +495,15 @@ export const en = {
     },
     contact: {
       eyebrow: "Collaborate",
-      title: "Let's collaborate",
+      title: "Scientific Collaboration",
       intro:
-        "Please get in touch for biotech/pharma opportunities, scientific collaborations, consulting discussions, invited talks, mentoring initiatives or research-related enquiries.",
+        "Scientific progress often benefits from bringing different perspectives and expertise together. I am interested in collaborating with academic researchers and industry partners to explore new ideas, address complex scientific challenges and advance research with meaningful applications.",
       directContact: "Direct contact",
       sendMessage: "Send a message",
       name: "Name",
       email: "Email",
       message: "Message",
-      send: "Send message",
+      send: "Send Message",
       sentNote:
         "Thank you — your message is noted. This is a placeholder form; connect it to an email service or backend to receive submissions.",
     },

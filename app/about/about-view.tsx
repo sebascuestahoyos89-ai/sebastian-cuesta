@@ -3,6 +3,9 @@
 import { GraduationCap, Award, Briefcase, Users, CheckCircle2 } from "lucide-react";
 import { Container, PageHeader } from "@/components/site/primitives";
 import Link from "next/link";
+import { selectedPublications } from "@/content/publications";
+import { architecture } from "@/content/research";
+import { ScientificText } from "@/components/site/ScientificText";
 import { useLang } from "@/lib/i18n";
 
 function Card({
@@ -28,7 +31,7 @@ function Card({
 }
 
 export function AboutView() {
-  const { content } = useLang();
+  const { content, lang } = useLang();
   const t = content.ui.about;
   return (
     <>
@@ -85,6 +88,26 @@ export function AboutView() {
               {t.mentoringLink} →
             </Link>
           </Card>
+        </Container>
+      </section>
+      <section className="border-t border-border py-12 sm:py-16">
+        <Container>
+          <h2 className="font-display text-2xl font-bold">{architecture[lang].selected}</h2>
+          <ul className="mt-6 divide-y divide-border">
+            {selectedPublications.map((publication) => (
+              <li key={publication.id} className="py-4">
+                <p className="text-xs font-semibold text-primary">
+                  {publication.journal} · {publication.year}
+                </p>
+                <Link
+                  href={"/publications?publication=" + publication.slug}
+                  className="mt-2 inline-block rounded-sm font-semibold hover:text-primary hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+                >
+                  <ScientificText text={publication.title} />
+                </Link>
+              </li>
+            ))}
+          </ul>
         </Container>
       </section>
     </>

@@ -8,6 +8,9 @@ export const outreachPublications = catalogue.filter((p) => p.publicationType ==
 export const selectedPublications = publications
   .filter((p) => p.featured)
   .sort((a, b) => (a.featuredOrder ?? 0) - (b.featuredOrder ?? 0));
+export function resolvePublication(value: string | null) {
+  return publications.find((publication) => publication.slug === value || publication.id === value);
+}
 export function filterPublications(
   query: string,
   areas: ResearchId[],
