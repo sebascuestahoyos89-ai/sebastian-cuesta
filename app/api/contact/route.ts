@@ -191,7 +191,10 @@ export async function POST(request: Request) {
     const sent: { id?: string } = await resendRes.json();
     if (typeof sent.id !== "string" || !sent.id.trim())
       return response("Message delivery could not be confirmed. Please email directly.", 502);
-    return response("Your message has been sent successfully.", 200);
+    return NextResponse.json(
+      { accepted: true, message: "Your message was accepted for sending." },
+      { status: 200, headers: { "Cache-Control": "no-store" } },
+    );
   } catch {
     console.error("Contact form service is temporarily unavailable");
     return response("Service unavailable. Please email directly.", 503);

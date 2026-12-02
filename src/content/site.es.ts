@@ -287,9 +287,9 @@ export const es: Content = {
     },
     contact: {
       eyebrow: "Colaborar",
-      title: "Colaboremos",
+      title: "Colaboración científica",
       intro:
-        "Ponte en contacto para oportunidades en biotech/farma, colaboraciones científicas, consultoría, charlas invitadas, iniciativas de mentoría o consultas relacionadas con la investigación.",
+        "El progreso científico suele beneficiarse de la combinación de perspectivas y conocimientos diversos. Me interesa colaborar con investigadores académicos y socios de la industria para explorar nuevas ideas, abordar desafíos científicos complejos e impulsar investigaciones con aplicaciones significativas.",
       directContact: "Contacto directo",
       sendMessage: "Enviar un mensaje",
       name: "Nombre",

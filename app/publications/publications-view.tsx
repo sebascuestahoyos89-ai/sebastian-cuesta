@@ -1,11 +1,11 @@
 "use client";
 import Link from "next/link";
 import { ResearchAreaNavigation } from "@/components/site/ResearchAreaNavigation";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { useSearchParams } from "next/navigation";
 import { Container, PageHeader } from "@/components/site/primitives";
 import { ResearchPublicationCard } from "@/components/site/ResearchPublicationCard";
-import { filterPublications, publications } from "@/content/publications";
+import { filterPublications, publications, resolvePublication } from "@/content/publications";
 import type { PublicationType } from "@/content/catalogue-types";
 import { architecture, researchIds, type ResearchId } from "@/content/research";
 import { catalogueUi } from "@/content/catalogue-ui";
@@ -16,6 +16,13 @@ export function PublicationsView() {
   const t = architecture[lang],
     c = catalogueUi[lang];
   const searchParams = useSearchParams();
+  const selected = resolvePublication(searchParams.get("publication"));
+  useEffect(() => {
+    if (!selected) return;
+    const article = document.getElementById("publication-" + selected.id);
+    article?.focus({ preventScroll: true });
+    article?.scrollIntoView({ block: "start" });
+  }, [selected]);
   const areas = [
     ...new Set(
       searchParams
@@ -30,6 +37,8 @@ export function PublicationsView() {
     year: year ? Number(year) : undefined,
     publicationType: type === "all" ? undefined : type,
   });
+  if (selected && !list.some((publication) => publication.id === selected.id))
+    list.unshift(selected);
   const typeOptions = [
     { value: "all", label: c.allTypes },
     { value: "original-research", label: c.original },
@@ -125,7 +134,8 @@ export function PublicationsView() {
               <ResearchPublicationCard
                 key={p.id}
                 pub={p}
-                mode={areas.length ? "expanded" : "compact"}
+                mode={areas.length || selected?.id === p.id ? "expanded" : "compact"}
+                selected={selected?.id === p.id}
               />
             ))}
           </div>

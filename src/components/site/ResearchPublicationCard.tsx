@@ -8,9 +8,11 @@ import { ScientificText } from "./ScientificText";
 export function ResearchPublicationCard({
   pub,
   mode = "card",
+  selected = false,
 }: {
   pub: PublicationRecord;
   mode?: "compact" | "expanded" | "card" | "featured";
+  selected?: boolean;
 }) {
   const compact = mode === "compact";
   const { lang } = useLang();
@@ -37,10 +39,13 @@ export function ResearchPublicationCard({
     <article
       id={"publication-" + pub.id}
       data-publication-mode={mode}
+      data-selected-publication={selected || undefined}
+      tabIndex={selected ? -1 : undefined}
       className={
         mode === "card" || mode === "featured"
           ? "flex h-full scroll-mt-24 flex-col rounded-2xl border border-border bg-card p-6 shadow-soft"
-          : "min-w-0 scroll-mt-24 py-6 first:pt-0 last:pb-0 [overflow-wrap:anywhere]"
+          : "min-w-0 scroll-mt-24 py-6 first:pt-0 last:pb-0 [overflow-wrap:anywhere]" +
+            (selected ? " rounded-xl bg-secondary/40 px-4 ring-2 ring-primary" : "")
       }
     >
       <p className="text-xs font-semibold uppercase tracking-wide text-primary">
