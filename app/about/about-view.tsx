@@ -3,7 +3,7 @@
 import { GraduationCap, Award, Briefcase, Users, CheckCircle2 } from "lucide-react";
 import { Container, PageHeader } from "@/components/site/primitives";
 import Link from "next/link";
-import { selectedPublications } from "@/content/publications";
+import { publicationHref, selectedPublications } from "@/content/publications";
 import { architecture } from "@/content/research";
 import { ScientificText } from "@/components/site/ScientificText";
 import { useLang } from "@/lib/i18n";
@@ -100,7 +100,7 @@ export function AboutView() {
                   {publication.journal} · {publication.year}
                 </p>
                 <Link
-                  href={"/publications?publication=" + publication.slug}
+                  href={publicationHref(publication)}
                   className="mt-2 inline-block rounded-sm font-semibold hover:text-primary hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
                 >
                   <ScientificText text={publication.title} />

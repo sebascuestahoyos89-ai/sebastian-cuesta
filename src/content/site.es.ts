@@ -217,7 +217,7 @@ export const es: Content = {
       allProjects: "Todos los proyectos",
       ctaTitle: "Colaboremos",
       ctaText:
-        "Estoy abierto a oportunidades para aportar mi experiencia científica y abordar nuevos desafíos mediante colaboraciones académicas y alianzas con la industria. Estaré encantado de explorar cómo podemos trabajar juntos.",
+        "¿Tienes una idea o un desafío científico que te gustaría comentar? Estaré encantado de escucharte y explorar cómo podemos combinar nuestros conocimientos para impulsar la investigación y la innovación.",
       headshotNote: "Foto de muestra — sube una foto profesional",
     },
     about: {
