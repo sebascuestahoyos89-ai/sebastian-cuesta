@@ -33,7 +33,7 @@ const messages = {
     securityError: "Security verification could not load. Please reload or email me directly.",
     securityLabel: "Security verification",
     unavailable:
-      "For research collaborations or consultancy enquiries, please use the email address shown on this page.",
+      "Interested in working together? Feel free to get in touch using the email address provided on this page.",
     types: [
       ["research_collaboration", "Research collaboration"],
       ["scientific_consultancy", "Scientific consultancy"],
@@ -55,7 +55,7 @@ const messages = {
       "No se pudo cargar la verificación de seguridad. Recarga la página o escríbeme por correo.",
     securityLabel: "Verificación de seguridad",
     unavailable:
-      "Para colaboraciones científicas o consultorías, utiliza el correo electrónico que aparece en esta página.",
+      "¿Te interesa que trabajemos juntos? No dudes en ponerte en contacto a través de la dirección de correo electrónico que aparece en esta página.",
     types: [
       ["research_collaboration", "Colaboración científica"],
       ["scientific_consultancy", "Consultoría científica"],

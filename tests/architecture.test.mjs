@@ -27,6 +27,7 @@ const {
   filterPublications,
   isSebastianAuthor,
   resolvePublication,
+  publicationHref,
 } = require("../src/content/publications.ts");
 if (previousTsLoader) require.extensions[".ts"] = previousTsLoader;
 else delete require.extensions[".ts"];
@@ -37,6 +38,14 @@ test("individual publication URLs resolve existing scientific records by stable 
   for (const publication of publications) {
     assert.equal(resolvePublication(publication.slug), publication);
     assert.equal(resolvePublication(publication.id), publication);
+    assert.equal(
+      resolvePublication(
+        new URL(publicationHref(publication), "https://example.org").searchParams.get(
+          "publication",
+        ),
+      ),
+      publication,
+    );
   }
   assert.equal(resolvePublication(null), undefined);
   assert.equal(resolvePublication("missing-publication"), undefined);
