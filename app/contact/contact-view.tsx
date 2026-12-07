@@ -22,6 +22,7 @@ declare global {
 
 const messages = {
   en: {
+    description: "Interested in working together? Feel free to get in touch using the form below.",
     organization: "Organisation (optional)",
     type: "Enquiry type",
     choose: "Select the type of enquiry",
@@ -43,6 +44,8 @@ const messages = {
     ],
   },
   es: {
+    description:
+      "¿Te interesa que trabajemos juntos? No dudes en ponerte en contacto a través del formulario que aparece a continuación.",
     organization: "Organización (opcional)",
     type: "Tipo de consulta",
     choose: "Selecciona el tipo de consulta",
@@ -192,6 +195,9 @@ export function ContactView() {
 
           <div className="rounded-2xl border border-border bg-card p-6 shadow-soft sm:p-8">
             <h2 className="font-display text-lg font-bold text-foreground">{t.sendMessage}</h2>
+            {enabled && (
+              <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{m.description}</p>
+            )}
             {!enabled ? (
               <p className="mt-6 text-sm leading-relaxed text-muted-foreground">{m.unavailable}</p>
             ) : sent ? (
