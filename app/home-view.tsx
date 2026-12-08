@@ -56,9 +56,11 @@ export function HomeView() {
               {t.heroIntro}
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
-              <LinkButton to="/research">{a.nav[2]}</LinkButton>
-              <LinkButton to="/about" variant="outline">
-                {content.ui.nav.about}
+              <LinkButton to="/collaborate#enquiry">
+                {lang === "es" ? "Contactar" : "Get in Touch"}
+              </LinkButton>
+              <LinkButton to="/research" variant="outline">
+                {lang === "es" ? "Explorar investigación" : "Explore Research"}
               </LinkButton>
             </div>
           </div>
