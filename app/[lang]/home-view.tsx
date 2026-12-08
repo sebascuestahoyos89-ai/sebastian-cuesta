@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/site/LocalizedLink";
 import {
   Linkedin,
   Mail,
@@ -124,7 +124,9 @@ export function HomeView() {
                 <div className="grid h-12 w-12 place-items-center rounded-xl bg-gradient-accent text-primary-foreground">
                   <ExpertiseIcon name={c.icon} className="h-6 w-6" />
                 </div>
-                <h3 className="mb-5 mt-5 flex-1 font-display text-lg font-bold text-foreground">{c.title}</h3>
+                <h3 className="mb-5 mt-5 flex-1 font-display text-lg font-bold text-foreground">
+                  {c.title}
+                </h3>
                 <Link
                   href={`/publications?area=${c.id}`}
                   className="inline-flex w-fit items-center gap-1.5 rounded-sm text-sm font-semibold text-primary hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"

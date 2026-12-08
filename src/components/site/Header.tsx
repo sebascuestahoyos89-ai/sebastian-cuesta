@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import Link from "next/link";
+import Link from "@/components/site/LocalizedLink";
 import { usePathname } from "next/navigation";
 import { Menu, X } from "lucide-react";
 import { profile } from "@/content/site";
@@ -9,10 +9,11 @@ import { useLang } from "@/lib/i18n";
 import { architecture } from "@/content/research";
 import { cn } from "@/lib/utils";
 import { BenzeneMark } from "@/components/site/Logo";
+import { withoutLanguage } from "@/lib/routing";
 
 export function Header() {
   const [open, setOpen] = useState(false);
-  const pathname = usePathname();
+  const pathname = withoutLanguage(usePathname());
   const { lang, setLang } = useLang();
   const contactLabel = lang === "es" ? "Contactar" : "Get in Touch";
 
@@ -69,6 +70,7 @@ export function Header() {
           </button>
           <Link
             href="/collaborate#enquiry"
+
             className="hidden items-center gap-2 rounded-md bg-gradient-accent px-3.5 py-2 text-sm font-semibold text-primary-foreground shadow-soft transition-transform hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 lg:inline-flex"
           >
             {contactLabel}
@@ -115,6 +117,7 @@ export function Header() {
           ))}
           <Link
             href="/collaborate#enquiry"
+
             onClick={() => setOpen(false)}
             className="mt-1 inline-flex items-center justify-center gap-2 rounded-md bg-gradient-accent px-3.5 py-2.5 text-sm font-semibold text-primary-foreground shadow-soft transition-transform hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
           >

@@ -3,7 +3,7 @@ const nextConfig = {
   reactStrictMode: true,
   eslint: { ignoreDuringBuilds: true },
   async redirects() {
-    return [
+    const redirects = [
       {
         source: "/projects/enzyme-engineering-biosynthesis",
         destination: "/research#biocatalysis",
@@ -27,6 +27,14 @@ const nextConfig = {
       { source: "/projects/:slug", destination: "/research", permanent: true },
       { source: "/projects", destination: "/research", permanent: true },
       { source: "/contact", destination: "/collaborate", permanent: true },
+    ];
+    return [
+      ...redirects,
+      ...redirects.map((rule) => ({
+        ...rule,
+        source: "/es" + rule.source,
+        destination: "/es" + rule.destination,
+      })),
     ];
   },
 };

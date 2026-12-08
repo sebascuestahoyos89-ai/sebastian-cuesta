@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/site/LocalizedLink";
 import { researchAreas, type ResearchId } from "@/content/research";
 import { useLang } from "@/lib/i18n";
 

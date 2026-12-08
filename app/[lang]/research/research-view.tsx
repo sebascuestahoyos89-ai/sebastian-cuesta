@@ -1,5 +1,5 @@
 "use client";
-import Link from "next/link";
+import Link from "@/components/site/LocalizedLink";
 import { Container, PageHeader, SectionHeading } from "@/components/site/primitives";
 import { ExpertiseIcon } from "@/components/site/ExpertiseIcon";
 import { ScientificText } from "@/components/site/ScientificText";

@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/site/LocalizedLink";
 import { Linkedin, GraduationCap, BadgeCheck, Mail } from "lucide-react";
 import { profile } from "@/content/site";
 import { useLang } from "@/lib/i18n";

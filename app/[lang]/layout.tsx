@@ -1,11 +1,10 @@
 import type { Metadata } from "next";
-import "./globals.css";
-import { Providers } from "./providers";
+import { notFound } from "next/navigation";
+import "../globals.css";
+import { Providers } from "../providers";
 import { profile, en } from "@/content/site";
 
-const SITE_URL = new URL(
-  process.env.NEXT_PUBLIC_SITE_URL || "https://sebastiancuesta.com",
-).origin;
+const SITE_URL = new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://sebastiancuesta.com").origin;
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -67,9 +66,21 @@ const jsonLd = {
     "Chemist and chemical biologist working across biotechnology, biocatalysis, drug discovery, computational chemistry, enzyme engineering and protein science.",
 };
 
-export default function RootLayout({ children }: { children: React.ReactNode }) {
+export function generateStaticParams() {
+  return [{ lang: "en" }, { lang: "es" }];
+}
+
+export default async function RootLayout({
+  children,
+  params,
+}: {
+  children: React.ReactNode;
+  params: Promise<{ lang: string }>;
+}) {
+  const { lang } = await params;
+  if (lang !== "en" && lang !== "es") notFound();
   return (
-    <html lang="en">
+    <html lang={lang}>
       <head>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
@@ -79,7 +90,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         />
       </head>
       <body>
-        <Providers>{children}</Providers>
+        <Providers lang={lang}>{children}</Providers>
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}

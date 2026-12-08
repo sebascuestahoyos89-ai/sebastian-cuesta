@@ -1,12 +1,11 @@
 "use client";
 
-import { createContext, useContext, useEffect, useState, type ReactNode } from "react";
+import { createContext, useContext, type ReactNode } from "react";
 import { en, type Content, type Lang } from "@/content/site";
 import { es } from "@/content/site.es";
+import { localizedHref } from "./routing";
 
 const bundles: Record<Lang, Content> = { en, es };
-
-const STORAGE_KEY = "site-lang";
 
 type LangContextValue = {
   lang: Lang;
@@ -17,25 +16,18 @@ type LangContextValue = {
 
 const LangContext = createContext<LangContextValue | null>(null);
 
-export function LanguageProvider({ children }: { children: ReactNode }) {
-  const [lang, setLangState] = useState<Lang>("en");
-
-  // Hydrate from localStorage on the client after mount (SSR-safe).
-  useEffect(() => {
-    const stored = typeof window !== "undefined" ? window.localStorage.getItem(STORAGE_KEY) : null;
-    if (stored === "en" || stored === "es") setLangState(stored);
-  }, []);
-
-  useEffect(() => {
-    document.documentElement.lang = lang;
-  }, [lang]);
-
+export function LanguageProvider({
+  children,
+  initialLang: lang,
+}: {
+  children: ReactNode;
+  initialLang: Lang;
+}) {
   const setLang = (l: Lang) => {
-    setLangState(l);
-    if (typeof window !== "undefined") {
-      window.localStorage.setItem(STORAGE_KEY, l);
-      document.documentElement.lang = l;
-    }
+    // The URL is authoritative on server and client; preserve filters and the current anchor.
+    window.location.assign(
+      localizedHref(window.location.pathname + window.location.search + window.location.hash, l),
+    );
   };
 
   const toggle = () => setLang(lang === "en" ? "es" : "en");

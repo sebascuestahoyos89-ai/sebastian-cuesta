@@ -1,11 +1,12 @@
 "use client";
 import { ExternalLink } from "lucide-react";
-import Link from "next/link";
+import Link from "@/components/site/LocalizedLink";
 import { isSebastianAuthor, publicationHref, type PublicationRecord } from "@/content/publications";
 import { researchAreas } from "@/content/research";
 import { catalogueUi } from "@/content/catalogue-ui";
 import { useLang } from "@/lib/i18n";
 import { ScientificText } from "./ScientificText";
+import { localizedHref } from "@/lib/routing";
 export function ResearchPublicationCard({
   pub,
   mode = "card",
@@ -112,7 +113,7 @@ export function ResearchPublicationCard({
           {pub.researchAreas.map((id) => (
             <li key={id}>
               <a
-                href={"/publications?area=" + id}
+                href={localizedHref("/publications?area=" + id, lang)}
                 className="inline-block rounded-xl bg-secondary px-3 py-1.5 text-xs font-medium text-secondary-foreground hover:underline"
               >
                 {researchAreas[lang].find((a) => a.id === id)?.title}

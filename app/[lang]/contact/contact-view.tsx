@@ -86,7 +86,6 @@ export function ContactView() {
   const [securityError, setSecurityError] = useState(false);
   const widgetRef = useRef<HTMLDivElement>(null);
   const widgetId = useRef<string | null>(null);
-
   useEffect(() => {
     if (!enabled || sent || !scriptReady || !window.turnstile || !widgetRef.current) return;
     if (widgetId.current) return;
