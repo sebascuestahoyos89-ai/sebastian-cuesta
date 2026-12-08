@@ -2,6 +2,11 @@
 const nextConfig = {
   reactStrictMode: true,
   eslint: { ignoreDuringBuilds: true },
+  async rewrites() {
+    return ["", "/about", "/research", "/publications", "/collaborate", "/outreach", "/notes"].map(
+      (path) => ({ source: path || "/", destination: "/en" + path }),
+    );
+  },
   async redirects() {
     const redirects = [
       {
@@ -29,6 +34,8 @@ const nextConfig = {
       { source: "/contact", destination: "/collaborate", permanent: true },
     ];
     return [
+      { source: "/en", destination: "/", permanent: true },
+      { source: "/en/:path+", destination: "/:path+", permanent: true },
       ...redirects,
       ...redirects.map((rule) => ({
         ...rule,
