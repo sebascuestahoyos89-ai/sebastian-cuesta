@@ -11,6 +11,9 @@ export const selectedPublications = publications
 export function resolvePublication(value: string | null) {
   return publications.find((publication) => publication.slug === value || publication.id === value);
 }
+export function publicationHref(publication: Pick<PublicationRecord, "slug">) {
+  return "/publications?publication=" + encodeURIComponent(publication.slug);
+}
 export function filterPublications(
   query: string,
   areas: ResearchId[],

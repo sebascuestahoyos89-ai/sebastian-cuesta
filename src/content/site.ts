@@ -425,7 +425,7 @@ export const en = {
       allProjects: "All projects",
       ctaTitle: "Let's Collaborate",
       ctaText:
-        "I welcome opportunities to contribute scientific expertise and tackle new challenges through academic collaborations and industry partnerships. I'd be happy to explore how we could work together.",
+        "Have an idea or a scientific challenge you'd like to discuss? I'd be happy to hear from you and explore how we could bring our expertise together to advance research and innovation.",
       headshotNote: "Headshot placeholder — upload professional photo",
     },
     about: {

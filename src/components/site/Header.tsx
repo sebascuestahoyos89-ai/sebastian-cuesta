@@ -3,7 +3,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Menu, X, Download } from "lucide-react";
+import { Menu, X } from "lucide-react";
 import { profile } from "@/content/site";
 import { useLang } from "@/lib/i18n";
 import { architecture } from "@/content/research";
@@ -13,7 +13,8 @@ import { BenzeneMark } from "@/components/site/Logo";
 export function Header() {
   const [open, setOpen] = useState(false);
   const pathname = usePathname();
-  const { lang, setLang, content } = useLang();
+  const { lang, setLang } = useLang();
+  const contactLabel = lang === "es" ? "Contactar" : "Get in Touch";
 
   const labels = architecture[lang].nav;
   const nav = ["/", "/about", "/research", "/publications", "/collaborate"].map((to, i) => ({
@@ -53,7 +54,7 @@ export function Header() {
           ))}
         </nav>
 
-        <div className="flex items-center gap-2">
+        <div className="flex shrink-0 items-center gap-2">
           {/* Language toggle — switches the active content bundle (EN / ES). */}
           <button
             type="button"
@@ -66,14 +67,12 @@ export function Header() {
             <span className="mx-1 opacity-40">/</span>
             <span className={cn(lang === "es" && "text-foreground")}>ES</span>
           </button>
-          <a
-            href={lang === "es" ? profile.links.cvEs : profile.links.cv}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="hidden items-center gap-2 rounded-md bg-gradient-accent px-3.5 py-2 text-sm font-semibold text-primary-foreground shadow-soft transition-transform hover:-translate-y-0.5 sm:inline-flex"
+          <Link
+            href="/collaborate#enquiry"
+            className="hidden items-center gap-2 rounded-md bg-gradient-accent px-3.5 py-2 text-sm font-semibold text-primary-foreground shadow-soft transition-transform hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 lg:inline-flex"
           >
-            <Download className="h-4 w-4" /> {content.ui.common.downloadCv}
-          </a>
+            {contactLabel}
+          </Link>
           <button
             type="button"
             className="inline-flex items-center justify-center rounded-md p-2 text-foreground lg:hidden"
@@ -114,14 +113,13 @@ export function Header() {
               {item.label}
             </Link>
           ))}
-          <a
-            href={lang === "es" ? profile.links.cvEs : profile.links.cv}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="mt-1 inline-flex items-center gap-2 rounded-md bg-gradient-accent px-3.5 py-2.5 text-sm font-semibold text-primary-foreground"
+          <Link
+            href="/collaborate#enquiry"
+            onClick={() => setOpen(false)}
+            className="mt-1 inline-flex items-center justify-center gap-2 rounded-md bg-gradient-accent px-3.5 py-2.5 text-sm font-semibold text-primary-foreground shadow-soft transition-transform hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
           >
-            <Download className="h-4 w-4" /> {content.ui.common.downloadCv}
-          </a>
+            {contactLabel}
+          </Link>
         </nav>
       </div>
     </header>

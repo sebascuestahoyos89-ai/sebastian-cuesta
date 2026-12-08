@@ -1,6 +1,7 @@
 "use client";
 import { ExternalLink } from "lucide-react";
-import { isSebastianAuthor, type PublicationRecord } from "@/content/publications";
+import Link from "next/link";
+import { isSebastianAuthor, publicationHref, type PublicationRecord } from "@/content/publications";
 import { researchAreas } from "@/content/research";
 import { catalogueUi } from "@/content/catalogue-ui";
 import { useLang } from "@/lib/i18n";
@@ -57,14 +58,23 @@ export function ResearchPublicationCard({
         {pub.publicationType === "outreach" ? " · " + t.outreachOriginal : ""}
       </p>
       <h3 className="mt-3 font-display text-lg font-bold leading-snug text-foreground">
-        <a
-          href={pub.doi ? "https://doi.org/" + pub.doi : pub.sourceUrl}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="hover:text-primary hover:underline"
-        >
-          <ScientificText text={pub.title} />
-        </a>
+        {mode === "featured" ? (
+          <Link
+            href={publicationHref(pub)}
+            className="rounded-sm hover:text-primary hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
+          >
+            <ScientificText text={pub.title} />
+          </Link>
+        ) : (
+          <a
+            href={pub.doi ? "https://doi.org/" + pub.doi : pub.sourceUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hover:text-primary hover:underline"
+          >
+            <ScientificText text={pub.title} />
+          </a>
+        )}
       </h3>
       <p className="mt-3 text-xs leading-relaxed text-muted-foreground">
         {pub.authors.split(";").map((author, i) => (

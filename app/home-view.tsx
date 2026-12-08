@@ -2,7 +2,6 @@
 
 import Link from "next/link";
 import {
-  Download,
   Linkedin,
   Mail,
   Award,
@@ -61,12 +60,6 @@ export function HomeView() {
               <LinkButton to="/about" variant="outline">
                 {content.ui.nav.about}
               </LinkButton>
-              <AnchorButton
-                href={lang === "es" ? profile.links.cvEs : profile.links.cv}
-                variant="soft"
-              >
-                <Download className="h-4 w-4" /> {content.ui.common.downloadCv}
-              </AnchorButton>
             </div>
           </div>
 
@@ -189,15 +182,9 @@ export function HomeView() {
               {t.ctaText}
             </p>
             <div className="mt-8 flex flex-wrap justify-center gap-3">
-              <LinkButton to="/collaborate">
+              <LinkButton to="/collaborate#enquiry">
                 <Mail className="h-4 w-4" /> {a.nav[4]}
               </LinkButton>
-              <AnchorButton
-                href={lang === "es" ? profile.links.cvEs : profile.links.cv}
-                variant="outline"
-              >
-                <Download className="h-4 w-4" /> {content.ui.common.viewCv}
-              </AnchorButton>
               <AnchorButton href={profile.links.linkedin} variant="outline">
                 <Linkedin className="h-4 w-4" /> {content.ui.common.connectLinkedin}
               </AnchorButton>
