@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/site/LocalizedLink";
 import {
   Linkedin,
   Mail,
@@ -56,9 +56,11 @@ export function HomeView() {
               {t.heroIntro}
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
-              <LinkButton to="/research">{a.nav[2]}</LinkButton>
-              <LinkButton to="/about" variant="outline">
-                {content.ui.nav.about}
+              <LinkButton to="/collaborate#enquiry" contactSource="home_hero">
+                {lang === "es" ? "Contactar" : "Get in Touch"}
+              </LinkButton>
+              <LinkButton to="/research" variant="outline">
+                {lang === "es" ? "Explorar investigación" : "Explore Research"}
               </LinkButton>
             </div>
           </div>
@@ -122,17 +124,9 @@ export function HomeView() {
                 <div className="grid h-12 w-12 place-items-center rounded-xl bg-gradient-accent text-primary-foreground">
                   <ExpertiseIcon name={c.icon} className="h-6 w-6" />
                 </div>
-                <h3 className="mt-5 font-display text-lg font-bold text-foreground">{c.title}</h3>
-                <div className="mb-5 mt-4 flex flex-1 flex-wrap content-start gap-2">
-                  {c.keywords.map((k) => (
-                    <span
-                      key={k}
-                      className="rounded-full bg-secondary px-2.5 py-1 text-xs font-medium text-secondary-foreground"
-                    >
-                      {k}
-                    </span>
-                  ))}
-                </div>
+                <h3 className="mb-5 mt-5 flex-1 font-display text-lg font-bold text-foreground">
+                  {c.title}
+                </h3>
                 <Link
                   href={`/publications?area=${c.id}`}
                   className="inline-flex w-fit items-center gap-1.5 rounded-sm text-sm font-semibold text-primary hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
@@ -182,7 +176,7 @@ export function HomeView() {
               {t.ctaText}
             </p>
             <div className="mt-8 flex flex-wrap justify-center gap-3">
-              <LinkButton to="/collaborate#enquiry">
+              <LinkButton to="/collaborate#enquiry" contactSource="home_collaboration">
                 <Mail className="h-4 w-4" /> {a.nav[4]}
               </LinkButton>
               <AnchorButton href={profile.links.linkedin} variant="outline">

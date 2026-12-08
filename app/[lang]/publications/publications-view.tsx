@@ -1,5 +1,5 @@
 "use client";
-import Link from "next/link";
+import Link from "@/components/site/LocalizedLink";
 import { ResearchAreaNavigation } from "@/components/site/ResearchAreaNavigation";
 import { useEffect, useState } from "react";
 import { useSearchParams } from "next/navigation";
@@ -10,6 +10,7 @@ import type { PublicationType } from "@/content/catalogue-types";
 import { architecture, researchIds, type ResearchId } from "@/content/research";
 import { catalogueUi } from "@/content/catalogue-ui";
 import { useLang } from "@/lib/i18n";
+import { localizedHref } from "@/lib/routing";
 const years = [...new Set(publications.map((p) => p.year))].sort((a, b) => b - a);
 export function PublicationsView() {
   const { lang } = useLang();
@@ -46,7 +47,7 @@ export function PublicationsView() {
     { value: "preprint", label: c.preprint },
   ] as const;
   function clear() {
-    window.history.pushState(null, "", "/publications");
+    window.history.pushState(null, "", localizedHref("/publications", lang));
     setOrder("newest");
     setYear("");
     setType("all");

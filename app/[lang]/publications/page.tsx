@@ -1,24 +1,31 @@
-import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
+import { localizedHref, type SiteLanguage } from "@/lib/routing";
 import { PublicationsView } from "./publications-view";
 import { publications } from "@/content/publications";
-export const metadata: Metadata = {
-  title: "Scientific Publications — Sebastian Cuesta Hoyos",
-  description:
-    "Original research articles, reviews and preprints across computational chemistry, chemical biology, biocatalysis, molecular mechanisms and therapeutic discovery.",
-  alternates: { canonical: "/publications" },
-  openGraph: { title: "Scientific Publications — Sebastian Cuesta Hoyos", url: "/publications" },
-};
+import { connection } from "next/server";
+export async function generateMetadata({ params }: { params: Promise<{ lang: SiteLanguage }> }) {
+  const { lang } = await params;
+  return pageMetadata("/publications", lang);
+}
 export default async function Page({
   searchParams,
+  params,
 }: {
+  params: Promise<{ lang: SiteLanguage }>;
   searchParams: Promise<Record<string, string | string[] | undefined>>;
 }) {
+  await connection();
   await searchParams;
+  const { lang } = await params;
   const data = {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
-    name: "Scientific Publications — Sebastian Cuesta Hoyos",
-    url: "https://sebastiancuesta.com/publications",
+    name:
+      lang === "es"
+        ? "Publicaciones científicas — Sebastian Cuesta Hoyos"
+        : "Scientific Publications — Sebastian Cuesta Hoyos",
+    inLanguage: lang,
+    url: "https://sebastiancuesta.com" + localizedHref("/publications", lang),
     mainEntity: {
       "@type": "ItemList",
       itemListElement: publications.map((p, i) => ({

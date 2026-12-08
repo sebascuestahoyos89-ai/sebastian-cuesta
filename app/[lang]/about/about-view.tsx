@@ -3,7 +3,7 @@
 import { GraduationCap, Award, Briefcase, Users, CheckCircle2, Download } from "lucide-react";
 import { profile } from "@/content/site";
 import { Container, PageHeader } from "@/components/site/primitives";
-import Link from "next/link";
+import Link from "@/components/site/LocalizedLink";
 import { publicationHref, selectedPublications } from "@/content/publications";
 import { architecture } from "@/content/research";
 import { ScientificText } from "@/components/site/ScientificText";

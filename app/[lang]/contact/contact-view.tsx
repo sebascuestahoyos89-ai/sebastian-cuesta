@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState, type FormEvent } from "react";
+import { useEffect, useMemo, useRef, useState, type FormEvent } from "react";
 import Script from "next/script";
 import { Mail, Linkedin, GraduationCap, BadgeCheck, Send } from "lucide-react";
 import { CollaborationOptions } from "@/components/site/CollaborationOptions";
@@ -8,6 +8,7 @@ import { Container, PageHeader } from "@/components/site/primitives";
 import { AnchorButton } from "@/components/site/buttons";
 import { profile } from "@/content/site";
 import { useLang } from "@/lib/i18n";
+import { createContactMeasurement } from "@/lib/analytics";
 
 type TurnstileApi = {
   render: (container: HTMLElement, options: Record<string, unknown>) => string;
@@ -37,7 +38,7 @@ const messages = {
       "Interested in working together? Feel free to get in touch using the email address provided on this page.",
     types: [
       ["research_collaboration", "Research collaboration"],
-      ["scientific_consultancy", "Scientific consultancy"],
+      ["scientific_consultancy", "Research & Development Enquiry"],
       ["industry_partnership", "Industry partnership"],
       ["speaking_invitation", "Speaking invitation"],
       ["other", "Other"],
@@ -61,7 +62,7 @@ const messages = {
       "¿Te interesa que trabajemos juntos? No dudes en ponerte en contacto a través de la dirección de correo electrónico que aparece en esta página.",
     types: [
       ["research_collaboration", "Colaboración científica"],
-      ["scientific_consultancy", "Consultoría científica"],
+      ["scientific_consultancy", "Consulta de investigación y desarrollo"],
       ["industry_partnership", "Colaboración con la industria"],
       ["speaking_invitation", "Invitación como ponente"],
       ["other", "Otro"],
@@ -86,6 +87,23 @@ export function ContactView() {
   const [securityError, setSecurityError] = useState(false);
   const widgetRef = useRef<HTMLDivElement>(null);
   const widgetId = useRef<string | null>(null);
+  const formRef = useRef<HTMLFormElement>(null);
+  const measurement = useMemo(() => createContactMeasurement(lang), [lang]);
+
+  useEffect(() => {
+    if (!enabled || sent || !formRef.current || typeof IntersectionObserver === "undefined") return;
+    const observer = new IntersectionObserver(
+      (entries) => {
+        if (entries.some((entry) => entry.isIntersecting && entry.intersectionRatio >= 0.25)) {
+          measurement.record("contact_form_view");
+          observer.disconnect();
+        }
+      },
+      { threshold: 0.25 },
+    );
+    observer.observe(formRef.current);
+    return () => observer.disconnect();
+  }, [measurement, sent]);
 
   useEffect(() => {
     if (!enabled || sent || !scriptReady || !window.turnstile || !widgetRef.current) return;
@@ -144,6 +162,7 @@ export function ContactView() {
       });
       const result: { accepted?: boolean } = await res.json();
       if (!res.ok || result.accepted !== true) throw new Error("delivery failed");
+      measurement.record("contact_form_submit_success");
       setSent(true);
       form.reset();
     } catch {
@@ -215,7 +234,7 @@ export function ContactView() {
                   onReady={() => setScriptReady(true)}
                   onError={() => setSecurityError(true)}
                 />
-                <form onSubmit={submit} aria-busy={busy} className="mt-6 space-y-4">
+                <form ref={formRef} onSubmit={submit} aria-busy={busy} className="mt-6 space-y-4">
                   <div className="grid gap-4 sm:grid-cols-2">
                     <label className="block text-sm">
                       <span className="font-medium text-foreground">{t.name}</span>
