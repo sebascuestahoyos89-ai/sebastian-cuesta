@@ -70,7 +70,7 @@ export function Header() {
           </button>
           <Link
             href="/collaborate#enquiry"
-
+            contactSource="header_desktop"
             className="hidden items-center gap-2 rounded-md bg-gradient-accent px-3.5 py-2 text-sm font-semibold text-primary-foreground shadow-soft transition-transform hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 lg:inline-flex"
           >
             {contactLabel}
@@ -117,7 +117,7 @@ export function Header() {
           ))}
           <Link
             href="/collaborate#enquiry"
-
+            contactSource="mobile_navigation"
             onClick={() => setOpen(false)}
             className="mt-1 inline-flex items-center justify-center gap-2 rounded-md bg-gradient-accent px-3.5 py-2.5 text-sm font-semibold text-primary-foreground shadow-soft transition-transform hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
           >

@@ -56,7 +56,7 @@ export function HomeView() {
               {t.heroIntro}
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
-              <LinkButton to="/collaborate#enquiry">
+              <LinkButton to="/collaborate#enquiry" contactSource="home_hero">
                 {lang === "es" ? "Contactar" : "Get in Touch"}
               </LinkButton>
               <LinkButton to="/research" variant="outline">
@@ -176,7 +176,7 @@ export function HomeView() {
               {t.ctaText}
             </p>
             <div className="mt-8 flex flex-wrap justify-center gap-3">
-              <LinkButton to="/collaborate#enquiry">
+              <LinkButton to="/collaborate#enquiry" contactSource="home_collaboration">
                 <Mail className="h-4 w-4" /> {a.nav[4]}
               </LinkButton>
               <AnchorButton href={profile.links.linkedin} variant="outline">
