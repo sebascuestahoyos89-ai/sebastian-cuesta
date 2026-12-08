@@ -37,7 +37,7 @@ const messages = {
       "Interested in working together? Feel free to get in touch using the email address provided on this page.",
     types: [
       ["research_collaboration", "Research collaboration"],
-      ["scientific_consultancy", "Scientific consultancy"],
+      ["scientific_consultancy", "Research & Development Enquiry"],
       ["industry_partnership", "Industry partnership"],
       ["speaking_invitation", "Speaking invitation"],
       ["other", "Other"],
@@ -61,7 +61,7 @@ const messages = {
       "¿Te interesa que trabajemos juntos? No dudes en ponerte en contacto a través de la dirección de correo electrónico que aparece en esta página.",
     types: [
       ["research_collaboration", "Colaboración científica"],
-      ["scientific_consultancy", "Consultoría científica"],
+      ["scientific_consultancy", "Consulta de investigación y desarrollo"],
       ["industry_partnership", "Colaboración con la industria"],
       ["speaking_invitation", "Invitación como ponente"],
       ["other", "Otro"],
