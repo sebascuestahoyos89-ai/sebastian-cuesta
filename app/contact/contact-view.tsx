@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import Script from "next/script";
-import { Mail, Linkedin, GraduationCap, BadgeCheck, Download, Send } from "lucide-react";
+import { Mail, Linkedin, GraduationCap, BadgeCheck, Send } from "lucide-react";
 import { CollaborationOptions } from "@/components/site/CollaborationOptions";
 import { Container, PageHeader } from "@/components/site/primitives";
 import { AnchorButton } from "@/components/site/buttons";
@@ -160,7 +160,7 @@ export function ContactView() {
     <>
       <PageHeader title={t.title} intro={<p>{t.intro}</p>} />
       <CollaborationOptions />
-      <section id="enquiry" className="scroll-mt-24 py-14 sm:py-20">
+      <section className="py-14 sm:py-20">
         <Container className="grid gap-10 lg:grid-cols-[1fr_1.2fr]">
           <div className="space-y-6">
             <div className="rounded-2xl border border-border bg-card p-6 shadow-soft">
@@ -186,14 +186,14 @@ export function ContactView() {
                 <AnchorButton href={profile.links.orcid} variant="outline">
                   <BadgeCheck className="h-4 w-4" /> ORCID
                 </AnchorButton>
-                <AnchorButton href={lang === "es" ? profile.links.cvEs : profile.links.cv}>
-                  <Download className="h-4 w-4" /> {content.ui.common.downloadCv}
-                </AnchorButton>
               </div>
             </div>
           </div>
 
-          <div className="rounded-2xl border border-border bg-card p-6 shadow-soft sm:p-8">
+          <div
+            id="enquiry"
+            className="scroll-mt-24 rounded-2xl border border-border bg-card p-6 shadow-soft sm:p-8"
+          >
             <h2 className="font-display text-lg font-bold text-foreground">{t.sendMessage}</h2>
             {enabled && (
               <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{m.description}</p>

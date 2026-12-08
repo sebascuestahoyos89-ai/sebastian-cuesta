@@ -1,6 +1,7 @@
 "use client";
 
-import { GraduationCap, Award, Briefcase, Users, CheckCircle2 } from "lucide-react";
+import { GraduationCap, Award, Briefcase, Users, CheckCircle2, Download } from "lucide-react";
+import { profile } from "@/content/site";
 import { Container, PageHeader } from "@/components/site/primitives";
 import Link from "next/link";
 import { publicationHref, selectedPublications } from "@/content/publications";
@@ -66,6 +67,14 @@ export function AboutView() {
                 </li>
               ))}
             </ul>
+            <a
+              href={lang === "es" ? profile.links.cvEs : profile.links.cv}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-5 inline-flex items-center gap-2 rounded-sm text-sm text-muted-foreground underline-offset-4 hover:text-primary hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
+            >
+              <Download aria-hidden="true" className="h-4 w-4" /> {content.ui.common.downloadCv}
+            </a>
           </Card>
 
           <Card icon={Award} title={t.awards}>
